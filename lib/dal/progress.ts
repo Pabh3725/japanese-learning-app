@@ -169,7 +169,7 @@ export async function getProgressStats(): Promise<ProgressStats> {
 
 export interface LevelProgress {
   /** Từ vựng Kana theo cấp: đã có Card hoặc đã biết / tổng số từ của cấp. */
-  levels: { level: 'N5' | 'N4'; completed: number; total: number }[]
+  levels: { level: 'N5' | 'N4' | 'N3'; completed: number; total: number }[]
   /** Mục đang học Stage ở cả ba khu. */
   inProgress: number
   /** Card V12 (kể cả đã lưu trữ). */
@@ -182,9 +182,9 @@ export async function getLevelProgress(): Promise<LevelProgress> {
   const supabase = await createClient()
   const [content, state] = await Promise.all([readV12Content(supabase), readV12State(supabase, user.id)])
   const done = new Set([...state.knownWords, ...state.items.filter((i) => i.area === 'kana' && i.stage === 'review').map((i) => i.ref)])
-  const levels = ([5, 4] as const).map((n) => {
+  const levels = ([5, 4, 3] as const).map((n) => {
     const words = content.words.filter((w) => w.level === n)
-    return { level: `N${n}` as 'N5' | 'N4', completed: words.filter((w) => done.has(w.id)).length, total: words.length }
+    return { level: `N${n}` as 'N5' | 'N4' | 'N3', completed: words.filter((w) => done.has(w.id)).length, total: words.length }
   })
   return { levels, inProgress: state.items.filter((i) => !i.known && i.stage !== 'review').length, cards: state.cards.length }
 }

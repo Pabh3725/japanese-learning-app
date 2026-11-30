@@ -1398,6 +1398,7 @@ Ngữ pháp và Thể động từ hiện chỉ là **bản xem trước giao di
 
 - `vocabularies.lesson` ghi bài của từng từ; `sort_order` đi theo đúng thứ tự trong từng bài, bài 1–48 theo danh sách chủ dự án cung cấp. Bài 49–50 bổ sung ngày 2026-11-15 (gói G0 của Grammar, nguồn và danh sách duyệt ở `docs/vocab-49-50-review.md`).
 - Bài 1–25 là N5 (982 từ), bài 26–50 là N4 (965 từ); trang Learn và Library tách tiến độ và bộ lọc theo cấp.
+- **N3 (2026-11-30):** bài 51–56 theo Soumatome 語彙 (mỗi tuần một bài, 894 từ đơn và từ lõi tách từ cụm), bài 57–63 theo Mimikara Oboeru N3 (436 từ chưa có ở N5/N4/Soumatome), `jlpt_level` 3, mã `n3-xxxx`. Chi tiết và danh sách chờ duyệt: `docs/vocab-n3-review.md`. Cách chia bài 57–63 (theo khối từ loại) là PROPOSED.
 - Bài 1–25 là `jlpt_level` 5, bài 26–50 là 4. Từ không có trong danh sách vẫn giữ, đứng sau từ đứng trước nó trong thứ tự cũ.
 - Người học vẫn tự chọn số từ mỗi ngày; trang Learn hiện bài đang học, Library lọc được theo bài.
 - 307 chữ Kanji thêm cho đợt này chưa có âm On/Kun, phải bổ sung và rà ở KJ-01 trước khi mở khu Kanji.

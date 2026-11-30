@@ -4,7 +4,7 @@ File này do `pnpm kanji:visual` tạo, đừng sửa tay. Nguồn nét viết, 
 
 ## 1. Độ phủ
 
-- Có dữ liệu KanjiVG: 1109/1109 chữ.
+- Có dữ liệu KanjiVG: 1230/1230 chữ.
 - Không xác định được bộ thủ: 1 (毒).
 - Số nét: điền thêm 0 chữ còn trống trong kanji.csv; 0 chữ có số nét khác KanjiVG (giữ số trong file): không có.
 
@@ -14,7 +14,7 @@ Tên tiếng Việt của 214 bộ ở `data/n5/radicals.csv` do Claude soạn, 
 
 ## 3. Cặp chữ gần giống
 
-Script đề xuất 1741 cặp (so hình nét viết trên lưới, số nét chênh ≤ 2, mỗi chữ tối đa 3 cặp). Đã duyệt: 492. Chỉ cặp `approved` = `true` trong `data/n5/kanji_similar.csv` mới được dùng cho câu hỏi.
+Script đề xuất 1941 cặp (so hình nét viết trên lưới, số nét chênh ≤ 2, mỗi chữ tối đa 3 cặp). Đã duyệt: 492. Chỉ cặp `approved` = `true` trong `data/n5/kanji_similar.csv` mới được dùng cho câu hỏi.
 
 20 cặp giống nhất:
 
@@ -31,6 +31,7 @@ Script đề xuất 1741 cặp (so hình nét viết trên lưới, số nét ch
 | 眠 眼 | 0.986 | 眠 (MIÊN, ngủ; buồn ngủ) và 眼 (NHÃN, mắt). 眠 có 10 nét, 眼 có 11 nét. Khác ở thành phần: 眠 có 民, 眼 có 艮. |
 | 困 固 | 0.981 | 困 (KHỐN, khó khăn) và 固 (CỐ, cứng). 困 có 7 nét, 固 có 8 nét. Khác ở thành phần: 困 có 木, 固 có 古. |
 | 国 図 | 0.981 | 国 (QUỐC, đất nước) và 図 (ĐỒ, bản vẽ; sơ đồ). 国 có 8 nét, 図 có 7 nét. Khác ở thành phần: 国 có 玉, 図 có ⺍, 乂. |
+| 照 距 | 0.98 | 照 (CHIẾU, chiếu sáng) và 距 (CỰ, cự ly). 照 có 13 nét, 距 có 12 nét. Khác ở thành phần: 照 có 昭, 灬, 距 có 足, 巨. |
 | 休 体 | 0.978 | 休 (HƯU, nghỉ) và 体 (THỂ, cơ thể). 休 có 6 nét, 体 có 7 nét. Khác ở thành phần: 休 có 木, 体 có 本. |
 | 図 因 | 0.975 | 図 (ĐỒ, bản vẽ; sơ đồ) và 因 (NHÂN, nguyên nhân). 図 có 7 nét, 因 có 6 nét. Khác ở thành phần: 図 có ⺍, 乂, 因 có 大. |
 | 線 練 | 0.975 | 線 (TUYẾN, đường; tuyến) và 練 (LUYỆN, luyện tập). 線 có 15 nét, 練 có 14 nét. Khác ở thành phần: 線 có 泉, 練 có 東. |
@@ -39,4 +40,3 @@ Script đề xuất 1741 cặp (so hình nét viết trên lưới, số nét ch
 | 賑 照 | 0.968 | 賑 (CHẨN, náo nhiệt) và 照 (CHIẾU, chiếu sáng). 賑 có 14 nét, 照 có 13 nét. Khác ở thành phần: 賑 có 貝, 辰, 照 có 昭, 灬. |
 | 遅 連 | 0.968 | 遅 (TRÌ, muộn; chậm) và 連 (LIÊN, dẫn theo; liên tiếp). 遅 có 12 nét, 連 có 10 nét. Khác ở thành phần: 遅 có 尸, 羊, 連 có 車. |
 | 照 湿 | 0.967 | 照 (CHIẾU, chiếu sáng) và 湿 (THẤP, ẩm ướt). 照 có 13 nét, 湿 có 12 nét. Khác ở thành phần: 照 có 昭, 灬, 湿 có 氵, 日, 业. |
-| 飼 詞 | 0.967 | 飼 (TỰ, nuôi) và 詞 (TỪ, từ (từ loại)). 飼 có 13 nét, 詞 có 12 nét. Khác ở thành phần: 飼 có 飠, 詞 có 言. |

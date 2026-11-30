@@ -12,7 +12,7 @@ export default async function LibraryPage({ searchParams }: { searchParams: Prom
 
   return (
     <>
-      <PageHeader eyebrow="辞書" title="Library" description="Every word, Kanji and grammar pattern on your path, with your progress. N5 is units 1–25, N4 is units 26–50." />
+      <PageHeader eyebrow="辞書" title="Library" description="Every word, Kanji and grammar pattern on your path, with your progress. N5 is units 1–25, N4 is units 26–50, N3 is units 51–63." />
       <StarredWordsProvider ids={starredIds}>
         <StarredKanjiProvider ids={starredKanjiIds}>
           <LibraryBrowser vocabulary={vocabulary} kanji={kanji} grammar={grammar} initialTab={tab === 'kanji' ? 'kanji' : tab === 'grammar' ? 'grammar' : 'vocab'} />
