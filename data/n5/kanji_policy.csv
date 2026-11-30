@@ -1945,3 +1945,1333 @@ n4-0962,生かします,KANJI_CORE,4,high,Mọi chữ thuộc N4 hoặc dễ hơ
 n4-0963,お城,KANJI_DEFERRED,2,high,"Có chữ 城 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
 n4-0964,敬具,KANJI_DEFERRED,2,high,"Có chữ 敬 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
 n4-0965,ミュンヘン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0001,キッチン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0002,電子レンジ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0003,ワイングラス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0004,コーヒーカップ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0005,湯飲み,KANJI_DEFERRED,2,high,"Có chữ 湯 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0006,ガスレンジ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0007,流し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0008,リビング,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0009,居間,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0010,窓ガラス,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0011,雨戸,KANJI_DEFERRED,2,high,"Có chữ 戸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0012,網戸,KANJI_DEFERRED,1,high,"Có chữ 網 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0013,天井,KANJI_DEFERRED,1,high,"Có chữ 井 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0014,床,KANJI_DEFERRED,2,high,"Có chữ 床 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0015,コンセント,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0016,コード,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0017,ヒーター,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0018,じゅうたん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0019,カーペット,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0020,蛇口,KANJI_DEFERRED,1,high,"Có chữ 蛇 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0021,ひねる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0022,凍る,KANJI_DEFERRED,2,high,"Có chữ 凍 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0023,氷,KANJI_DEFERRED,2,high,"Có chữ 氷 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0024,冷凍,KANJI_DEFERRED,2,high,"Có chữ 凍 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0025,保存,KANJI_DEFERRED,1,high,"Có chữ 保 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0026,残り物,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0027,温める,KANJI_DEFERRED,2,high,"Có chữ 温 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0028,リモコン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0029,敷く,KANJI_DEFERRED,1,high,"Có chữ 敷 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0030,暖める,KANJI_DEFERRED,1,high,"Có chữ 暖 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0031,クーラー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0032,効く,KANJI_DEFERRED,2,high,"Có chữ 効 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0033,日当たり,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0034,肉じゃが,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0035,牛肉,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0036,ジャガイモ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0037,大さじ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0038,サラダ油,KANJI_DEFERRED,2,high,"Có chữ 油 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0039,少々,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0040,幅,KANJI_DEFERRED,2,high,"Có chữ 幅 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0041,剥く,KANJI_DEFERRED,1,low,"Có chữ 剥 cấp N1, học dạng Kanji ở N1; chữ chưa có cấp: 剥; JMdict ghi thường viết bằng Kana",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0042,夕食,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0043,リットル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0044,小さじ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0045,包丁,KANJI_DEFERRED,1,high,"Có chữ 丁 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0046,まな板,KANJI_DEFERRED,2,high,"Có chữ 板 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0047,はかり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0048,栄養,KANJI_DEFERRED,1,high,"Có chữ 養 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0049,バランス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0050,カロリー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0051,量る,KANJI_DEFERRED,2,high,"Có chữ 量 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0052,酢,KANJI_DEFERRED,1,high,"Có chữ 酢 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0053,油,KANJI_DEFERRED,2,high,"Có chữ 油 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0054,皮,KANJI_DEFERRED,2,high,"Có chữ 皮 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0055,刻む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0056,大きめ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0057,みそ汁,KANJI_DEFERRED,1,high,"Có chữ 汁 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0058,ラップ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0059,かぶせる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0060,くるむ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0061,ホイル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0062,おたま,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0063,フライパン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0064,フライ返し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0065,炊飯器,KANJI_DEFERRED,1,high,"Có chữ 炊器 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0066,しゃもじ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0067,沸く,KANJI_DEFERRED,2,high,"Có chữ 沸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0068,冷ます,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0069,冷める,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0070,炊く,KANJI_DEFERRED,1,high,"Có chữ 炊 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0071,熱する,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0072,ゆでる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0073,いためる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0074,蒸す,KANJI_DEFERRED,2,high,"Có chữ 蒸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0075,こげる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0076,ひっくり返す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0077,裏返す,KANJI_DEFERRED,2,high,"Có chữ 裏 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0078,加える,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0079,振る,KANJI_DEFERRED,1,high,"Có chữ 振 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0080,味見,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0081,すっぱい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0082,エプロン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0083,ほうき,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0084,ちりとり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0085,ぞうきん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0086,バケツ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0087,ソファー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0088,どける,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0089,散らかす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0090,散らかる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0091,こぼす,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0092,こぼれる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0093,ほこり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0094,たまる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0095,つもる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0096,掃除機,KANJI_DEFERRED,2,high,"Có chữ 掃 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0097,ふきん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0098,食器,KANJI_DEFERRED,1,high,"Có chữ 器 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0099,ぬらす,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0100,しぼる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0101,ブラシ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0102,こする,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0103,生ゴミ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0104,燃えるゴミ,KANJI_DEFERRED,2,high,"Có chữ 燃 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0105,燃えないゴミ,KANJI_CORE,3,medium,Không có trong JMdict (thường là cụm câu): học dạng Kanji ở N3,chủ dự án chọn cho cụm câu,false
+n3-0106,分ける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0107,面倒,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0108,面倒くさい,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi thường viết bằng Kana,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0109,スリッパ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0110,そろえる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0111,物置,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0112,湿る,KANJI_DEFERRED,2,high,"Có chữ 湿 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0113,仕上がる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0114,ためる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0115,干す,KANJI_DEFERRED,2,high,"Có chữ 干 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0116,乾燥機,KANJI_DEFERRED,2,high,"Có chữ 乾燥 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0117,乾かす,KANJI_DEFERRED,2,high,"Có chữ 乾 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0118,たたむ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0119,真っ黒,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0120,洗剤,KANJI_DEFERRED,1,high,"Có chữ 剤 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0121,コインランドリー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0122,つるす,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0123,ワイシャツ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0124,アイロン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0125,伸ばす,KANJI_DEFERRED,2,high,"Có chữ 伸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0126,伸びる,KANJI_DEFERRED,2,high,"Có chữ 伸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0127,ウール,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0128,縮む,KANJI_DEFERRED,1,high,"Có chữ 縮 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0129,ジーンズ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0130,利口,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0131,人なつこい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0132,行儀,KANJI_DEFERRED,1,high,"Có chữ 儀 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0133,生意気,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0134,態度,KANJI_DEFERRED,1,high,"Có chữ 態 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0135,甘やかす,KANJI_DEFERRED,2,high,"Có chữ 甘 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0136,かわいがる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0137,おんぶ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0138,抱っこ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0139,腕,KANJI_DEFERRED,2,high,"Có chữ 腕 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0140,抱く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0141,ほえる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0142,しっぽ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0143,うなる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0144,穴,KANJI_DEFERRED,1,high,"Có chữ 穴 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0145,うめる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0146,育児,KANJI_DEFERRED,2,high,"Có chữ 児 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0147,子育て,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0148,幼児,KANJI_DEFERRED,2,high,"Có chữ 幼児 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0149,幼い,KANJI_DEFERRED,2,high,"Có chữ 幼 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0150,成長,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0151,育つ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0152,なでる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0153,尻,KANJI_DEFERRED,1,low,"Có chữ 尻 cấp N1, học dạng Kanji ở N1; chữ chưa có cấp: 尻",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0154,たたく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0155,いたずら,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0156,つなぐ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0157,迷子,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0158,母親,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0159,ついていく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0160,与える,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0161,一昨日,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0162,昨日,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0163,さきおととい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0164,しあさって,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0165,元日,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0166,元旦,KANJI_DEFERRED,1,high,"Có chữ 旦 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0167,上旬,KANJI_DEFERRED,1,high,"Có chữ 旬 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0168,初旬,KANJI_DEFERRED,1,high,"Có chữ 旬 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0169,中旬,KANJI_DEFERRED,1,high,"Có chữ 旬 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0170,下旬,KANJI_DEFERRED,1,high,"Có chữ 旬 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0171,月末,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0172,平日,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0173,祝日,KANJI_DEFERRED,2,high,"Có chữ 祝 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0174,祭日,KANJI_DEFERRED,2,high,"Có chữ 祭 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0175,昨年,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0176,一昨年,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0177,先々月,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0178,先々週,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0179,年末年始,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0180,暮れ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0181,休暇,KANJI_DEFERRED,1,high,"Có chữ 暇 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0182,調整,KANJI_DEFERRED,1,high,"Có chữ 整 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0183,変更,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0184,ずらす,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0185,日にち,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0186,日程,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0187,旅行会社,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0188,取り消す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0189,つめる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0190,海外旅行,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0191,国内旅行,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0192,日帰り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0193,宿泊,KANJI_DEFERRED,2,high,"Có chữ 泊 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0194,上る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0195,下る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0196,下りる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0197,下り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0198,上り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0199,列車,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0200,時刻,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0201,横浜,KANJI_DEFERRED,1,high,"Có chữ 浜 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0202,行き,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0203,私鉄,KANJI_DEFERRED,2,high,"Có chữ 鉄 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0204,座席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0205,指定,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0206,指定席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0207,自由席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0208,窓側,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0209,通路側,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0210,乗車券,KANJI_DEFERRED,2,high,"Có chữ 券 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0211,片道切符,KANJI_DEFERRED,2,high,"Có chữ 片符 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0212,往復切符,KANJI_DEFERRED,1,high,"Có chữ 往 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0213,特急券,KANJI_DEFERRED,2,high,"Có chữ 券 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0214,料金,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0215,回数券,KANJI_DEFERRED,2,high,"Có chữ 券 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0216,定期券,KANJI_DEFERRED,2,high,"Có chữ 券 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0217,改札口,KANJI_DEFERRED,2,high,"Có chữ 改札 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0218,払い戻す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0219,払い戻し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0220,ホーム,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0221,混雑,KANJI_DEFERRED,2,high,"Có chữ 混 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0222,白線,KANJI_DEFERRED,2,high,"Có chữ 線 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0223,内側,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0224,黄色い,KANJI_DEFERRED,2,high,"Có chữ 黄 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0225,外側,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0226,通過,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0227,乗車,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0228,下車,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0229,発車,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0230,空っぽ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0231,満員電車,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0232,通勤,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0233,ゆれる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0234,始発,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0235,終電,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0236,始発駅,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0237,終点,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0238,各駅停車,KANJI_DEFERRED,2,high,"Có chữ 各停 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0239,乗り換え,KANJI_DEFERRED,2,high,"Có chữ 換 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0240,乗り遅れる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0241,乗り過ごす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0242,乗り越す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0243,乗り越し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0244,運賃,KANJI_DEFERRED,1,high,"Có chữ 賃 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0245,精算,KANJI_DEFERRED,2,high,"Có chữ 算 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0246,車掌,KANJI_DEFERRED,1,high,"Có chữ 掌 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0247,車内,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0248,アナウンス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0249,携帯電話,KANJI_DEFERRED,1,high,"Có chữ 携 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0250,使用,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0251,控える,KANJI_DEFERRED,1,high,"Có chữ 控 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0252,年寄り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0253,ゆずる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0254,老人,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0255,優先席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0256,不自由,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0257,ちかん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0258,売店,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0259,フロントガラス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0260,ワイパー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0261,ボンネット,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0262,ライト,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0263,バックミラー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0264,トランク,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0265,サイドミラー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0266,助手席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0267,タイヤ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0268,カーナビ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0269,ハンドル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0270,運転席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0271,運転免許証,KANJI_DEFERRED,1,high,"Có chữ 免証 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0272,レンタカー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0273,乗せる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0274,にぎる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0275,ブレーキ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0276,急ブレーキ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0277,ガソリンスタンド,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0278,高速,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0279,パンク,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0280,通行止め,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0281,四つ角,KANJI_DEFERRED,2,high,"Có chữ 角 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0282,工事中,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0283,踏切,KANJI_DEFERRED,1,high,"Có chữ 踏 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0284,横断歩道,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0285,停留所,KANJI_DEFERRED,2,high,"Có chữ 停 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0286,一方通行,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0287,線路,KANJI_DEFERRED,2,high,"Có chữ 線 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0288,渋滞,KANJI_DEFERRED,1,high,"Có chữ 渋滞 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0289,道路,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0290,混む,KANJI_DEFERRED,2,high,"Có chữ 混 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0291,回り道,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0292,遠回り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0293,近道,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0294,突き当たり,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0295,停車,KANJI_DEFERRED,2,high,"Có chữ 停 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0296,越える,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0297,追い越す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0298,時速,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0299,スピード違反,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0300,捕まる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0301,無視,KANJI_DEFERRED,1,high,"Có chữ 視 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0302,信号無視,KANJI_DEFERRED,1,high,"Có chữ 視 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0303,ぶつける,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0304,ひく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0305,ななめ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0306,横断,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0307,横切る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0308,通帳,KANJI_DEFERRED,1,high,"Có chữ 帳 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0309,印鑑,KANJI_DEFERRED,1,high,"Có chữ 鑑 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0310,サイン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0311,千円札,KANJI_DEFERRED,2,high,"Có chữ 札 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0312,紙幣,KANJI_DEFERRED,1,high,"Có chữ 幣 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0313,百円玉,KANJI_DEFERRED,2,high,"Có chữ 玉 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0314,硬貨,KANJI_DEFERRED,2,high,"Có chữ 硬貨 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0315,預金,KANJI_DEFERRED,2,high,"Có chữ 預 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0316,預ける,KANJI_DEFERRED,2,high,"Có chữ 預 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0317,引き出す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0318,下ろす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0319,記入,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0320,本店,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0321,口座,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0322,振り込む,KANJI_DEFERRED,1,high,"Có chữ 振 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0323,振り込み,KANJI_DEFERRED,1,high,"Có chữ 振 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0324,公共料金,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0325,支払う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0326,支払い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0327,商品,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0328,代金,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0329,あて名,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0330,窓口,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0331,両替,KANJI_DEFERRED,2,high,"Có chữ 替 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0332,差出人,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0333,送金,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0334,仕送り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0335,小包,KANJI_DEFERRED,2,high,"Có chữ 包 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0336,手数料,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0337,送料,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0338,交際,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0339,付き合う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0340,仲直り,KANJI_DEFERRED,2,high,"Có chữ 仲 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0341,仲,KANJI_DEFERRED,2,high,"Có chữ 仲 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0342,仲良し,KANJI_DEFERRED,2,high,"Có chữ 仲 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0343,うらやましい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0344,好く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0345,夢中,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0346,恋,KANJI_DEFERRED,2,high,"Có chữ 恋 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0347,もてる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0348,互いに,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0349,相手,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0350,都合,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0351,付き合い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0352,彼氏,KANJI_DEFERRED,1,high,"Có chữ 氏 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0353,断る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0354,額,KANJI_DEFERRED,2,high,"Có chữ 額 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0355,まつげ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0356,ほお,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0357,ほほ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0358,ネックレス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0359,唇,KANJI_DEFERRED,1,high,"Có chữ 唇 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0360,まゆ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0361,まゆげ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0362,まぶた,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0363,イヤリング,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0364,ベルト,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0365,パンツ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0366,したく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0367,歯みがき,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi cách viết là sK,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0368,ドライヤー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0369,とかす,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0370,口紅,KANJI_DEFERRED,2,high,"Có chữ 紅 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0371,塗る,KANJI_DEFERRED,2,high,"Có chữ 塗 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0372,着替える,KANJI_DEFERRED,2,high,"Có chữ 替 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0373,着替え,KANJI_DEFERRED,2,high,"Có chữ 替 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0374,おしゃれ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0375,結ぶ,KANJI_DEFERRED,1,high,"Có chữ 結 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0376,ほどく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0377,マフラー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0378,巻く,KANJI_DEFERRED,2,high,"Có chữ 巻 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0379,はめる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0380,半そで,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0381,長そで,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi cách viết là sK,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0382,無地,KANJI_DEFERRED,2,high,"Có chữ 無 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0383,柄,KANJI_DEFERRED,1,high,"Có chữ 柄 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0384,模様,KANJI_DEFERRED,1,high,"Có chữ 模 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0385,水玉,KANJI_DEFERRED,2,high,"Có chữ 玉 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0386,花柄,KANJI_DEFERRED,1,high,"Có chữ 柄 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0387,似合う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0388,お気に入り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0389,好む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0390,好み,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0391,目立つ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0392,地味,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0393,はやり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0394,流行,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0395,ゆるい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0396,きつい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0397,セール,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0398,バーゲン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0399,特売品,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0400,パーセント,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0401,オフ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0402,割引,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0403,売り切れる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0404,売り切れ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0405,本物,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0406,ダイヤモンド,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0407,偽物,KANJI_DEFERRED,1,high,"Có chữ 偽 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0408,得,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0409,損,KANJI_DEFERRED,2,high,"Có chữ 損 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0410,そろって,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0411,連れる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0412,子ども連れ,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi cách viết là sK,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0413,腹,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0414,外食,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0415,お昼,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0416,昼食,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0417,ランチ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0418,雰囲気,KANJI_DEFERRED,1,high,"Có chữ 雰 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0419,満席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0420,列,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0421,行列,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0422,禁煙席,KANJI_DEFERRED,2,high,"Có chữ 禁 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0423,喫煙席,KANJI_DEFERRED,2,high,"Có chữ 喫 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0424,ウエートレス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0425,おすすめ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0426,注文,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0427,決まる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0428,デザート,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0429,追加,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0430,おかわり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0431,ただ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0432,残す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0433,もったいない,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0434,何名,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0435,お待ちどおさま,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0436,宴会,KANJI_DEFERRED,1,high,"Có chữ 宴 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0437,飲み会,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0438,送別会,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0439,歓迎会,KANJI_DEFERRED,1,high,"Có chữ 歓 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0440,飲み放題,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0441,食べ放題,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0442,注ぐ,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi thường viết bằng Kana,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0443,注ぐ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0444,盛り上がる,KANJI_DEFERRED,1,high,"Có chữ 盛 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0445,土,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0446,泡,KANJI_DEFERRED,1,high,"Có chữ 泡 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0447,あふれる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0448,一気に,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0449,ウィスキー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0450,水割り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0451,チーズ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0452,よっぱらう,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0453,よっぱらい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0454,あばれる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0455,やかましい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0456,そうぞうしい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0457,煙い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0458,煙たい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0459,グラス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0460,割る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0461,ビールびん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0462,倒す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0463,客,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0464,迷惑,KANJI_DEFERRED,1,high,"Có chữ 惑 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0465,レジ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0466,勘定,KANJI_DEFERRED,1,high,"Có chữ 勘 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0467,済ませる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0468,お勘定,KANJI_DEFERRED,1,high,"Có chữ 勘 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0469,別々,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0470,割り勘,KANJI_DEFERRED,1,high,"Có chữ 勘 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0471,おごる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0472,おごり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0473,有効期限,KANJI_DEFERRED,2,high,"Có chữ 効 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0474,くずす,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0475,レシート,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0476,ぜいたく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0477,むだづかい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0478,請求書,KANJI_DEFERRED,1,high,"Có chữ 請 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0479,費用,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0480,生活費,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0481,不足,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0482,交通費,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0483,足りない,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0484,食費,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0485,節約,KANJI_DEFERRED,1,high,"Có chữ 節 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0486,省く,KANJI_DEFERRED,2,high,"Có chữ 省 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0487,貧乏,KANJI_DEFERRED,1,high,"Có chữ 乏 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0488,金持ち,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0489,貧しい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0490,借金,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0491,科目,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0492,教科,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0493,得意,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0494,苦手,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0495,国語,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0496,算数,KANJI_DEFERRED,2,high,"Có chữ 算 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0497,理科,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0498,体育,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0499,私立高校,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0500,公立高校,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0501,国立大学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0502,給食,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0503,時間割,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0504,入学式,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0505,卒業式,KANJI_DEFERRED,2,high,"Có chữ 卒 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0506,出席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0507,欠席,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0508,通学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0509,学期,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0510,前期,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0511,後期,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0512,学年,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0513,自習,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0514,けずる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0515,物差し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0516,定規,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0517,合計,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0518,足し算,KANJI_DEFERRED,2,high,"Có chữ 算 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0519,足す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0520,引き算,KANJI_DEFERRED,2,high,"Có chữ 算 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0521,かけ算,KANJI_DEFERRED,2,high,"Có chữ 算 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0522,割り算,KANJI_DEFERRED,2,high,"Có chữ 算 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0523,学部,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0524,受験,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0525,文学部,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0526,経済学部,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0527,法学部,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0528,理工学部,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0529,医学部,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0530,学科,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0531,専攻,KANJI_DEFERRED,1,high,"Có chữ 攻 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0532,経済学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0533,政治学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0534,心理学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0535,言語学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0536,物理学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0537,ゼミ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0538,単位,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0539,補習,KANJI_DEFERRED,2,high,"Có chữ 補 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0540,補講,KANJI_DEFERRED,2,high,"Có chữ 補講 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0541,進学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0542,受かる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0543,不合格,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0544,授業料,KANJI_DEFERRED,1,high,"Có chữ 授 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0545,学費,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0546,奨学金,KANJI_DEFERRED,1,high,"Có chữ 奨 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0547,大学教授,KANJI_DEFERRED,1,high,"Có chữ 授 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0548,学者,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0549,授業中,KANJI_DEFERRED,1,high,"Có chữ 授 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0550,居眠り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0551,サボる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0552,休学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0553,見直す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0554,見直し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0555,間違う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0556,書き直す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0557,仕上げる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0558,提出,KANJI_DEFERRED,1,high,"Có chữ 提 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0559,担当,KANJI_DEFERRED,2,high,"Có chữ 担 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0560,教わる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0561,何度も,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0562,くり返す,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi cách viết là sK,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0563,くり返し,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi cách viết là sK,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0564,暗記,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0565,問う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0566,問い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0567,落ち着く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0568,聞き直す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0569,言い直す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0570,聞き取る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0571,聞き取り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0572,書き取る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0573,書き取り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0574,ついている,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0575,済む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0576,結果,KANJI_DEFERRED,1,high,"Có chữ 結 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0577,カンニング,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0578,下書き,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0579,清書,KANJI_DEFERRED,2,high,"Có chữ 清 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0580,提出期限,KANJI_DEFERRED,1,high,"Có chữ 提 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0581,バイト,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0582,パート,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0583,コンビニ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0584,店員,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0585,英会話,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0586,通訳,KANJI_DEFERRED,1,high,"Có chữ 訳 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0587,事務,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0588,手伝い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0589,ホームヘルパー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0590,履歴書,KANJI_DEFERRED,1,high,"Có chữ 履 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0591,時給,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0592,面接,KANJI_DEFERRED,2,high,"Có chữ 接 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0593,従業員,KANJI_DEFERRED,1,high,"Có chữ 従 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0594,勤務時間,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0595,雇う,KANJI_DEFERRED,2,high,"Có chữ 雇 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0596,かせぐ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0597,もうける,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0598,もうかる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0599,済ます,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0600,なまけ者,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi cách viết là sK,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0601,働き者,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0602,首,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0603,ノートパソコン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0604,キーボード,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0605,マウス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0606,デスクトップ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0607,初心者,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0608,入門,KANJI_DEFERRED,2,high,"Có chữ 門 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0609,講座,KANJI_DEFERRED,2,high,"Có chữ 講 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0610,新製品,KANJI_DEFERRED,1,high,"Có chữ 製 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0611,新品,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0612,中古,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0613,画面,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0614,インストール,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0615,スタートボタン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0616,クリック,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0617,年賀状,KANJI_DEFERRED,1,high,"Có chữ 賀 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0618,ネット,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0619,得る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0620,オークション,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0621,出品,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0622,ホームページ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0623,ブログ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0624,メール,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0625,受信,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0626,送信,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0627,返信,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0628,転送,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0629,新規,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0630,作成,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0631,チェック,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0632,文字,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0633,変換,KANJI_DEFERRED,2,high,"Có chữ 換 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0634,挿入,KANJI_DEFERRED,1,high,"Có chữ 挿 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0635,削除,KANJI_DEFERRED,1,high,"Có chữ 削 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0636,あて先,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0637,件名,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0638,やり取り,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi thường viết bằng Kana,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0639,添付,KANJI_DEFERRED,1,high,"Có chữ 添 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0640,改行,KANJI_DEFERRED,2,high,"Có chữ 改 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0641,送信者,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0642,アドレス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0643,アドレス帳,KANJI_DEFERRED,1,high,"Có chữ 帳 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0644,完了,KANJI_DEFERRED,2,high,"Có chữ 了 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0645,長女,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0646,次男,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0647,次女,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0648,三男,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0649,末っ子,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0650,職場,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0651,同僚,KANJI_DEFERRED,1,high,"Có chữ 僚 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0652,上司,KANJI_DEFERRED,1,high,"Có chữ 司 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0653,部下,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0654,先輩,KANJI_DEFERRED,1,high,"Có chữ 輩 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0655,後輩,KANJI_DEFERRED,1,high,"Có chữ 輩 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0656,高校生,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0657,中学生,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0658,小学生,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0659,主婦,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0660,親せき,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi cách viết là sK,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0661,親類,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0662,おい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0663,めい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0664,いとこ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0665,一人っ子,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0666,一人息子,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0667,一人娘,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0668,出身,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0669,住まい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0670,とんでもない,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0672,ご無沙汰,KANJI_DEFERRED,1,high,"Có chữ 沙汰 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0673,おかげさま,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0674,お気の毒に,KANJI_DEFERRED,2,high,"Có chữ 毒 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0675,失礼します,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0676,お疲れさま,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0677,かしこい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0678,礼儀正しい,KANJI_DEFERRED,1,high,"Có chữ 儀 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0679,正直,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0680,素直,KANJI_DEFERRED,1,high,"Có chữ 素 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0681,純粋,KANJI_DEFERRED,1,high,"Có chữ 粋 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0682,かっこいい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0683,かっこ悪い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0684,勇気,KANJI_DEFERRED,2,high,"Có chữ 勇 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0685,積極的,KANJI_DEFERRED,2,high,"Có chữ 極 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0686,消極的,KANJI_DEFERRED,2,high,"Có chữ 極 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0687,美人,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0688,スマート,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0689,意地悪,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0690,うそつき,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0691,ずるい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0692,ずうずうしい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0693,しつこい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0694,だらしない,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0695,いいかげん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0696,無責任,KANJI_DEFERRED,2,high,"Có chữ 無 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0697,めまい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0698,頭痛,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0699,痛い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0700,腰,KANJI_DEFERRED,2,high,"Có chữ 腰 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0701,息,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0702,苦しい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0703,苦しむ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0704,鼻,KANJI_DEFERRED,2,high,"Có chữ 鼻 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0705,つまる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0706,吐き気,KANJI_DEFERRED,1,high,"Có chữ 吐 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0707,気分,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0708,気持ち悪い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0709,かゆい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0710,アレルギー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0711,患者,KANJI_DEFERRED,2,high,"Có chữ 患 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0712,お世話,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0713,看護師,KANJI_DEFERRED,1,high,"Có chữ 看護 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0714,医師,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0715,花粉症,KANJI_DEFERRED,1,high,"Có chữ 症 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0716,診察,KANJI_DEFERRED,1,high,"Có chữ 診 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0717,うがい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0718,治す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0719,症状,KANJI_DEFERRED,1,high,"Có chữ 症 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0720,大した,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0721,手術,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0722,痛み,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0723,がまん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0724,見舞い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0725,ため息,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0726,流す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0727,くさい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0728,よだれ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0729,しゃっくり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0730,くしゃみ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0731,あくび,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0732,げっぷ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0733,おなら,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0734,体重,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0735,増やす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0736,減らす,KANJI_DEFERRED,2,high,"Có chữ 減 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0737,いびき,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0738,しびれる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0739,ふるえる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0740,肩,KANJI_DEFERRED,2,high,"Có chữ 肩 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0741,生える,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0742,髪の毛,KANJI_DEFERRED,2,high,"Có chữ 毛 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0743,抜ける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0744,はげる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0745,染める,KANJI_DEFERRED,1,high,"Có chữ 染 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0746,散る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0747,枯れる,KANJI_DEFERRED,2,high,"Có chữ 枯 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0748,くずれる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0749,険しい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0750,坂,KANJI_DEFERRED,2,high,"Có chữ 坂 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0751,つぶれる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0752,つぶす,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0753,浮く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0754,沈む,KANJI_DEFERRED,2,high,"Có chữ 沈 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0755,蒸し暑い,KANJI_DEFERRED,2,high,"Có chữ 蒸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0756,くさる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0757,匂う,KANJI_DEFERRED,1,low,"Có chữ 匂 cấp N1, học dạng Kanji ở N1; chữ chưa có cấp: 匂",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0758,気味,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0759,生き物,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0760,親しい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0761,友人,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0762,親友,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0763,恐ろしい,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0764,さびる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0765,鋭い,KANJI_DEFERRED,2,high,"Có chữ 鋭 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0766,鈍い,KANJI_DEFERRED,2,high,"Có chữ 鈍 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0767,薄暗い,KANJI_DEFERRED,2,high,"Có chữ 薄 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0768,明かり,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0769,でたらめ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0770,突然,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0771,いきなり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0772,泣き出す,KANJI_DEFERRED,1,high,"Có chữ 泣 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0773,とたんに,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0774,とうとう,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0775,結局,KANJI_DEFERRED,1,high,"Có chữ 結 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0776,努力,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0777,ついに,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0778,完成,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0779,ふだん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0780,梅雨,KANJI_DEFERRED,1,high,"Có chữ 梅 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0781,時期,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0782,けっこう,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0783,すごく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0784,めちゃくちゃ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0785,むちゃくちゃ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0786,順番,KANJI_DEFERRED,2,high,"Có chữ 順 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0787,ぜひとも,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0788,お越し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0789,どうか,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0790,とにかく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0791,ともかく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0792,言い訳,KANJI_DEFERRED,1,high,"Có chữ 訳 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0793,一度に,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0794,いっぺんに,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0795,うっかり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0796,すっかり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0797,やっぱり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0798,やはり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0799,しっかり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0800,すっきり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0801,さっぱり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0802,風呂,KANJI_DEFERRED,1,high,"Có chữ 呂 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0803,ぐっすり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0804,にっこり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0805,そっくり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0806,親子,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0807,ぼんやり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0808,のんびり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0809,ふと,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0810,わざと,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0811,ほっと,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0812,じっと,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0813,ざっと,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0814,そっと,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0815,近づく,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0816,どきどき,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0817,胸,KANJI_DEFERRED,2,high,"Có chữ 胸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0818,いらいら,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0819,はきはき,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0820,感じ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0821,ぶつぶつ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0822,文句,KANJI_DEFERRED,1,high,"Có chữ 句 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0823,うろうろ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0824,ぶらぶら,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0825,街,KANJI_DEFERRED,1,high,"Có chữ 街 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0826,ぎりぎり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0827,最終電車,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0828,締め切り,KANJI_DEFERRED,1,high,"Có chữ 締 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0829,願書,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0830,ぴかぴか,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0831,のろのろ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0832,ぺらぺら,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0833,秘密,KANJI_DEFERRED,1,high,"Có chữ 秘密 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0834,ぺこぺこ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0835,ますます,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0836,どんどん,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0837,上達,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0838,そろそろ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0839,仕方,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0840,たまたま,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0841,高校時代,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0842,まあまあ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0843,さまざま,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0844,理想,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0845,出会う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0846,出会い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0847,出迎える,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0848,出迎え,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0849,見送る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0850,見送り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0851,見上げる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0852,通り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0853,見下ろす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0854,立ち止まる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0855,立ち上がる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0856,通りかかる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0857,通り過ぎる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0858,話しかける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0859,話し合う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0860,話し合い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0861,知り合い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0862,待ち合わせる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0863,待ち合わせ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0864,問い合わせる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0865,問い合わせ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0866,締め切る,KANJI_DEFERRED,1,high,"Có chữ 締 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0867,受け付ける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0868,受け取る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0869,受け取り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0870,取り消し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0871,取り出す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0872,飛び出す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0873,飛び込む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0874,結論,KANJI_DEFERRED,1,high,"Có chữ 結 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0875,発売,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0876,芽,KANJI_DEFERRED,1,high,"Có chữ 芽 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0877,ゴキブリ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0878,現れる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0879,載る,KANJI_DEFERRED,1,high,"Có chữ 載 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0880,盗む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0881,運転免許,KANJI_DEFERRED,1,high,"Có chữ 免 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0882,睡眠,KANJI_DEFERRED,1,high,"Có chữ 睡 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0883,新入社員,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0884,採用,KANJI_DEFERRED,2,high,"Có chữ 採 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0885,毛布,KANJI_DEFERRED,2,high,"Có chữ 毛布 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0886,立てる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0887,計画,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0888,効果,KANJI_DEFERRED,2,high,"Có chữ 効 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0889,例,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0890,評判,KANJI_DEFERRED,1,high,"Có chữ 評 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0891,買い物かご,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0892,泥,KANJI_DEFERRED,2,high,"Có chữ 泥 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0893,おまけ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0894,印,KANJI_DEFERRED,2,high,"Có chữ 印 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0895,高齢,KANJI_DEFERRED,2,high,"Có chữ 齢 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0896,年上,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0897,目上,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0898,生年月日,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0899,誕生,KANJI_DEFERRED,1,high,"Có chữ 誕 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0900,年,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0901,故郷,KANJI_DEFERRED,1,high,"Có chữ 故郷 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0902,成人,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0903,退学,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0904,就職,KANJI_DEFERRED,1,high,"Có chữ 就 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0905,退職,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0906,失業,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0907,学歴,KANJI_DEFERRED,2,high,"Có chữ 歴 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0908,観光,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0909,帰国,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0910,帰省,KANJI_DEFERRED,2,high,"Có chữ 省 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0911,帰宅,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0912,徹夜,KANJI_DEFERRED,1,high,"Có chữ 徹 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0913,身長,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0914,思い出,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0915,冗談,KANJI_DEFERRED,1,high,"Có chữ 冗 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0916,遠慮,KANJI_DEFERRED,1,high,"Có chữ 慮 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0917,想像,KANJI_DEFERRED,2,high,"Có chữ 像 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0918,温度,KANJI_DEFERRED,2,high,"Có chữ 温 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0919,湿度,KANJI_DEFERRED,2,high,"Có chữ 湿 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0920,湿気,KANJI_DEFERRED,2,high,"Có chữ 湿 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0921,かび,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0922,記事,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0923,小銭,KANJI_DEFERRED,1,high,"Có chữ 銭 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0924,ごちそう,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0925,作者,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0926,制服,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0927,判,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0928,免許,KANJI_DEFERRED,1,high,"Có chữ 免 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0929,多く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0930,前半,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0931,後半,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0932,最高,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0933,最低,KANJI_DEFERRED,2,high,"Có chữ 低 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0934,最初,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0935,最後,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0936,自動,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0937,種類,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0938,性質,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0939,番,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0940,値上がり,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0941,生,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0942,渇く,KANJI_DEFERRED,1,high,"Có chữ 渇 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0943,嗅ぐ,KANJI_DEFERRED,1,low,"Có chữ 嗅 cấp N1, học dạng Kanji ở N1; chữ chưa có cấp: 嗅",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0944,殴る,KANJI_DEFERRED,1,high,"Có chữ 殴 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0945,ける,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0946,起こる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0947,尋ねる,KANJI_DEFERRED,1,high,"Có chữ 尋 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0948,叫ぶ,KANJI_DEFERRED,2,high,"Có chữ 叫 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0949,黙る,KANJI_DEFERRED,1,high,"Có chữ 黙 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0950,写る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0951,写す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0952,捕まえる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0953,直る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0954,生む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0955,訪ねる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0956,はやる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0957,経つ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0958,間に合わせる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0959,すれ違う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0960,離れる,KANJI_DEFERRED,1,high,"Có chữ 離 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0961,離す,KANJI_DEFERRED,1,high,"Có chữ 離 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0962,むける,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-0963,空く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0964,空ける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0965,冷える,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0966,燃やす,KANJI_DEFERRED,2,high,"Có chữ 燃 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0967,鳴らす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0968,役立つ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0969,役立てる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0970,役に立てる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0971,飾り,KANJI_DEFERRED,1,high,"Có chữ 飾 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0972,遊び,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0973,集まり,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0974,教え,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0975,踊り,KANJI_DEFERRED,2,high,"Có chữ 踊 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0976,思い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0977,考え,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0978,片づけ,KANJI_DEFERRED,2,high,"Có chữ 片 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0979,働き,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0980,決まり,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0981,騒ぎ,KANJI_DEFERRED,1,high,"Có chữ 騒 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0982,知らせ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0983,頼み,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0984,疲れ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0985,違い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0986,続き,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0987,帰り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0988,急ぎ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0989,遅れ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0990,貸し,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0991,借り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0992,勝ち,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0993,負け,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0994,迎え,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0995,始まり,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0996,戻り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0997,別れ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0998,喜び,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-0999,笑い,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1000,驚き,KANJI_DEFERRED,1,high,"Có chữ 驚 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1001,怒り,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1002,悲しみ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1003,退屈,KANJI_DEFERRED,1,high,"Có chữ 屈 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1004,平気,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1005,悔しい,KANJI_DEFERRED,1,high,"Có chữ 悔 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1006,我慢強い,KANJI_DEFERRED,1,high,"Có chữ 我慢 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1007,けち,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1008,わがまま,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1009,満足,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1010,不満,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1011,不安,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1012,不注意,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1013,失礼,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1014,当然,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1015,意外,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1016,派手,KANJI_DEFERRED,1,high,"Có chữ 派 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1017,まし,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1018,自由,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1019,暖まる,KANJI_DEFERRED,1,high,"Có chữ 暖 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1020,高まる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1021,高める,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1022,強まる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1023,強める,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1024,弱まる,KANJI_DEFERRED,2,high,"Có chữ 弱 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1025,弱める,KANJI_DEFERRED,2,high,"Có chữ 弱 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1026,広まる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1027,広める,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1028,深まる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1029,深める,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1030,世話,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1031,家庭,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1032,お詫び,KANJI_DEFERRED,1,low,"Có chữ 詫 cấp N1, học dạng Kanji ở N1; chữ chưa có cấp: 詫",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1033,おじぎ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1034,握手,KANJI_DEFERRED,1,high,"Có chữ 握 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1035,経営,KANJI_DEFERRED,2,high,"Có chữ 営 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1036,反省,KANJI_DEFERRED,2,high,"Có chữ 省 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1037,実行,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1038,進歩,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1039,変化,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1040,発達,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1041,体力,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1042,出場,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1043,活躍,KANJI_DEFERRED,1,high,"Có chữ 躍 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1044,応援,KANJI_DEFERRED,1,high,"Có chữ 応援 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1045,拍手,KANJI_DEFERRED,1,high,"Có chữ 拍 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1046,交換,KANJI_DEFERRED,2,high,"Có chữ 換 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1047,宣伝,KANJI_DEFERRED,1,high,"Có chữ 宣 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1048,広告,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1049,注目,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1050,伝言,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1051,報告,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1052,録画,KANJI_DEFERRED,2,high,"Có chữ 録 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1053,衝突,KANJI_DEFERRED,1,high,"Có chữ 衝 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1054,被害,KANJI_DEFERRED,2,high,"Có chữ 被 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1055,停電,KANJI_DEFERRED,2,high,"Có chữ 停 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1056,自信,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1057,自慢,KANJI_DEFERRED,1,high,"Có chữ 慢 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1058,感心,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1059,感動,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1060,興奮,KANJI_DEFERRED,1,high,"Có chữ 興奮 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1061,感想,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1062,予想,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1063,解決,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1064,理解,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1065,団体,KANJI_DEFERRED,2,high,"Có chữ 団 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1066,選挙,KANJI_DEFERRED,1,high,"Có chữ 挙 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1067,税金,KANJI_DEFERRED,2,high,"Có chữ 税 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1068,責任,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1069,題名,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1070,条件,KANJI_DEFERRED,1,high,"Có chữ 条 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1071,期間,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1072,くじ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1073,中心,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1074,辺り,KANJI_DEFERRED,2,high,"Có chữ 辺 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1075,範囲,KANJI_DEFERRED,1,high,"Có chữ 範 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1076,内容,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1077,特徴,KANJI_DEFERRED,1,high,"Có chữ 徴 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1078,当たり前,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1079,偽,KANJI_DEFERRED,1,high,"Có chữ 偽 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1080,別,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1081,国籍,KANJI_DEFERRED,2,high,"Có chữ 籍 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1082,東洋,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1083,西洋,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1084,宗教,KANJI_DEFERRED,1,high,"Có chữ 宗 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1085,愛,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1086,つかむ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1087,押さえる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1088,近づける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1089,合わせる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1090,当たる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1091,当てる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1092,似る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1093,似せる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1094,分かれる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1095,替わる,KANJI_DEFERRED,2,high,"Có chữ 替 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1096,だます,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1097,刺さる,KANJI_DEFERRED,2,high,"Có chữ 刺 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1098,殺す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1099,隠れる,KANJI_DEFERRED,1,high,"Có chữ 隠 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1100,隠す,KANJI_DEFERRED,1,high,"Có chữ 隠 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1101,埋まる,KANJI_DEFERRED,2,high,"Có chữ 埋 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1102,囲む,KANJI_DEFERRED,2,high,"Có chữ 囲 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1103,飛ばす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1104,めくる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1105,見かける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1106,試す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1107,訳す,KANJI_DEFERRED,1,high,"Có chữ 訳 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1108,許す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1109,慣らす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1110,建つ,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1111,生やす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1112,破る,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1113,曲げる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1114,揺らす,KANJI_DEFERRED,1,high,"Có chữ 揺 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1115,流れる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1116,迷う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1117,悩む,KANJI_DEFERRED,2,high,"Có chữ 悩 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1118,慌てる,KANJI_DEFERRED,1,low,"Có chữ 慌 cấp N1, học dạng Kanji ở N1; chữ chưa có cấp: 慌",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1119,覚める,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1120,覚ます,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1121,祈る,KANJI_DEFERRED,2,high,"Có chữ 祈 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1122,祝う,KANJI_DEFERRED,2,high,"Có chữ 祝 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1123,感じる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1124,クラスメート,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1125,プロフェッショナル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1126,アマチュア,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1127,トレーニング,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1128,マッサージ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1129,アドバイス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1130,アイデア,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1131,トップ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1132,バイク,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1133,ヘルメット,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1134,コンタクトレンズ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1135,プラスチック,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1136,ベランダ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1137,ベンチ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1138,バーゲンセール,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1139,コンビニエンスストア,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1140,インスタント,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1141,ファストフード,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1142,フルーツ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1143,チャイム,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1144,メッセージ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1145,インタビュー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1146,アンケート,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1147,浅い,KANJI_DEFERRED,2,high,"Có chữ 浅 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1148,ぬるい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1149,まぶしい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1150,清潔,KANJI_DEFERRED,1,high,"Có chữ 潔 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1151,新鮮,KANJI_DEFERRED,1,high,"Có chữ 鮮 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1152,豊か,KANJI_DEFERRED,2,high,"Có chữ 豊 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1153,立派,KANJI_DEFERRED,1,high,"Có chữ 派 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1154,正確,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1155,重要,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1156,激しい,KANJI_DEFERRED,1,high,"Có chữ 激 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1157,急,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1158,完全,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1159,盛ん,KANJI_DEFERRED,1,high,"Có chữ 盛 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1160,可能,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1161,不可能,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1162,基本的,KANJI_DEFERRED,1,high,"Có chữ 基 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1163,国際的,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1164,ばらばら,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1165,ぼろぼろ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1166,非常に,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1167,大分,KANJI_CORE,3,medium,Mọi chữ thuộc N3 hoặc dễ hơn; JMdict ghi thường viết bằng Kana,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1168,一杯,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1169,同時に,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1170,前もって,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1171,あっという間,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1172,いつの間にか,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1173,相変わらず,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1174,次々に,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1175,なるべく,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1176,案外,KANJI_DEFERRED,1,high,"Có chữ 案 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1177,もしかすると,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1178,もしかして,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1179,まさか,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1180,つい,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1181,思わず,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1182,読書,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1183,演奏,KANJI_DEFERRED,1,high,"Có chữ 奏 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1184,芸術,KANJI_DEFERRED,2,high,"Có chữ 芸 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1185,検査,KANJI_DEFERRED,1,high,"Có chữ 検 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1186,血液,KANJI_DEFERRED,2,high,"Có chữ 血液 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1187,治療,KANJI_DEFERRED,2,high,"Có chữ 療 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1188,予防,KANJI_DEFERRED,2,high,"Có chữ 防 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1189,死亡,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1190,命,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1191,一生,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1192,誤解,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1193,後悔,KANJI_DEFERRED,1,high,"Có chữ 悔 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1194,訳,KANJI_DEFERRED,1,high,"Có chữ 訳 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1195,癖,KANJI_DEFERRED,1,high,"Có chữ 癖 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1196,礼儀,KANJI_DEFERRED,1,high,"Có chữ 儀 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1197,表情,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1198,表面,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1199,禁止,KANJI_DEFERRED,2,high,"Có chữ 禁 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1200,課題,KANJI_DEFERRED,2,high,"Có chữ 課 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1201,例外,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1202,基本,KANJI_DEFERRED,1,high,"Có chữ 基 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1203,記録,KANJI_DEFERRED,2,high,"Có chữ 録 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1204,状態,KANJI_DEFERRED,1,high,"Có chữ 態 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1205,出来事,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1206,場面,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1207,距離,KANJI_DEFERRED,1,high,"Có chữ 距離 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1208,提案,KANJI_DEFERRED,1,high,"Có chữ 提案 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1209,実力,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1210,手段,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1211,代表,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1212,影響,KANJI_DEFERRED,1,high,"Có chữ 影響 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1213,印象,KANJI_DEFERRED,2,high,"Có chữ 印象 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1214,合図,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1215,共通,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1216,強調,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1217,省略,KANJI_DEFERRED,2,high,"Có chữ 省略 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1218,挑戦,KANJI_DEFERRED,1,high,"Có chữ 挑 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1219,やる気,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1220,資格,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1221,申請,KANJI_DEFERRED,1,high,"Có chữ 請 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1222,本人,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1223,契約,KANJI_DEFERRED,1,high,"Có chữ 契 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1224,証明,KANJI_DEFERRED,1,high,"Có chữ 証 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1225,保護,KANJI_DEFERRED,1,high,"Có chữ 保護 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1226,環境,KANJI_DEFERRED,1,high,"Có chữ 環 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1227,資源,KANJI_DEFERRED,1,high,"Có chữ 源 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1228,平均,KANJI_DEFERRED,2,high,"Có chữ 均 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1229,割合,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1230,商売,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1231,質,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1232,型,KANJI_DEFERRED,2,high,"Có chữ 型 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1233,生産,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1234,消費,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1235,倒産,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1236,現代,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1237,都市,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1238,地方,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1239,進む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1240,進める,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1241,通す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1242,超える,KANJI_DEFERRED,2,high,"Có chữ 超 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1243,移る,KANJI_DEFERRED,2,high,"Có chữ 移 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1244,移す,KANJI_DEFERRED,2,high,"Có chữ 移 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1245,寄せる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1246,向く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1247,向ける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1248,勧める,KANJI_DEFERRED,1,high,"Có chữ 勧 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1249,薦める,KANJI_DEFERRED,1,high,"Có chữ 薦 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1250,任せる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1251,争う,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1252,望む,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1253,通じる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1254,飽きる,KANJI_DEFERRED,1,high,"Có chữ 飽 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1255,思いつく,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1256,思いやる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1257,熱中する,KANJI_CORE,3,medium,Không có trong JMdict (thường là cụm câu): học dạng Kanji ở N3,chủ dự án chọn cho cụm câu,false
+n3-1258,切らす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1259,伝わる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1260,つながる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1261,つなげる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1262,延びる,KANJI_DEFERRED,2,high,"Có chữ 延 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1263,延ばす,KANJI_DEFERRED,2,high,"Có chữ 延 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1264,重なる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1265,重ねる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1266,広がる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1267,広げる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1268,そろう,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1269,まとまる,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1270,混じる,KANJI_DEFERRED,2,high,"Có chữ 混 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1271,混ざる,KANJI_DEFERRED,2,high,"Có chữ 混 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1272,溶ける,KANJI_DEFERRED,2,high,"Có chữ 溶 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1273,解く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1274,含む,KANJI_DEFERRED,2,high,"Có chữ 含 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1275,含める,KANJI_DEFERRED,2,high,"Có chữ 含 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1276,抜く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1277,現す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1278,表れる,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1279,表す,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1280,散らす,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1281,明ける,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1282,パートナー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1283,リーダー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1284,コミュニケーション,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1285,ショック,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1286,レベル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1287,アップ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1288,ダウン,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1289,プラス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1290,マイナス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1291,イメージ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1292,マスコミ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1293,プライバシー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1294,オフィス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1295,ルール,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1296,マナー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1297,ミス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1298,タイトル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1299,テーマ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1300,ストーリー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1301,ヒット,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1302,ブランド,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1303,レンタル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1304,リサイクル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1305,ラベル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1306,タイプ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1307,スタイル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1308,ウイルス,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1309,エネルギー,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1310,デジタル,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1311,マイク,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1312,ペンキ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1313,炊ける,KANJI_DEFERRED,1,high,"Có chữ 炊 cấp N1, học dạng Kanji ở N1",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1314,それぞれ,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1315,絶対,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1316,少なくとも,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1317,決して,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1318,少しも,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1319,全く,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1320,どんなに,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1321,どうしても,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1322,まるで,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1323,一体,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1324,別に,KANJI_CORE,3,high,Mọi chữ thuộc N3 hoặc dễ hơn,JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false
+n3-1325,たった,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1326,ほんの,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1327,そこで,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1328,または,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1329,それとも,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1330,つまり,KANA_ONLY,,high,Từ không có Kanji,data,false
+n3-1331,溶かす,KANJI_DEFERRED,2,high,"Có chữ 溶 cấp N2, học dạng Kanji ở N2",JMdict + cấp Kanji (N5 của file gốc + danh sách Waller),false

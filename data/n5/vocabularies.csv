@@ -1945,3 +1945,1333 @@ n4-0962,1944,生かします,いかします,tận dụng; phát huy,ikashimasu,
 n4-0963,1945,お城,おしろ,lâu đài,oshiro,THÀNH,false,4,,50
 n4-0964,1946,敬具,けいぐ,kính thư (kết thư),keigu,KÍNH CỤ,false,4,,50
 n4-0965,1947,ミュンヘン,ミュンヘン,Munich (thành phố ở Đức),myunhen,,true,4,,50
+n3-0001,1948,キッチン,キッチン,nhà bếp,kitchin,,true,3,,51
+n3-0002,1949,電子レンジ,でんしレンジ,lò vi sóng,denshirenji,ĐIỆN TỬ,false,3,,51
+n3-0003,1950,ワイングラス,ワイングラス,ly rượu vang (có chân),waingurasu,,true,3,,51
+n3-0004,1951,コーヒーカップ,コーヒーカップ,tách cà phê,koohiikappu,,true,3,,51
+n3-0005,1952,湯飲み,ゆのみ,chén uống trà,yunomi,THANG ẨM,false,3,,51
+n3-0006,1953,ガスレンジ,ガスレンジ,bếp ga (có lò),gasurenji,,true,3,,51
+n3-0007,1954,流し,ながし,bồn rửa (bếp),nagashi,LƯU,false,3,,51
+n3-0008,1955,リビング,リビング,phòng khách (kiểu Tây),ribingu,,true,3,,51
+n3-0009,1956,居間,いま,phòng sinh hoạt chung,ima,CƯ GIAN,false,3,,51
+n3-0010,1957,窓ガラス,まどガラス,kính cửa sổ,madogarasu,SONG,false,3,,51
+n3-0011,1958,雨戸,あまど,cửa chớp (che mưa gió),amado,VŨ HỘ,false,3,,51
+n3-0012,1959,網戸,あみど,cửa lưới (chống côn trùng),amido,VÕNG HỘ,false,3,,51
+n3-0013,1960,天井,てんじょう,trần nhà,tenjou,THIÊN TỈNH,false,3,,51
+n3-0014,1961,床,ゆか,sàn nhà,yuka,SÀNG,false,3,,51
+n3-0015,1962,コンセント,コンセント,ổ cắm (điện),konsento,,true,3,,51
+n3-0016,1963,コード,コード,dây điện,koodo,,true,3,,51
+n3-0017,1964,ヒーター,ヒーター,máy sưởi; lò sưởi,hiitaa,,true,3,,51
+n3-0018,1965,じゅうたん,じゅうたん,thảm trải sàn,juutan,,true,3,,51
+n3-0019,1966,カーペット,カーペット,thảm (carpet),kaapetto,,true,3,,51
+n3-0020,1967,蛇口,じゃぐち,vòi nước,jaguchi,XÀ KHẨU,false,3,,51
+n3-0021,1968,ひねる,ひねる,vặn; xoay,hineru,,true,3,,51
+n3-0022,1969,凍る,こおる,đóng băng,kooru,ĐỐNG,false,3,,51
+n3-0023,1970,氷,こおり,nước đá; băng,koori,BĂNG,false,3,,51
+n3-0024,1971,冷凍,れいとう,đông lạnh,reitou,LÃNH ĐỐNG,false,3,,51
+n3-0025,1972,保存,ほぞん,bảo quản; lưu giữ,hozon,BẢO TỒN,false,3,,51
+n3-0026,1973,残り物,のこりもの,đồ ăn thừa,nokorimono,TÀN VẬT,false,3,,51
+n3-0027,1974,温める,あたためる,hâm nóng,atatameru,ÔN,false,3,,51
+n3-0028,1975,リモコン,リモコン,điều khiển từ xa,rimokon,,true,3,,51
+n3-0029,1976,敷く,しく,"trải (thảm, nệm)",shiku,PHU,false,3,,51
+n3-0030,1977,暖める,あたためる,sưởi ấm (phòng),atatameru,NOÃN,false,3,,51
+n3-0031,1978,クーラー,クーラー,máy lạnh,kuuraa,,true,3,,51
+n3-0032,1979,効く,きく,"có tác dụng; hiệu quả (thuốc, máy lạnh)",kiku,HIỆU,false,3,,51
+n3-0033,1980,日当たり,ひあたり,ánh nắng chiếu vào (nhà),hiatari,NHẬT ĐƯƠNG,false,3,,51
+n3-0034,1981,肉じゃが,にくじゃが,món thịt hầm khoai tây,nikujaga,NHỤC,false,3,,51
+n3-0035,1982,牛肉,ぎゅうにく,thịt bò,gyuuniku,NGƯU NHỤC,false,3,,51
+n3-0036,1983,ジャガイモ,ジャガイモ,khoai tây,jagaimo,,true,3,,51
+n3-0037,1984,大さじ,おおさじ,muỗng canh,oosaji,ĐẠI,false,3,,51
+n3-0038,1985,サラダ油,サラダゆ,dầu ăn (trộn salad),saradayu,DU,false,3,,51
+n3-0039,1986,少々,しょうしょう,một chút,shoushou,THIỂU THIỂU,false,3,,51
+n3-0040,1987,幅,はば,bề rộng; chiều ngang,haba,PHÚC,false,3,,51
+n3-0041,1988,剥く,むく,bóc; gọt (vỏ),muku,BÁC,false,3,,51
+n3-0042,1989,夕食,ゆうしょく,bữa tối,yuushoku,TỊCH THỰC,false,3,,51
+n3-0043,1990,リットル,リットル,lít,rittoru,,true,3,,51
+n3-0044,1991,小さじ,こさじ,muỗng cà phê,kosaji,TIỂU,false,3,,51
+n3-0045,1992,包丁,ほうちょう,dao làm bếp,houchou,BAO ĐINH,false,3,,51
+n3-0046,1993,まな板,まないた,cái thớt,manaita,BẢN,false,3,,51
+n3-0047,1994,はかり,はかり,cái cân,hakari,,true,3,,51
+n3-0048,1995,栄養,えいよう,dinh dưỡng,eiyou,VINH DƯỠNG,false,3,,51
+n3-0049,1996,バランス,バランス,cân bằng,baransu,,true,3,,51
+n3-0050,1997,カロリー,カロリー,ca-lo,karorii,,true,3,,51
+n3-0051,1998,量る,はかる,cân; đo (khối lượng),hakaru,LƯỢNG,false,3,,51
+n3-0052,1999,酢,す,giấm,su,TẠC,false,3,,51
+n3-0053,2000,油,あぶら,dầu; mỡ,abura,DU,false,3,,51
+n3-0054,2001,皮,かわ,vỏ; da,kawa,BÌ,false,3,,51
+n3-0055,2002,刻む,きざむ,thái nhỏ; băm,kizamu,KHẮC,false,3,,51
+n3-0056,2003,大きめ,おおきめ,hơi to; to hơn một chút,ookime,ĐẠI,false,3,,51
+n3-0057,2004,みそ汁,みそしる,canh miso,misoshiru,TRẤP,false,3,,51
+n3-0058,2005,ラップ,ラップ,màng bọc thực phẩm,rappu,,true,3,,51
+n3-0059,2006,かぶせる,かぶせる,đậy lên; trùm lên,kabuseru,,true,3,,51
+n3-0060,2007,くるむ,くるむ,gói; bọc,kurumu,,true,3,,51
+n3-0061,2008,ホイル,ホイル,giấy bạc (giấy nhôm),hoiru,,true,3,,51
+n3-0062,2009,おたま,おたま,cái muôi; vá múc canh,otama,,true,3,,51
+n3-0063,2010,フライパン,フライパン,chảo,furaipan,,true,3,,51
+n3-0064,2011,フライ返し,フライがえし,xẻng lật (khi chiên),furaigaeshi,PHẢN,false,3,,51
+n3-0065,2012,炊飯器,すいはんき,nồi cơm điện,suihanki,XUY PHẠN KHÍ,false,3,,51
+n3-0066,2013,しゃもじ,しゃもじ,muôi xới cơm,shamoji,,true,3,,51
+n3-0067,2014,沸く,わく,sôi (nước),waku,PHÍ,false,3,,51
+n3-0068,2015,冷ます,さます,làm nguội,samasu,LÃNH,false,3,,51
+n3-0069,2016,冷める,さめる,nguội đi,sameru,LÃNH,false,3,,51
+n3-0070,2017,炊く,たく,nấu (cơm),taku,XUY,false,3,,51
+n3-0071,2018,熱する,ねっする,đun nóng; làm nóng,nessuru,NHIỆT,false,3,,51
+n3-0072,2019,ゆでる,ゆでる,luộc,yuderu,,true,3,,51
+n3-0073,2020,いためる,いためる,xào,itameru,,true,3,,51
+n3-0074,2021,蒸す,むす,hấp,musu,CHƯNG,false,3,,51
+n3-0075,2022,こげる,こげる,bị cháy; bị khê,kogeru,,true,3,,51
+n3-0076,2023,ひっくり返す,ひっくりかえす,lật ngược; lộn ngược,hikkurikaesu,PHẢN,false,3,,51
+n3-0077,2024,裏返す,うらがえす,lật mặt trái; lộn trái,uragaesu,LÝ PHẢN,false,3,,51
+n3-0078,2025,加える,くわえる,thêm vào,kuwaeru,GIA,false,3,,51
+n3-0079,2026,振る,ふる,"rắc (muối, tiêu); vẫy; lắc",furu,CHẤN,false,3,,51
+n3-0080,2027,味見,あじみ,nếm thử,ajimi,VỊ KIẾN,false,3,,51
+n3-0081,2028,すっぱい,すっぱい,chua,suppai,,true,3,,51
+n3-0082,2029,エプロン,エプロン,tạp dề,epuron,,true,3,,51
+n3-0083,2030,ほうき,ほうき,cái chổi,houki,,true,3,,51
+n3-0084,2031,ちりとり,ちりとり,cái hốt rác,chiritori,,true,3,,51
+n3-0085,2032,ぞうきん,ぞうきん,giẻ lau,zoukin,,true,3,,51
+n3-0086,2033,バケツ,バケツ,thùng; xô,baketsu,,true,3,,51
+n3-0087,2034,ソファー,ソファー,ghế sofa,sofaa,,true,3,,51
+n3-0088,2035,どける,どける,dọn sang một bên,dokeru,,true,3,,51
+n3-0089,2036,散らかす,ちらかす,bày bừa; vứt bừa bãi,chirakasu,TÁN,false,3,,51
+n3-0090,2037,散らかる,ちらかる,bừa bộn,chirakaru,TÁN,false,3,,51
+n3-0091,2038,こぼす,こぼす,làm đổ; làm tràn,kobosu,,true,3,,51
+n3-0092,2039,こぼれる,こぼれる,bị đổ; tràn ra,koboreru,,true,3,,51
+n3-0093,2040,ほこり,ほこり,bụi,hokori,,true,3,,51
+n3-0094,2041,たまる,たまる,tích lại; ứ đọng,tamaru,,true,3,,51
+n3-0095,2042,つもる,つもる,"chất đống; phủ dày (tuyết, bụi)",tsumoru,,true,3,,51
+n3-0096,2043,掃除機,そうじき,máy hút bụi,soujiki,TẢO TRỪ CƠ,false,3,,51
+n3-0097,2044,ふきん,ふきん,khăn lau bát đĩa,fukin,,true,3,,51
+n3-0098,2045,食器,しょっき,bát đĩa,shokki,THỰC KHÍ,false,3,,51
+n3-0099,2046,ぬらす,ぬらす,làm ướt,nurasu,,true,3,,51
+n3-0100,2047,しぼる,しぼる,vắt,shiboru,,true,3,,51
+n3-0101,2048,ブラシ,ブラシ,bàn chải,burashi,,true,3,,51
+n3-0102,2049,こする,こする,chà; cọ,kosuru,,true,3,,51
+n3-0103,2050,生ゴミ,なまごみ,rác nhà bếp,namagomi,SINH,false,3,,51
+n3-0104,2051,燃えるゴミ,もえるごみ,rác cháy được,moerugomi,NHIÊN,false,3,,51
+n3-0105,2052,燃えないゴミ,もえないごみ,rác không cháy được,moenaigomi,NHIÊN,false,3,,51
+n3-0106,2053,分ける,わける,chia; phân loại,wakeru,PHÂN,false,3,,51
+n3-0107,2054,面倒,めんどう,phiền phức,mendou,DIỆN ĐẢO,false,3,,51
+n3-0108,2055,面倒くさい,めんどうくさい,phiền phức; ngại làm,mendoukusai,DIỆN ĐẢO,false,3,,51
+n3-0109,2056,スリッパ,スリッパ,dép đi trong nhà,surippa,,true,3,,51
+n3-0110,2057,そろえる,そろえる,xếp ngay ngắn; sắp cho đều,soroeru,,true,3,,51
+n3-0111,2058,物置,ものおき,nhà kho,monooki,VẬT TRÍ,false,3,,51
+n3-0112,2059,湿る,しめる,ẩm; ướt,shimeru,THẤP,false,3,,51
+n3-0113,2060,仕上がる,しあがる,hoàn thành; xong (thành phẩm),shiagaru,SĨ THƯỢNG,false,3,,51
+n3-0114,2061,ためる,ためる,tích lại; để dồn,tameru,,true,3,,51
+n3-0115,2062,干す,ほす,phơi,hosu,CAN,false,3,,51
+n3-0116,2063,乾燥機,かんそうき,máy sấy,kansouki,CÀN TÁO CƠ,false,3,,51
+n3-0117,2064,乾かす,かわかす,làm khô; hong khô,kawakasu,CÀN,false,3,,51
+n3-0118,2065,たたむ,たたむ,gấp (quần áo),tatamu,,true,3,,51
+n3-0119,2066,真っ黒,まっくろ,đen kịt,makkuro,CHÂN HẮC,false,3,,51
+n3-0120,2067,洗剤,せんざい,bột giặt; chất tẩy rửa,senzai,TẨY TỄ,false,3,,51
+n3-0121,2068,コインランドリー,コインランドリー,tiệm giặt tự động,koinrandorii,,true,3,,51
+n3-0122,2069,つるす,つるす,treo lủng lẳng,tsurusu,,true,3,,51
+n3-0123,2070,ワイシャツ,ワイシャツ,áo sơ mi (công sở),waishatsu,,true,3,,51
+n3-0124,2071,アイロン,アイロン,bàn là,airon,,true,3,,51
+n3-0125,2072,伸ばす,のばす,kéo dài; làm thẳng,nobasu,THÂN,false,3,,51
+n3-0126,2073,伸びる,のびる,dài ra; giãn ra,nobiru,THÂN,false,3,,51
+n3-0127,2074,ウール,ウール,len,uuru,,true,3,,51
+n3-0128,2075,縮む,ちぢむ,co lại,chijimu,SÚC,false,3,,51
+n3-0129,2076,ジーンズ,ジーンズ,quần jean,jiinzu,,true,3,,51
+n3-0130,2077,利口,りこう,lanh lợi; khôn ngoan,rikou,LỢI KHẨU,false,3,,51
+n3-0131,2078,人なつこい,ひとなつこい,thân thiện; dễ gần,hitonatsukoi,NHÂN,false,3,,51
+n3-0132,2079,行儀,ぎょうぎ,cách cư xử; phép tắc,gyougi,HÀNH NGHI,false,3,,51
+n3-0133,2080,生意気,なまいき,xấc xược; hỗn,namaiki,SINH Ý KHÍ,false,3,,51
+n3-0134,2081,態度,たいど,thái độ,taido,THÁI ĐỘ,false,3,,51
+n3-0135,2082,甘やかす,あまやかす,nuông chiều,amayakasu,CAM,false,3,,51
+n3-0136,2083,かわいがる,かわいがる,yêu chiều; cưng,kawaigaru,,true,3,,51
+n3-0137,2084,おんぶ,おんぶ,cõng,onbu,,true,3,,51
+n3-0138,2085,抱っこ,だっこ,bế; ẵm,dakko,BÃO,false,3,,51
+n3-0139,2086,腕,うで,cánh tay,ude,OẢN,false,3,,51
+n3-0140,2087,抱く,だく,ôm; bế,daku,BÃO,false,3,,51
+n3-0141,2088,ほえる,ほえる,sủa,hoeru,,true,3,,51
+n3-0142,2089,しっぽ,しっぽ,cái đuôi,shippo,,true,3,,51
+n3-0143,2090,うなる,うなる,gầm gừ; rên,unaru,,true,3,,51
+n3-0144,2091,穴,あな,cái lỗ; hố,ana,HUYỆT,false,3,,51
+n3-0145,2092,うめる,うめる,chôn; lấp,umeru,,true,3,,51
+n3-0146,2093,育児,いくじ,việc chăm sóc trẻ nhỏ,ikuji,DỤC NHI,false,3,,51
+n3-0147,2094,子育て,こそだて,việc nuôi dạy con cái,kosodate,TỬ DỤC,false,3,,51
+n3-0148,2095,幼児,ようじ,trẻ nhỏ,youji,ẤU NHI,false,3,,51
+n3-0149,2096,幼い,おさない,nhỏ tuổi; non nớt,osanai,ẤU,false,3,,51
+n3-0150,2097,成長,せいちょう,trưởng thành; lớn lên,seichou,THÀNH TRƯỜNG,false,3,,51
+n3-0151,2098,育つ,そだつ,lớn lên; được nuôi dạy,sodatsu,DỤC,false,3,,51
+n3-0152,2099,なでる,なでる,xoa; vuốt ve,naderu,,true,3,,51
+n3-0153,2100,尻,しり,mông,shiri,KHÀO,false,3,,51
+n3-0154,2101,たたく,たたく,đánh; vỗ; gõ,tataku,,true,3,,51
+n3-0155,2102,いたずら,いたずら,trò tinh nghịch,itazura,,true,3,,51
+n3-0156,2103,つなぐ,つなぐ,nối; nắm (tay),tsunagu,,true,3,,51
+n3-0157,2104,迷子,まいご,trẻ đi lạc,maigo,MÊ TỬ,false,3,,51
+n3-0158,2105,母親,ははおや,người mẹ,hahaoya,MẪU THÂN,false,3,,51
+n3-0159,2106,ついていく,ついていく,đi theo,tsuiteiku,,true,3,,51
+n3-0160,2107,与える,あたえる,cho; ban cho,ataeru,DỮ,false,3,,51
+n3-0161,2108,一昨日,いっさくじつ,hôm kia (trang trọng),issakujitsu,NHẤT TẠC NHẬT,false,3,,52
+n3-0162,2109,昨日,さくじつ,hôm qua (trang trọng),sakujitsu,TẠC NHẬT,false,3,,52
+n3-0163,2110,さきおととい,さきおととい,ba ngày trước,sakiototoi,,true,3,,52
+n3-0164,2111,しあさって,しあさって,ngày kia nữa (3 ngày sau),shiasatte,,true,3,,52
+n3-0165,2112,元日,がんじつ,ngày mùng một Tết,ganjitsu,NGUYÊN NHẬT,false,3,,52
+n3-0166,2113,元旦,がんたん,sáng mùng một Tết,gantan,NGUYÊN ĐÁN,false,3,,52
+n3-0167,2114,上旬,じょうじゅん,thượng tuần (10 ngày đầu tháng),joujun,THƯỢNG TUẦN,false,3,,52
+n3-0168,2115,初旬,しょじゅん,10 ngày đầu của tháng,shojun,SƠ TUẦN,false,3,,52
+n3-0169,2116,中旬,ちゅうじゅん,trung tuần (10 ngày giữa tháng),chuujun,TRUNG TUẦN,false,3,,52
+n3-0170,2117,下旬,げじゅん,hạ tuần (10 ngày cuối tháng),gejun,HẠ TUẦN,false,3,,52
+n3-0171,2118,月末,げつまつ,cuối tháng,getsumatsu,NGUYỆT MẠT,false,3,,52
+n3-0172,2119,平日,へいじつ,ngày thường (trong tuần),heijitsu,BÌNH NHẬT,false,3,,52
+n3-0173,2120,祝日,しゅくじつ,ngày lễ,shukujitsu,CHÚC NHẬT,false,3,,52
+n3-0174,2121,祭日,さいじつ,ngày lễ hội,saijitsu,TẾ NHẬT,false,3,,52
+n3-0175,2122,昨年,さくねん,năm ngoái (trang trọng),sakunen,TẠC NIÊN,false,3,,52
+n3-0176,2123,一昨年,いっさくねん,năm kia (trang trọng),issakunen,NHẤT TẠC NIÊN,false,3,,52
+n3-0177,2124,先々月,せんせんげつ,tháng trước nữa,sensengetsu,TIÊN TIÊN NGUYỆT,false,3,,52
+n3-0178,2125,先々週,せんせんしゅう,tuần trước nữa,sensenshuu,TIÊN TIÊN CHU,false,3,,52
+n3-0179,2126,年末年始,ねんまつねんし,dịp cuối năm và đầu năm mới,nenmatsunenshi,NIÊN MẠT NIÊN THUỶ,false,3,,52
+n3-0180,2127,暮れ,くれ,cuối năm; chiều tối,kure,MỘ,false,3,,52
+n3-0181,2128,休暇,きゅうか,kỳ nghỉ; nghỉ phép,kyuuka,HƯU HẠ,false,3,,52
+n3-0182,2129,調整,ちょうせい,điều chỉnh; dàn xếp,chousei,ĐIỆU CHỈNH,false,3,,52
+n3-0183,2130,変更,へんこう,thay đổi,henkou,BIẾN CANH,false,3,,52
+n3-0184,2131,ずらす,ずらす,dời; xê dịch,zurasu,,true,3,,52
+n3-0185,2132,日にち,ひにち,ngày (dự định),hinichi,NHẬT,false,3,,52
+n3-0186,2133,日程,にってい,lịch trình,nittei,NHẬT TRÌNH,false,3,,52
+n3-0187,2134,旅行会社,りょこうがいしゃ,công ty lữ hành,ryokougaisha,LỮ HÀNH HỘI XÃ,false,3,,52
+n3-0188,2135,取り消す,とりけす,hủy bỏ,torikesu,THỦ TIÊU,false,3,,52
+n3-0189,2136,つめる,つめる,nhồi; nhét (đồ),tsumeru,,true,3,,52
+n3-0190,2137,海外旅行,かいがいりょこう,du lịch nước ngoài,kaigairyokou,HẢI NGOẠI LỮ HÀNH,false,3,,52
+n3-0191,2138,国内旅行,こくないりょこう,du lịch trong nước,kokunairyokou,QUỐC NỘI LỮ HÀNH,false,3,,52
+n3-0192,2139,日帰り,ひがえり,đi về trong ngày,higaeri,NHẬT QUY,false,3,,52
+n3-0193,2140,宿泊,しゅくはく,lưu trú; nghỉ trọ,shukuhaku,TÚC BẠC,false,3,,52
+n3-0194,2141,上る,のぼる,đi lên; leo lên,noboru,THƯỢNG,false,3,,52
+n3-0195,2142,下る,くだる,đi xuống,kudaru,HẠ,false,3,,52
+n3-0196,2143,下りる,おりる,đi xuống; xuống (xe),oriru,HẠ,false,3,,52
+n3-0197,2144,下り,くだり,chiều đi xuống; tàu rời Tokyo,kudari,HẠ,false,3,,52
+n3-0198,2145,上り,のぼり,chiều đi lên; tàu về Tokyo,nobori,THƯỢNG,false,3,,52
+n3-0199,2146,列車,れっしゃ,tàu hỏa,ressha,LIỆT XA,false,3,,52
+n3-0200,2147,時刻,じこく,giờ; thời khắc,jikoku,THỜI KHẮC,false,3,,52
+n3-0201,2148,横浜,よこはま,Yokohama,yokohama,HOÀNH BANH,false,3,,52
+n3-0202,2149,行き,いき,chuyến đi; hướng đi (đến ~),iki,HÀNH,false,3,,52
+n3-0203,2150,私鉄,してつ,đường sắt tư nhân,shitetsu,TƯ THIẾT,false,3,,52
+n3-0204,2151,座席,ざせき,chỗ ngồi,zaseki,TOẠ TỊCH,false,3,,52
+n3-0205,2152,指定,してい,chỉ định,shitei,CHỈ ĐỊNH,false,3,,52
+n3-0206,2153,指定席,していせき,ghế chỉ định,shiteiseki,CHỈ ĐỊNH TỊCH,false,3,,52
+n3-0207,2154,自由席,じゆうせき,ghế tự do,jiyuuseki,TỰ DO TỊCH,false,3,,52
+n3-0208,2155,窓側,まどがわ,phía cửa sổ,madogawa,SONG TRẮC,false,3,,52
+n3-0209,2156,通路側,つうろがわ,phía lối đi,tsuurogawa,THÔNG LỘ TRẮC,false,3,,52
+n3-0210,2157,乗車券,じょうしゃけん,vé tàu xe,joushaken,THỪA XA KHOÁN,false,3,,52
+n3-0211,2158,片道切符,かたみちきっぷ,vé một chiều,katamichikippu,PHIẾN ĐẠO THIẾT PHÙ,false,3,,52
+n3-0212,2159,往復切符,おうふくきっぷ,vé khứ hồi,oufukukippu,VÃNG PHỤC THIẾT PHÙ,false,3,,52
+n3-0213,2160,特急券,とっきゅうけん,vé tàu tốc hành đặc biệt,tokkyuuken,ĐẶC CẤP KHOÁN,false,3,,52
+n3-0214,2161,料金,りょうきん,tiền phí; cước,ryoukin,LIỆU KIM,false,3,,52
+n3-0215,2162,回数券,かいすうけん,vé tập (nhiều lượt),kaisuuken,HỒI SỐ KHOÁN,false,3,,52
+n3-0216,2163,定期券,ていきけん,vé tháng; vé định kỳ,teikiken,ĐỊNH KỲ KHOÁN,false,3,,52
+n3-0217,2164,改札口,かいさつぐち,cửa soát vé,kaisatsuguchi,CẢI TRÁT KHẨU,false,3,,52
+n3-0218,2165,払い戻す,はらいもどす,hoàn tiền,haraimodosu,PHẤT LỆ,false,3,,52
+n3-0219,2166,払い戻し,はらいもどし,sự hoàn tiền,haraimodoshi,PHẤT LỆ,false,3,,52
+n3-0220,2167,ホーム,ホーム,sân ga,hoomu,,true,3,,52
+n3-0221,2168,混雑,こんざつ,đông đúc; tắc nghẽn,konzatsu,HỖN TẠP,false,3,,52
+n3-0222,2169,白線,はくせん,vạch trắng,hakusen,BẠCH TUYẾN,false,3,,52
+n3-0223,2170,内側,うちがわ,phía trong,uchigawa,NỘI TRẮC,false,3,,52
+n3-0224,2171,黄色い,きいろい,vàng (tính từ),kiiroi,HOÀNG SẮC,false,3,,52
+n3-0225,2172,外側,そとがわ,phía ngoài,sotogawa,NGOẠI TRẮC,false,3,,52
+n3-0226,2173,通過,つうか,đi qua; chạy qua (không dừng),tsuuka,THÔNG QUÁ,false,3,,52
+n3-0227,2174,乗車,じょうしゃ,lên tàu xe,jousha,THỪA XA,false,3,,52
+n3-0228,2175,下車,げしゃ,xuống tàu xe,gesha,HẠ XA,false,3,,52
+n3-0229,2176,発車,はっしゃ,(tàu xe) xuất phát,hassha,PHÁT XA,false,3,,52
+n3-0230,2177,空っぽ,からっぽ,trống rỗng,karappo,KHÔNG,false,3,,52
+n3-0231,2178,満員電車,まんいんでんしゃ,tàu chật cứng người,man'indensha,MÃN VIÊN ĐIỆN XA,false,3,,52
+n3-0232,2179,通勤,つうきん,đi làm (đi lại hằng ngày),tsuukin,THÔNG CẦN,false,3,,52
+n3-0233,2180,ゆれる,ゆれる,rung lắc; chao đảo,yureru,,true,3,,52
+n3-0234,2181,始発,しはつ,chuyến tàu đầu tiên trong ngày,shihatsu,THUỶ PHÁT,false,3,,52
+n3-0235,2182,終電,しゅうでん,chuyến tàu cuối cùng trong ngày,shuuden,CHUNG ĐIỆN,false,3,,52
+n3-0236,2183,始発駅,しはつえき,ga xuất phát,shihatsueki,THUỶ PHÁT DỊCH,false,3,,52
+n3-0237,2184,終点,しゅうてん,ga cuối,shuuten,CHUNG ĐIỂM,false,3,,52
+n3-0238,2185,各駅停車,かくえきていしゃ,tàu dừng ở mọi ga,kakuekiteisha,CÁC DỊCH ĐÌNH XA,false,3,,52
+n3-0239,2186,乗り換え,のりかえ,sự đổi tàu,norikae,THỪA HOÁN,false,3,,52
+n3-0240,2187,乗り遅れる,のりおくれる,lỡ (tàu xe),noriokureru,THỪA TRÌ,false,3,,52
+n3-0241,2188,乗り過ごす,のりすごす,"lỡ ga (vì ngủ quên, mải chuyện)",norisugosu,THỪA QUÁ,false,3,,52
+n3-0242,2189,乗り越す,のりこす,đi quá ga (rồi trả thêm tiền),norikosu,THỪA VIỆT,false,3,,52
+n3-0243,2190,乗り越し,のりこし,sự đi quá ga,norikoshi,THỪA VIỆT,false,3,,52
+n3-0244,2191,運賃,うんちん,tiền vé; cước phí,unchin,VẬN NHẪM,false,3,,52
+n3-0245,2192,精算,せいさん,thanh toán bù; tính lại,seisan,TINH TOÁN,false,3,,52
+n3-0246,2193,車掌,しゃしょう,nhân viên soát vé (trên tàu),shashou,XA CHƯỞNG,false,3,,52
+n3-0247,2194,車内,しゃない,trong xe; trong toa,shanai,XA NỘI,false,3,,52
+n3-0248,2195,アナウンス,アナウンス,thông báo (qua loa),anaunsu,,true,3,,52
+n3-0249,2196,携帯電話,けいたいでんわ,điện thoại di động,keitaidenwa,HUỀ ĐỚI ĐIỆN THOẠI,false,3,,52
+n3-0250,2197,使用,しよう,sử dụng,shiyou,SỬ DỤNG,false,3,,52
+n3-0251,2198,控える,ひかえる,hạn chế; kiềm chế,hikaeru,KHỐNG,false,3,,52
+n3-0252,2199,年寄り,としより,người cao tuổi,toshiyori,NIÊN KÝ,false,3,,52
+n3-0253,2200,ゆずる,ゆずる,nhường,yuzuru,,true,3,,52
+n3-0254,2201,老人,ろうじん,người già; lão nhân,roujin,LÃO NHÂN,false,3,,52
+n3-0255,2202,優先席,ゆうせんせき,ghế ưu tiên,yuusenseki,ƯU TIÊN TỊCH,false,3,,52
+n3-0256,2203,不自由,ふじゆう,bất tiện; khuyết tật,fujiyuu,BẤT TỰ DO,false,3,,52
+n3-0257,2204,ちかん,ちかん,kẻ sàm sỡ,chikan,,true,3,,52
+n3-0258,2205,売店,ばいてん,quầy bán hàng; ki-ốt,baiten,MẠI ĐIẾM,false,3,,52
+n3-0259,2206,フロントガラス,フロントガラス,kính chắn gió trước (xe),furontogarasu,,true,3,,52
+n3-0260,2207,ワイパー,ワイパー,cần gạt nước (kính xe ô tô),waipaa,,true,3,,52
+n3-0261,2208,ボンネット,ボンネット,nắp ca-pô (xe),bonnetto,,true,3,,52
+n3-0262,2209,ライト,ライト,đèn (xe),raito,,true,3,,52
+n3-0263,2210,バックミラー,バックミラー,gương chiếu hậu (trong xe),bakkumiraa,,true,3,,52
+n3-0264,2211,トランク,トランク,cốp xe; va li lớn,toranku,,true,3,,52
+n3-0265,2212,サイドミラー,サイドミラー,gương chiếu hậu bên hông,saidomiraa,,true,3,,52
+n3-0266,2213,助手席,じょしゅせき,ghế phụ (cạnh ghế lái),joshuseki,TRỢ THỦ TỊCH,false,3,,52
+n3-0267,2214,タイヤ,タイヤ,lốp xe,taiya,,true,3,,52
+n3-0268,2215,カーナビ,カーナビ,thiết bị dẫn đường trên ô tô,kaanabi,,true,3,,52
+n3-0269,2216,ハンドル,ハンドル,vô lăng; tay cầm,handoru,,true,3,,52
+n3-0270,2217,運転席,うんてんせき,ghế lái,untenseki,VẬN CHUYỂN TỊCH,false,3,,52
+n3-0271,2218,運転免許証,うんてんめんきょしょう,thẻ bằng lái xe,untenmenkyoshou,VẬN CHUYỂN MIỄN HỨA CHỨNG,false,3,,52
+n3-0272,2219,レンタカー,レンタカー,xe cho thuê,rentakaa,,true,3,,52
+n3-0273,2220,乗せる,のせる,cho lên xe; đặt lên,noseru,THỪA,false,3,,52
+n3-0274,2221,にぎる,にぎる,nắm; cầm,nigiru,,true,3,,52
+n3-0275,2222,ブレーキ,ブレーキ,phanh,bureeki,,true,3,,52
+n3-0276,2223,急ブレーキ,きゅうブレーキ,phanh gấp,kyuubureeki,CẤP,false,3,,52
+n3-0277,2224,ガソリンスタンド,ガソリンスタンド,trạm xăng,gasorinsutando,,true,3,,52
+n3-0278,2225,高速,こうそく,cao tốc; đường cao tốc,kousoku,CAO TỐC,false,3,,52
+n3-0279,2226,パンク,パンク,thủng lốp,panku,,true,3,,52
+n3-0280,2227,通行止め,つうこうどめ,không lưu thông,tsuukoudome,THÔNG HÀNH CHỈ,false,3,,52
+n3-0281,2228,四つ角,よつかど,ngã tư (góc giao nhau),yotsukado,TỨ GIÁC,false,3,,52
+n3-0282,2229,工事中,こうじちゅう,đang thi công,koujichuu,CÔNG SỰ TRUNG,false,3,,52
+n3-0283,2230,踏切,ふみきり,chỗ chắn tàu,fumikiri,ĐẠP THIẾT,false,3,,52
+n3-0284,2231,横断歩道,おうだんほどう,vạch qua đường cho người đi bộ,oudanhodou,HOÀNH ĐOẠN BỘ ĐẠO,false,3,,52
+n3-0285,2232,停留所,ていりゅうじょ,bến xe buýt; trạm dừng,teiryuujo,ĐÌNH LƯU SỞ,false,3,,52
+n3-0286,2233,一方通行,いっぽうつうこう,lưu thông một chiều,ippoutsuukou,NHẤT PHƯƠNG THÔNG HÀNH,false,3,,52
+n3-0287,2234,線路,せんろ,đường ray,senro,TUYẾN LỘ,false,3,,52
+n3-0288,2235,渋滞,じゅうたい,kẹt xe,juutai,SÁP TRỆ,false,3,,52
+n3-0289,2236,道路,どうろ,đường sá,douro,ĐẠO LỘ,false,3,,52
+n3-0290,2237,混む,こむ,đông đúc,komu,HỖN,false,3,,52
+n3-0291,2238,回り道,まわりみち,đường vòng,mawarimichi,HỒI ĐẠO,false,3,,52
+n3-0292,2239,遠回り,とおまわり,đi đường vòng,toomawari,VIỄN HỒI,false,3,,52
+n3-0293,2240,近道,ちかみち,đường tắt,chikamichi,CẬN ĐẠO,false,3,,52
+n3-0294,2241,突き当たり,つきあたり,cuối đường,tsukiatari,ĐỘT ĐƯƠNG,false,3,,52
+n3-0295,2242,停車,ていしゃ,(xe) dừng lại,teisha,ĐÌNH XA,false,3,,52
+n3-0296,2243,越える,こえる,vượt qua,koeru,VIỆT,false,3,,52
+n3-0297,2244,追い越す,おいこす,vượt (xe),oikosu,TRUY VIỆT,false,3,,52
+n3-0298,2245,時速,じそく,tốc độ theo giờ,jisoku,THỜI TỐC,false,3,,52
+n3-0299,2246,スピード違反,スピードいはん,vi phạm tốc độ,supiidoihan,VI PHẢN,false,3,,52
+n3-0300,2247,捕まる,つかまる,bị bắt,tsukamaru,BỘ,false,3,,52
+n3-0301,2248,無視,むし,phớt lờ,mushi,VÔ THỊ,false,3,,52
+n3-0302,2249,信号無視,しんごうむし,vượt đèn đỏ,shingoumushi,TÍN HIỆU VÔ THỊ,false,3,,52
+n3-0303,2250,ぶつける,ぶつける,va; đâm vào,butsukeru,,true,3,,52
+n3-0304,2251,ひく,ひく,cán (xe cán),hiku,,true,3,,52
+n3-0305,2252,ななめ,ななめ,chéo; xiên,naname,,true,3,,52
+n3-0306,2253,横断,おうだん,băng qua (đường),oudan,HOÀNH ĐOẠN,false,3,,52
+n3-0307,2254,横切る,よこぎる,băng ngang qua,yokogiru,HOÀNH THIẾT,false,3,,52
+n3-0308,2255,通帳,つうちょう,sổ tài khoản ngân hàng,tsuuchou,THÔNG TRƯỚNG,false,3,,52
+n3-0309,2256,印鑑,いんかん,con dấu,inkan,ẤN GIÁM,false,3,,52
+n3-0310,2257,サイン,サイン,chữ ký,sain,,true,3,,52
+n3-0311,2258,千円札,せんえんさつ,tờ 1000 yên,sen'ensatsu,THIÊN VIÊN TRÁT,false,3,,52
+n3-0312,2259,紙幣,しへい,tiền giấy,shihei,CHỈ TỆ,false,3,,52
+n3-0313,2260,百円玉,ひゃくえんだま,đồng xu 100 yên,hyakuendama,BÁCH VIÊN NGỌC,false,3,,52
+n3-0314,2261,硬貨,こうか,tiền xu,kouka,NGẠNH HÓA,false,3,,52
+n3-0315,2262,預金,よきん,tiền gửi ngân hàng,yokin,DỰ KIM,false,3,,52
+n3-0316,2263,預ける,あずける,"gửi (tiền, đồ)",azukeru,DỰ,false,3,,52
+n3-0317,2264,引き出す,ひきだす,rút ra (tiền),hikidasu,DẪN XUẤT,false,3,,52
+n3-0318,2265,下ろす,おろす,rút (tiền); hạ xuống,orosu,HẠ,false,3,,52
+n3-0319,2266,記入,きにゅう,ghi vào; điền,kinyuu,KÝ NHẬP,false,3,,52
+n3-0320,2267,本店,ほんてん,trụ sở chính,honten,BẢN ĐIẾM,false,3,,52
+n3-0321,2268,口座,こうざ,tài khoản,kouza,KHẨU TOẠ,false,3,,52
+n3-0322,2269,振り込む,ふりこむ,chuyển khoản,furikomu,CHẤN NHẬP,false,3,,52
+n3-0323,2270,振り込み,ふりこみ,sự chuyển khoản,furikomi,CHẤN NHẬP,false,3,,52
+n3-0324,2271,公共料金,こうきょうりょうきん,"phí dịch vụ công cộng (điện, nước, ga)",koukyouryoukin,CÔNG CỘNG LIỆU KIM,false,3,,52
+n3-0325,2272,支払う,しはらう,chi trả,shiharau,CHI PHẤT,false,3,,52
+n3-0326,2273,支払い,しはらい,sự thanh toán,shiharai,CHI PHẤT,false,3,,52
+n3-0327,2274,商品,しょうひん,hàng hóa; sản phẩm,shouhin,THƯƠNG PHẨM,false,3,,52
+n3-0328,2275,代金,だいきん,tiền hàng,daikin,ĐẠI KIM,false,3,,52
+n3-0329,2276,あて名,あてな,tên người nhận,atena,DANH,false,3,,52
+n3-0330,2277,窓口,まどぐち,quầy giao dịch,madoguchi,SONG KHẨU,false,3,,52
+n3-0331,2278,両替,りょうがえ,đổi tiền,ryougae,LƯỠNG THẾ,false,3,,52
+n3-0332,2279,差出人,さしだしにん,"người gửi (thư, bưu phẩm)",sashidashinin,SAI XUẤT NHÂN,false,3,,52
+n3-0333,2280,送金,そうきん,chuyển tiền,soukin,TỐNG KIM,false,3,,52
+n3-0334,2281,仕送り,しおくり,"gửi tiền trợ cấp (cho con, gia đình)",shiokuri,SĨ TỐNG,false,3,,52
+n3-0335,2282,小包,こづつみ,bưu kiện,kozutsumi,TIỂU BAO,false,3,,52
+n3-0336,2283,手数料,てすうりょう,phí dịch vụ; phí thủ tục,tesuuryou,THỦ SỐ LIỆU,false,3,,52
+n3-0337,2284,送料,そうりょう,phí gửi; cước vận chuyển,souryou,TỐNG LIỆU,false,3,,52
+n3-0338,2285,交際,こうさい,giao du; quan hệ yêu đương,kousai,GIAO TẾ,false,3,,53
+n3-0339,2286,付き合う,つきあう,kết giao; hẹn hò; đi cùng,tsukiau,PHÓ HỢP,false,3,,53
+n3-0340,2287,仲直り,なかなおり,làm lành,nakanaori,TRỌNG TRỰC,false,3,,53
+n3-0341,2288,仲,なか,quan hệ (giữa người với người),naka,TRỌNG,false,3,,53
+n3-0342,2289,仲良し,なかよし,bạn thân; thân thiết,nakayoshi,TRỌNG LƯƠNG,false,3,,53
+n3-0343,2290,うらやましい,うらやましい,ghen tị; thèm muốn,urayamashii,,true,3,,53
+n3-0344,2291,好く,すく,thích; mến,suku,HẢO,false,3,,53
+n3-0345,2292,夢中,むちゅう,say mê; mải mê,muchuu,MỘNG TRUNG,false,3,,53
+n3-0346,2293,恋,こい,tình yêu (nam nữ),koi,LUYẾN,false,3,,53
+n3-0347,2294,もてる,もてる,được người khác giới mến; đào hoa,moteru,,true,3,,53
+n3-0348,2295,互いに,たがいに,lẫn nhau,tagaini,HỖ,false,3,,53
+n3-0349,2296,相手,あいて,đối phương; đối tác,aite,TƯƠNG THỦ,false,3,,53
+n3-0350,2297,都合,つごう,hoàn cảnh; sự thuận tiện,tsugou,ĐÔ HỢP,false,3,,53
+n3-0351,2298,付き合い,つきあい,sự giao du; quan hệ,tsukiai,PHÓ HỢP,false,3,,53
+n3-0352,2299,彼氏,かれし,bạn trai,kareshi,BỈ THỊ,false,3,,53
+n3-0353,2300,断る,ことわる,từ chối,kotowaru,ĐOẠN,false,3,,53
+n3-0354,2301,額,ひたい,cái trán,hitai,NGẠCH,false,3,,53
+n3-0355,2302,まつげ,まつげ,lông mi,matsuge,,true,3,,53
+n3-0356,2303,ほお,ほお,má (gò má),hoo,,true,3,,53
+n3-0357,2304,ほほ,ほほ,gò má (khẩu ngữ),hoho,,true,3,,53
+n3-0358,2305,ネックレス,ネックレス,dây chuyền,nekkuresu,,true,3,,53
+n3-0359,2306,唇,くちびる,môi,kuchibiru,THẦN,false,3,,53
+n3-0360,2307,まゆ,まゆ,lông mày,mayu,,true,3,,53
+n3-0361,2308,まゆげ,まゆげ,sợi lông mày,mayuge,,true,3,,53
+n3-0362,2309,まぶた,まぶた,mí mắt,mabuta,,true,3,,53
+n3-0363,2310,イヤリング,イヤリング,bông tai,iyaringu,,true,3,,53
+n3-0364,2311,ベルト,ベルト,thắt lưng,beruto,,true,3,,53
+n3-0365,2312,パンツ,パンツ,quần lót; quần,pantsu,,true,3,,53
+n3-0366,2313,したく,したく,sự chuẩn bị (sửa soạn),shitaku,,true,3,,53
+n3-0367,2314,歯みがき,はみがき,đánh răng; kem đánh răng,hamigaki,XỈ,false,3,,53
+n3-0368,2315,ドライヤー,ドライヤー,máy sấy tóc,doraiyaa,,true,3,,53
+n3-0369,2316,とかす,とかす,chải (tóc),tokasu,,true,3,,53
+n3-0370,2317,口紅,くちべに,son môi,kuchibeni,KHẨU HỒNG,false,3,,53
+n3-0371,2318,塗る,ぬる,sơn; bôi; thoa,nuru,ĐỒ,false,3,,53
+n3-0372,2319,着替える,きがえる,thay quần áo,kigaeru,TRƯỚC THẾ,false,3,,53
+n3-0373,2320,着替え,きがえ,sự thay đồ; quần áo để thay,kigae,TRƯỚC THẾ,false,3,,53
+n3-0374,2321,おしゃれ,おしゃれ,ăn diện; điệu đà,oshare,,true,3,,53
+n3-0375,2322,結ぶ,むすぶ,buộc; thắt,musubu,KẾT,false,3,,53
+n3-0376,2323,ほどく,ほどく,tháo; cởi (dây),hodoku,,true,3,,53
+n3-0377,2324,マフラー,マフラー,khăn quàng cổ,mafuraa,,true,3,,53
+n3-0378,2325,巻く,まく,quấn; cuộn,maku,QUYỂN,false,3,,53
+n3-0379,2326,はめる,はめる,"đeo (găng tay, nhẫn)",hameru,,true,3,,53
+n3-0380,2327,半そで,はんそで,tay ngắn (áo),hansode,BÁN,false,3,,53
+n3-0381,2328,長そで,ながそで,tay dài (áo),nagasode,TRƯỜNG,false,3,,53
+n3-0382,2329,無地,むじ,trơn (không họa tiết),muji,VÔ ĐỊA,false,3,,53
+n3-0383,2330,柄,がら,hoa văn; họa tiết,gara,BÍNH,false,3,,53
+n3-0384,2331,模様,もよう,hoa văn; tình hình,moyou,MÔ DẠNG,false,3,,53
+n3-0385,2332,水玉,みずたま,chấm bi,mizutama,THỦY NGỌC,false,3,,53
+n3-0386,2333,花柄,はながら,họa tiết hoa,hanagara,HOA BÍNH,false,3,,53
+n3-0387,2334,似合う,にあう,hợp; vừa,niau,TỰ HỢP,false,3,,53
+n3-0388,2335,お気に入り,おきにいり,món yêu thích,okiniiri,KHÍ NHẬP,false,3,,53
+n3-0389,2336,好む,このむ,thích; ưa,konomu,HẢO,false,3,,53
+n3-0390,2337,好み,このみ,sở thích; khẩu vị,konomi,HẢO,false,3,,53
+n3-0391,2338,目立つ,めだつ,nổi bật,medatsu,MỤC LẬP,false,3,,53
+n3-0392,2339,地味,じみ,giản dị; mộc mạc,jimi,ĐỊA VỊ,false,3,,53
+n3-0393,2340,はやり,はやり,mốt; sự thịnh hành (khẩu ngữ),hayari,,true,3,,53
+n3-0394,2341,流行,りゅうこう,thời trang; sự lưu hành,ryuukou,LƯU HÀNH,false,3,,53
+n3-0395,2342,ゆるい,ゆるい,lỏng; thoai thoải,yurui,,true,3,,53
+n3-0396,2343,きつい,きつい,chật; vất vả,kitsui,,true,3,,53
+n3-0397,2344,セール,セール,đợt giảm giá,seeru,,true,3,,53
+n3-0398,2345,バーゲン,バーゲン,đợt hạ giá,baagen,,true,3,,53
+n3-0399,2346,特売品,とくばいひん,hàng khuyến mãi,tokubaihin,ĐẶC MẠI PHẨM,false,3,,53
+n3-0400,2347,パーセント,パーセント,phần trăm,paasento,,true,3,,53
+n3-0401,2348,オフ,オフ,giảm giá (~% off); tắt,ofu,,true,3,,53
+n3-0402,2349,割引,わりびき,giảm giá,waribiki,CÁT DẪN,false,3,,53
+n3-0403,2350,売り切れる,うりきれる,bán hết,urikireru,MẠI THIẾT,false,3,,53
+n3-0404,2351,売り切れ,うりきれ,sự bán hết,urikire,MẠI THIẾT,false,3,,53
+n3-0405,2352,本物,ほんもの,đồ thật,honmono,BẢN VẬT,false,3,,53
+n3-0406,2353,ダイヤモンド,ダイヤモンド,kim cương,daiyamondo,,true,3,,53
+n3-0407,2354,偽物,にせもの,đồ giả,nisemono,NGỤY VẬT,false,3,,53
+n3-0408,2355,得,とく,lợi; có lợi,toku,ĐẮC,false,3,,53
+n3-0409,2356,損,そん,thiệt; lỗ,son,TỔN,false,3,,53
+n3-0410,2357,そろって,そろって,cùng nhau; đông đủ,sorotte,,true,3,,53
+n3-0411,2358,連れる,つれる,dẫn theo,tsureru,LIÊN,false,3,,53
+n3-0412,2359,子ども連れ,こどもづれ,dẫn theo con,kodomozure,TỬ LIÊN,false,3,,53
+n3-0413,2360,腹,はら,bụng (cách nói suồng sã),hara,PHÚC,false,3,,53
+n3-0414,2361,外食,がいしょく,ăn ngoài,gaishoku,NGOẠI THỰC,false,3,,53
+n3-0415,2362,お昼,おひる,bữa trưa; buổi trưa,ohiru,TRÚ,false,3,,53
+n3-0416,2363,昼食,ちゅうしょく,bữa trưa (trang trọng),chuushoku,TRÚ THỰC,false,3,,53
+n3-0417,2364,ランチ,ランチ,bữa trưa (ở nhà hàng),ranchi,,true,3,,53
+n3-0418,2365,雰囲気,ふんいき,bầu không khí,fun'iki,PHÂN VI KHÍ,false,3,,53
+n3-0419,2366,満席,まんせき,hết chỗ (ngồi),manseki,MÃN TỊCH,false,3,,53
+n3-0420,2367,列,れつ,hàng; dãy,retsu,LIỆT,false,3,,53
+n3-0421,2368,行列,ぎょうれつ,hàng người xếp; đám rước,gyouretsu,HÀNH LIỆT,false,3,,53
+n3-0422,2369,禁煙席,きんえんせき,ghế cấm hút thuốc,kin'enseki,CẤM YÊN TỊCH,false,3,,53
+n3-0423,2370,喫煙席,きつえんせき,ghế hút thuốc,kitsuenseki,KHIẾT YÊN TỊCH,false,3,,53
+n3-0424,2371,ウエートレス,ウエートレス,nữ phục vụ,ueetoresu,,true,3,,53
+n3-0425,2372,おすすめ,おすすめ,món gợi ý; sự giới thiệu,osusume,,true,3,,53
+n3-0426,2373,注文,ちゅうもん,gọi món; đặt hàng,chuumon,CHÚ VĂN,false,3,,53
+n3-0427,2374,決まる,きまる,được quyết định,kimaru,QUYẾT,false,3,,53
+n3-0428,2375,デザート,デザート,món tráng miệng,dezaato,,true,3,,53
+n3-0429,2376,追加,ついか,thêm; bổ sung,tsuika,TRUY GIA,false,3,,53
+n3-0430,2377,おかわり,おかわり,"thêm một phần (bát, cốc nữa)",okawari,,true,3,,53
+n3-0431,2378,ただ,ただ,miễn phí (khẩu ngữ); chỉ,tada,,true,3,,53
+n3-0432,2379,残す,のこす,để thừa; để lại,nokosu,TÀN,false,3,,53
+n3-0433,2380,もったいない,もったいない,lãng phí; phí của,mottainai,,true,3,,53
+n3-0434,2381,何名,なんめい,mấy người (lịch sự),nanmei,HÀ DANH,false,3,,53
+n3-0435,2382,お待ちどおさま,おまちどおさま,xin lỗi đã để quý khách đợi,omachidoosama,ĐÃI,false,3,,53
+n3-0436,2383,宴会,えんかい,tiệc,enkai,YẾN HỘI,false,3,,53
+n3-0437,2384,飲み会,のみかい,buổi nhậu,nomikai,ẨM HỘI,false,3,,53
+n3-0438,2385,送別会,そうべつかい,tiệc chia tay,soubetsukai,TỐNG BIỆT HỘI,false,3,,53
+n3-0439,2386,歓迎会,かんげいかい,tiệc chào mừng,kangeikai,HOAN NGHINH HỘI,false,3,,53
+n3-0440,2387,飲み放題,のみほうだい,uống thả ga,nomihoudai,ẨM PHÓNG ĐỀ,false,3,,53
+n3-0441,2388,食べ放題,たべほうだい,ăn thả ga,tabehoudai,THỰC PHÓNG ĐỀ,false,3,,53
+n3-0442,2389,注ぐ,つぐ,"rót (rượu, trà)",tsugu,CHÚ,false,3,,53
+n3-0443,2390,注ぐ,そそぐ,rót; đổ; dồn (sức),sosogu,CHÚ,false,3,,53
+n3-0444,2391,盛り上がる,もりあがる,sôi nổi; phồng lên,moriagaru,THỊNH THƯỢNG,false,3,,53
+n3-0445,2392,土,つち,đất,tsuchi,THỔ,false,3,,53
+n3-0446,2393,泡,あわ,bọt,awa,BÀO,false,3,,53
+n3-0447,2394,あふれる,あふれる,tràn ra; tràn đầy,afureru,,true,3,,53
+n3-0448,2395,一気に,いっきに,một hơi; một mạch,ikkini,NHẤT KHÍ,false,3,,53
+n3-0449,2396,ウィスキー,ウィスキー,rượu whisky,wisukii,,true,3,,53
+n3-0450,2397,水割り,みずわり,rượu pha nước,mizuwari,THỦY CÁT,false,3,,53
+n3-0451,2398,チーズ,チーズ,phô mai,chiizu,,true,3,,53
+n3-0452,2399,よっぱらう,よっぱらう,say xỉn,yopparau,,true,3,,53
+n3-0453,2400,よっぱらい,よっぱらい,người say rượu,yopparai,,true,3,,53
+n3-0454,2401,あばれる,あばれる,quậy phá; nổi loạn,abareru,,true,3,,53
+n3-0455,2402,やかましい,やかましい,ồn ào; khó tính,yakamashii,,true,3,,53
+n3-0456,2403,そうぞうしい,そうぞうしい,ồn ào; náo động,souzoushii,,true,3,,53
+n3-0457,2404,煙い,けむい,đầy khói; cay mắt vì khói,kemui,YÊN,false,3,,53
+n3-0458,2405,煙たい,けむたい,ngột ngạt vì khói; khó gần,kemutai,YÊN,false,3,,53
+n3-0459,2406,グラス,グラス,ly; cốc thủy tinh,gurasu,,true,3,,53
+n3-0460,2407,割る,わる,làm vỡ; chia,waru,CÁT,false,3,,53
+n3-0461,2408,ビールびん,ビールびん,chai bia,biirubin,,true,3,,53
+n3-0462,2409,倒す,たおす,làm đổ; làm ngã,taosu,ĐẢO,false,3,,53
+n3-0463,2410,客,きゃく,khách,kyaku,KHÁCH,false,3,,53
+n3-0464,2411,迷惑,めいわく,phiền hà; làm phiền,meiwaku,MÊ HOẶC,false,3,,53
+n3-0465,2412,レジ,レジ,quầy tính tiền,reji,,true,3,,53
+n3-0466,2413,勘定,かんじょう,sự tính tiền; thanh toán,kanjou,KHÁM ĐỊNH,false,3,,53
+n3-0467,2414,済ませる,すませる,hoàn tất; giải quyết cho xong,sumaseru,TẾ,false,3,,53
+n3-0468,2415,お勘定,おかんじょう,hóa đơn (lịch sự); tính tiền,okanjou,KHÁM ĐỊNH,false,3,,53
+n3-0469,2416,別々,べつべつ,riêng rẽ,betsubetsu,BIỆT BIỆT,false,3,,53
+n3-0470,2417,割り勘,わりかん,chia đều tiền,warikan,CÁT KHÁM,false,3,,53
+n3-0471,2418,おごる,おごる,đãi; khao,ogoru,,true,3,,53
+n3-0472,2419,おごり,おごり,sự đãi; bữa khao,ogori,,true,3,,53
+n3-0473,2420,有効期限,ゆうこうきげん,thời hạn hiệu lực,yuukoukigen,HỮU HIỆU KỲ HẠN,false,3,,53
+n3-0474,2421,くずす,くずす,đổi tiền lẻ; phá vỡ,kuzusu,,true,3,,53
+n3-0475,2422,レシート,レシート,hóa đơn mua hàng,reshiito,,true,3,,53
+n3-0476,2423,ぜいたく,ぜいたく,xa xỉ,zeitaku,,true,3,,53
+n3-0477,2424,むだづかい,むだづかい,tiêu xài phung phí,mudazukai,,true,3,,53
+n3-0478,2425,請求書,せいきゅうしょ,hóa đơn yêu cầu thanh toán,seikyuusho,THỈNH CẦU THƯ,false,3,,53
+n3-0479,2426,費用,ひよう,chi phí,hiyou,PHÍ DỤNG,false,3,,53
+n3-0480,2427,生活費,せいかつひ,phí sinh hoạt,seikatsuhi,SINH HOẠT PHÍ,false,3,,53
+n3-0481,2428,不足,ふそく,thiếu; không đủ,fusoku,BẤT TÚC,false,3,,53
+n3-0482,2429,交通費,こうつうひ,phí đi lại,koutsuuhi,GIAO THÔNG PHÍ,false,3,,53
+n3-0483,2430,足りない,たりない,không đủ,tarinai,TÚC,false,3,,53
+n3-0484,2431,食費,しょくひ,tiền ăn,shokuhi,THỰC PHÍ,false,3,,53
+n3-0485,2432,節約,せつやく,tiết kiệm,setsuyaku,TIẾT ƯỚC,false,3,,53
+n3-0486,2433,省く,はぶく,cắt bỏ; lược bớt,habuku,TỈNH,false,3,,53
+n3-0487,2434,貧乏,びんぼう,nghèo khó,binbou,BẦN PHẠP,false,3,,53
+n3-0488,2435,金持ち,かねもち,người giàu,kanemochi,KIM TRÌ,false,3,,53
+n3-0489,2436,貧しい,まずしい,nghèo nàn; thiếu thốn,mazushii,BẦN,false,3,,53
+n3-0490,2437,借金,しゃっきん,nợ; vay tiền,shakkin,TÁ KIM,false,3,,53
+n3-0491,2438,科目,かもく,môn học,kamoku,KHOA MỤC,false,3,,54
+n3-0492,2439,教科,きょうか,môn học (trong chương trình),kyouka,GIÁO KHOA,false,3,,54
+n3-0493,2440,得意,とくい,giỏi; sở trường,tokui,ĐẮC Ý,false,3,,54
+n3-0494,2441,苦手,にがて,kém; không giỏi,nigate,KHỔ THỦ,false,3,,54
+n3-0495,2442,国語,こくご,quốc ngữ (môn tiếng Nhật),kokugo,QUỐC NGỮ,false,3,,54
+n3-0496,2443,算数,さんすう,số học,sansuu,TOÁN SỐ,false,3,,54
+n3-0497,2444,理科,りか,môn khoa học tự nhiên,rika,LÝ KHOA,false,3,,54
+n3-0498,2445,体育,たいいく,môn thể dục,taiiku,THỂ DỤC,false,3,,54
+n3-0499,2446,私立高校,しりつこうこう,trường cấp ba tư thục,shiritsukoukou,TƯ LẬP CAO HIỆU,false,3,,54
+n3-0500,2447,公立高校,こうりつこうこう,trường cấp ba công lập,kouritsukoukou,CÔNG LẬP CAO HIỆU,false,3,,54
+n3-0501,2448,国立大学,こくりつだいがく,đại học quốc lập,kokuritsudaigaku,QUỐC LẬP ĐẠI HỌC,false,3,,54
+n3-0502,2449,給食,きゅうしょく,"bữa ăn tập thể (ở trường, cơ quan)",kyuushoku,CẤP THỰC,false,3,,54
+n3-0503,2450,時間割,じかんわり,thời khóa biểu (giờ học),jikanwari,THỜI GIAN CÁT,false,3,,54
+n3-0504,2451,入学式,にゅうがくしき,lễ nhập học,nyuugakushiki,NHẬP HỌC THỨC,false,3,,54
+n3-0505,2452,卒業式,そつぎょうしき,lễ tốt nghiệp,sotsugyoushiki,TỐT NGHIỆP THỨC,false,3,,54
+n3-0506,2453,出席,しゅっせき,tham dự,shusseki,XUẤT TỊCH,false,3,,54
+n3-0507,2454,欠席,けっせき,vắng mặt,kesseki,KHIẾM TỊCH,false,3,,54
+n3-0508,2455,通学,つうがく,đi học (hằng ngày),tsuugaku,THÔNG HỌC,false,3,,54
+n3-0509,2456,学期,がっき,học kỳ,gakki,HỌC KỲ,false,3,,54
+n3-0510,2457,前期,ぜんき,kỳ đầu,zenki,TIỀN KỲ,false,3,,54
+n3-0511,2458,後期,こうき,kỳ sau,kouki,HẬU KỲ,false,3,,54
+n3-0512,2459,学年,がくねん,năm học; khối lớp,gakunen,HỌC NIÊN,false,3,,54
+n3-0513,2460,自習,じしゅう,tự học,jishuu,TỰ TẬP,false,3,,54
+n3-0514,2461,けずる,けずる,gọt; bào,kezuru,,true,3,,54
+n3-0515,2462,物差し,ものさし,thước,monosashi,VẬT SAI,false,3,,54
+n3-0516,2463,定規,じょうぎ,thước kẻ,jougi,ĐỊNH QUY,false,3,,54
+n3-0517,2464,合計,ごうけい,tổng cộng,goukei,HỢP KẾ,false,3,,54
+n3-0518,2465,足し算,たしざん,phép cộng,tashizan,TÚC TOÁN,false,3,,54
+n3-0519,2466,足す,たす,cộng; thêm,tasu,TÚC,false,3,,54
+n3-0520,2467,引き算,ひきざん,phép trừ,hikizan,DẪN TOÁN,false,3,,54
+n3-0521,2468,かけ算,かけざん,phép nhân,kakezan,TOÁN,false,3,,54
+n3-0522,2469,割り算,わりざん,phép chia,warizan,CÁT TOÁN,false,3,,54
+n3-0523,2470,学部,がくぶ,khoa (đại học),gakubu,HỌC BỘ,false,3,,54
+n3-0524,2471,受験,じゅけん,dự thi,juken,THỤ NGHIỆM,false,3,,54
+n3-0525,2472,文学部,ぶんがくぶ,khoa văn,bungakubu,VĂN HỌC BỘ,false,3,,54
+n3-0526,2473,経済学部,けいざいがくぶ,khoa kinh tế,keizaigakubu,KINH TẾ HỌC BỘ,false,3,,54
+n3-0527,2474,法学部,ほうがくぶ,khoa luật,hougakubu,PHÁP HỌC BỘ,false,3,,54
+n3-0528,2475,理工学部,りこうがくぶ,khoa khoa học kỹ thuật,rikougakubu,LÝ CÔNG HỌC BỘ,false,3,,54
+n3-0529,2476,医学部,いがくぶ,khoa y,igakubu,Y HỌC BỘ,false,3,,54
+n3-0530,2477,学科,がっか,chuyên ngành; môn học,gakka,HỌC KHOA,false,3,,54
+n3-0531,2478,専攻,せんこう,chuyên ngành; học chuyên ngành,senkou,CHUYÊN CÔNG,false,3,,54
+n3-0532,2479,経済学,けいざいがく,kinh tế học,keizaigaku,KINH TẾ HỌC,false,3,,54
+n3-0533,2480,政治学,せいじがく,chính trị học,seijigaku,CHÍNH TRỊ HỌC,false,3,,54
+n3-0534,2481,心理学,しんりがく,tâm lý học,shinrigaku,TÂM LÝ HỌC,false,3,,54
+n3-0535,2482,言語学,げんごがく,ngôn ngữ học,gengogaku,NGÔN NGỮ HỌC,false,3,,54
+n3-0536,2483,物理学,ぶつりがく,vật lý học,butsurigaku,VẬT LÝ HỌC,false,3,,54
+n3-0537,2484,ゼミ,ゼミ,lớp chuyên đề (seminar),zemi,,true,3,,54
+n3-0538,2485,単位,たんい,tín chỉ; đơn vị,tan'i,ĐƠN VỊ,false,3,,54
+n3-0539,2486,補習,ほしゅう,học phụ đạo,hoshuu,BỔ TẬP,false,3,,54
+n3-0540,2487,補講,ほこう,buổi dạy bù,hokou,BỔ GIẢNG,false,3,,54
+n3-0541,2488,進学,しんがく,học lên (cấp cao hơn),shingaku,TIẾN HỌC,false,3,,54
+n3-0542,2489,受かる,うかる,thi đỗ,ukaru,THỤ,false,3,,54
+n3-0543,2490,不合格,ふごうかく,thi trượt,fugoukaku,BẤT HỢP CÁCH,false,3,,54
+n3-0544,2491,授業料,じゅぎょうりょう,học phí,jugyouryou,THỤ NGHIỆP LIỆU,false,3,,54
+n3-0545,2492,学費,がくひ,chi phí học tập,gakuhi,HỌC PHÍ,false,3,,54
+n3-0546,2493,奨学金,しょうがくきん,học bổng,shougakukin,TƯỞNG HỌC KIM,false,3,,54
+n3-0547,2494,大学教授,だいがくきょうじゅ,giáo sư đại học,daigakukyouju,ĐẠI HỌC GIÁO THỤ,false,3,,54
+n3-0548,2495,学者,がくしゃ,học giả,gakusha,HỌC GIẢ,false,3,,54
+n3-0549,2496,授業中,じゅぎょうちゅう,trong giờ học,jugyouchuu,THỤ NGHIỆP TRUNG,false,3,,54
+n3-0550,2497,居眠り,いねむり,ngủ gật,inemuri,CƯ MIÊN,false,3,,54
+n3-0551,2498,サボる,サボる,"trốn (học, việc)",saboru,,true,3,,54
+n3-0552,2499,休学,きゅうがく,bảo lưu; tạm nghỉ học,kyuugaku,HƯU HỌC,false,3,,54
+n3-0553,2500,見直す,みなおす,xem lại; đánh giá lại,minaosu,KIẾN TRỰC,false,3,,54
+n3-0554,2501,見直し,みなおし,sự xem lại,minaoshi,KIẾN TRỰC,false,3,,54
+n3-0555,2502,間違う,まちがう,nhầm; sai,machigau,GIAN VI,false,3,,54
+n3-0556,2503,書き直す,かきなおす,viết lại,kakinaosu,THƯ TRỰC,false,3,,54
+n3-0557,2504,仕上げる,しあげる,hoàn thành,shiageru,SĨ THƯỢNG,false,3,,54
+n3-0558,2505,提出,ていしゅつ,nộp,teishutsu,ĐỀ XUẤT,false,3,,54
+n3-0559,2506,担当,たんとう,phụ trách,tantou,ĐẢM ĐƯƠNG,false,3,,54
+n3-0560,2507,教わる,おそわる,được dạy; học từ ai,osowaru,GIÁO,false,3,,54
+n3-0561,2508,何度も,なんども,bao nhiêu lần; hết lần này đến lần khác,nandomo,HÀ ĐỘ,false,3,,54
+n3-0562,2509,くり返す,くりかえす,lặp lại,kurikaesu,PHẢN,false,3,,54
+n3-0563,2510,くり返し,くりかえし,sự lặp lại,kurikaeshi,PHẢN,false,3,,54
+n3-0564,2511,暗記,あんき,học thuộc lòng,anki,ÁM KÝ,false,3,,54
+n3-0565,2512,問う,とう,hỏi; chất vấn,tou,VẤN,false,3,,54
+n3-0566,2513,問い,とい,câu hỏi,toi,VẤN,false,3,,54
+n3-0567,2514,落ち着く,おちつく,bình tĩnh; ổn định,ochitsuku,LẠC TRƯỚC,false,3,,54
+n3-0568,2515,聞き直す,ききなおす,nghe lại,kikinaosu,VĂN TRỰC,false,3,,54
+n3-0569,2516,言い直す,いいなおす,nói lại,iinaosu,NGÔN TRỰC,false,3,,54
+n3-0570,2517,聞き取る,ききとる,nghe và nắm được,kikitoru,VĂN THỦ,false,3,,54
+n3-0571,2518,聞き取り,ききとり,bài nghe hiểu,kikitori,VĂN THỦ,false,3,,54
+n3-0572,2519,書き取る,かきとる,chép lại; ghi lại (điều nghe được),kakitoru,THƯ THỦ,false,3,,54
+n3-0573,2520,書き取り,かきとり,viết chính tả,kakitori,THƯ THỦ,false,3,,54
+n3-0574,2521,ついている,ついている,gặp may,tsuiteiru,,true,3,,54
+n3-0575,2522,済む,すむ,xong; kết thúc,sumu,TẾ,false,3,,54
+n3-0576,2523,結果,けっか,kết quả,kekka,KẾT QUẢ,false,3,,54
+n3-0577,2524,カンニング,カンニング,quay cóp,kanningu,,true,3,,54
+n3-0578,2525,下書き,したがき,bản nháp,shitagaki,HẠ THƯ,false,3,,54
+n3-0579,2526,清書,せいしょ,chép sạch,seisho,THANH THƯ,false,3,,54
+n3-0580,2527,提出期限,ていしゅつきげん,hạn nộp,teishutsukigen,ĐỀ XUẤT KỲ HẠN,false,3,,54
+n3-0581,2528,バイト,バイト,việc làm thêm (nói tắt),baito,,true,3,,54
+n3-0582,2529,パート,パート,việc bán thời gian,paato,,true,3,,54
+n3-0583,2530,コンビニ,コンビニ,cửa hàng tiện lợi,konbini,,true,3,,54
+n3-0584,2531,店員,てんいん,nhân viên bán hàng,ten'in,ĐIẾM VIÊN,false,3,,54
+n3-0585,2532,英会話,えいかいわ,hội thoại tiếng Anh,eikaiwa,ANH HỘI THOẠI,false,3,,54
+n3-0586,2533,通訳,つうやく,phiên dịch; thông dịch,tsuuyaku,THÔNG DỊCH,false,3,,54
+n3-0587,2534,事務,じむ,công việc văn phòng,jimu,SỰ VỤ,false,3,,54
+n3-0588,2535,手伝い,てつだい,sự giúp đỡ; người giúp,tetsudai,THỦ TRUYỆN,false,3,,54
+n3-0589,2536,ホームヘルパー,ホームヘルパー,người giúp việc chăm sóc tại nhà,hoomuherupaa,,true,3,,54
+n3-0590,2537,履歴書,りれきしょ,sơ yếu lý lịch,rirekisho,LÝ LỊCH THƯ,false,3,,54
+n3-0591,2538,時給,じきゅう,lương theo giờ,jikyuu,THỜI CẤP,false,3,,54
+n3-0592,2539,面接,めんせつ,phỏng vấn,mensetsu,DIỆN TIẾP,false,3,,54
+n3-0593,2540,従業員,じゅうぎょういん,nhân viên (làm công),juugyouin,TÒNG NGHIỆP VIÊN,false,3,,54
+n3-0594,2541,勤務時間,きんむじかん,giờ làm việc,kinmujikan,CẦN VỤ THỜI GIAN,false,3,,54
+n3-0595,2542,雇う,やとう,thuê; mướn (người),yatou,CỐ,false,3,,54
+n3-0596,2543,かせぐ,かせぐ,kiếm (tiền),kasegu,,true,3,,54
+n3-0597,2544,もうける,もうける,kiếm lời,moukeru,,true,3,,54
+n3-0598,2545,もうかる,もうかる,có lời; sinh lời,moukaru,,true,3,,54
+n3-0599,2546,済ます,すます,làm cho xong; xoay xở,sumasu,TẾ,false,3,,54
+n3-0600,2547,なまけ者,なまけもの,người lười biếng,namakemono,GIẢ,false,3,,54
+n3-0601,2548,働き者,はたらきもの,người chăm chỉ,hatarakimono,ĐỘNG GIẢ,false,3,,54
+n3-0602,2549,首,くび,cổ; bị đuổi việc,kubi,THỦ,false,3,,54
+n3-0603,2550,ノートパソコン,ノートパソコン,máy tính xách tay,nootopasokon,,true,3,,54
+n3-0604,2551,キーボード,キーボード,bàn phím,kiiboodo,,true,3,,54
+n3-0605,2552,マウス,マウス,chuột (máy tính),mausu,,true,3,,54
+n3-0606,2553,デスクトップ,デスクトップ,máy tính để bàn,desukutoppu,,true,3,,54
+n3-0607,2554,初心者,しょしんしゃ,người mới bắt đầu,shoshinsha,SƠ TÂM GIẢ,false,3,,54
+n3-0608,2555,入門,にゅうもん,nhập môn,nyuumon,NHẬP MÔN,false,3,,54
+n3-0609,2556,講座,こうざ,khóa học; bài giảng,kouza,GIẢNG TOẠ,false,3,,54
+n3-0610,2557,新製品,しんせいひん,sản phẩm mới,shinseihin,TÂN CHẾ PHẨM,false,3,,54
+n3-0611,2558,新品,しんぴん,hàng mới,shinpin,TÂN PHẨM,false,3,,54
+n3-0612,2559,中古,ちゅうこ,đồ cũ; đã qua sử dụng,chuuko,TRUNG CỔ,false,3,,54
+n3-0613,2560,画面,がめん,màn hình,gamen,HOẠ DIỆN,false,3,,54
+n3-0614,2561,インストール,インストール,cài đặt (phần mềm),insutooru,,true,3,,54
+n3-0615,2562,スタートボタン,スタートボタン,nút Start,sutaatobotan,,true,3,,54
+n3-0616,2563,クリック,クリック,nhấp chuột,kurikku,,true,3,,54
+n3-0617,2564,年賀状,ねんがじょう,thiệp chúc Tết,nengajou,NIÊN HẠ TRẠNG,false,3,,54
+n3-0618,2565,ネット,ネット,mạng internet,netto,,true,3,,54
+n3-0619,2566,得る,える,đạt được; thu được,eru,ĐẮC,false,3,,54
+n3-0620,2567,オークション,オークション,đấu giá,ookushon,,true,3,,54
+n3-0621,2568,出品,しゅっぴん,đưa hàng lên bán; trưng bày,shuppin,XUẤT PHẨM,false,3,,54
+n3-0622,2569,ホームページ,ホームページ,trang web,hoomupeeji,,true,3,,54
+n3-0623,2570,ブログ,ブログ,blog,burogu,,true,3,,54
+n3-0624,2571,メール,メール,email,meeru,,true,3,,54
+n3-0625,2572,受信,じゅしん,"nhận (thư, tín hiệu)",jushin,THỤ TÍN,false,3,,54
+n3-0626,2573,送信,そうしん,"gửi (thư, tín hiệu)",soushin,TỐNG TÍN,false,3,,54
+n3-0627,2574,返信,へんしん,thư trả lời; hồi âm (email),henshin,PHẢN TÍN,false,3,,54
+n3-0628,2575,転送,てんそう,chuyển tiếp,tensou,CHUYỂN TỐNG,false,3,,54
+n3-0629,2576,新規,しんき,"mới (đăng ký, tạo mới)",shinki,TÂN QUY,false,3,,54
+n3-0630,2577,作成,さくせい,soạn; tạo lập,sakusei,TÁC THÀNH,false,3,,54
+n3-0631,2578,チェック,チェック,kiểm tra,chekku,,true,3,,54
+n3-0632,2579,文字,もじ,chữ; ký tự,moji,VĂN TỰ,false,3,,54
+n3-0633,2580,変換,へんかん,chuyển đổi,henkan,BIẾN HOÁN,false,3,,54
+n3-0634,2581,挿入,そうにゅう,chèn vào,sounyuu,SÁP NHẬP,false,3,,54
+n3-0635,2582,削除,さくじょ,xóa,sakujo,TƯỚC TRỪ,false,3,,54
+n3-0636,2583,あて先,あてさき,địa chỉ nhận,atesaki,TIÊN,false,3,,54
+n3-0637,2584,件名,けんめい,tiêu đề,kenmei,KIỆN DANH,false,3,,54
+n3-0638,2585,やり取り,やりとり,trao đổi qua lại,yaritori,THỦ,false,3,,54
+n3-0639,2586,添付,てんぷ,đính kèm,tenpu,THIÊM PHÓ,false,3,,54
+n3-0640,2587,改行,かいぎょう,xuống dòng,kaigyou,CẢI HÀNH,false,3,,54
+n3-0641,2588,送信者,そうしんしゃ,người gửi (email),soushinsha,TỐNG TÍN GIẢ,false,3,,54
+n3-0642,2589,アドレス,アドレス,địa chỉ (email),adoresu,,true,3,,54
+n3-0643,2590,アドレス帳,アドレスちょう,sổ địa chỉ; danh bạ,adoresuchou,TRƯỚNG,false,3,,54
+n3-0644,2591,完了,かんりょう,hoàn thành; hoàn tất,kanryou,HOÀN LIỄU,false,3,,54
+n3-0645,2592,長女,ちょうじょ,con gái cả,choujo,TRƯỜNG NỮ,false,3,,55
+n3-0646,2593,次男,じなん,con trai thứ hai,jinan,THỨ NAM,false,3,,55
+n3-0647,2594,次女,じじょ,con gái thứ hai,jijo,THỨ NỮ,false,3,,55
+n3-0648,2595,三男,さんなん,con trai thứ ba,sannan,TAM NAM,false,3,,55
+n3-0649,2596,末っ子,すえっこ,con út,suekko,MẠT TỬ,false,3,,55
+n3-0650,2597,職場,しょくば,nơi làm việc,shokuba,CHỨC TRƯỜNG,false,3,,55
+n3-0651,2598,同僚,どうりょう,đồng nghiệp,douryou,ĐỒNG LIÊU,false,3,,55
+n3-0652,2599,上司,じょうし,cấp trên; sếp,joushi,THƯỢNG TƯ,false,3,,55
+n3-0653,2600,部下,ぶか,cấp dưới,buka,BỘ HẠ,false,3,,55
+n3-0654,2601,先輩,せんぱい,đàn anh; tiền bối,senpai,TIÊN BỐI,false,3,,55
+n3-0655,2602,後輩,こうはい,đàn em; hậu bối,kouhai,HẬU BỐI,false,3,,55
+n3-0656,2603,高校生,こうこうせい,học sinh cấp ba,koukousei,CAO HIỆU SINH,false,3,,55
+n3-0657,2604,中学生,ちゅうがくせい,học sinh trung học cơ sở,chuugakusei,TRUNG HỌC SINH,false,3,,55
+n3-0658,2605,小学生,しょうがくせい,học sinh tiểu học,shougakusei,TIỂU HỌC SINH,false,3,,55
+n3-0659,2606,主婦,しゅふ,bà nội trợ,shufu,CHỦ PHỤ,false,3,,55
+n3-0660,2607,親せき,しんせき,bà con họ hàng,shinseki,THÂN,false,3,,55
+n3-0661,2608,親類,しんるい,họ hàng thân thích,shinrui,THÂN LOẠI,false,3,,55
+n3-0662,2609,おい,おい,cháu trai (con của anh chị em),oi,,true,3,,55
+n3-0663,2610,めい,めい,cháu gái (con của anh chị em),mei,,true,3,,55
+n3-0664,2611,いとこ,いとこ,anh chị em họ,itoko,,true,3,,55
+n3-0665,2612,一人っ子,ひとりっこ,con một,hitorikko,NHẤT NHÂN TỬ,false,3,,55
+n3-0666,2613,一人息子,ひとりむすこ,con trai một,hitorimusuko,NHẤT NHÂN TỨC TỬ,false,3,,55
+n3-0667,2614,一人娘,ひとりむすめ,con gái một,hitorimusume,NHẤT NHÂN NƯƠNG,false,3,,55
+n3-0668,2615,出身,しゅっしん,xuất thân; quê quán,shusshin,XUẤT THÂN,false,3,,55
+n3-0669,2616,住まい,すまい,chỗ ở; nơi ở,sumai,TRÚ,false,3,,55
+n3-0670,2617,とんでもない,とんでもない,không dám; không có gì đâu; quá đáng,tondemonai,,true,3,,55
+n3-0672,2619,ご無沙汰,ごぶさた,lâu không liên lạc,gobusata,VÔ SA THÁI,false,3,,55
+n3-0673,2620,おかげさま,おかげさま,nhờ ơn (anh chị),okagesama,,true,3,,55
+n3-0674,2621,お気の毒に,おきのどくに,thật đáng tiếc (chia buồn),okinodokuni,KHÍ ĐỘC,false,3,,55
+n3-0675,2622,失礼します,しつれいします,xin phép; xin thất lễ,shitsureishimasu,THẤT LỄ,false,3,,55
+n3-0676,2623,お疲れさま,おつかれさま,anh chị đã vất vả rồi,otsukaresama,BÌ,false,3,,55
+n3-0677,2624,かしこい,かしこい,khôn ngoan; thông minh,kashikoi,,true,3,,55
+n3-0678,2625,礼儀正しい,れいぎただしい,lễ phép; lịch sự,reigitadashii,LỄ NGHI CHÍNH,false,3,,55
+n3-0679,2626,正直,しょうじき,thật thà; trung thực,shoujiki,CHÍNH TRỰC,false,3,,55
+n3-0680,2627,素直,すなお,ngoan ngoãn; thẳng thắn,sunao,TỐ TRỰC,false,3,,55
+n3-0681,2628,純粋,じゅんすい,trong sáng; thuần khiết,junsui,THUẦN TÚY,false,3,,55
+n3-0682,2629,かっこいい,かっこいい,phong độ,kakkoii,,true,3,,55
+n3-0683,2630,かっこ悪い,かっこわるい,không ngầu; kém cỏi,kakkowarui,ÁC,false,3,,55
+n3-0684,2631,勇気,ゆうき,dũng khí,yuuki,DŨNG KHÍ,false,3,,55
+n3-0685,2632,積極的,せっきょくてき,tích cực; chủ động,sekkyokuteki,TÍCH CỰC ĐÍCH,false,3,,55
+n3-0686,2633,消極的,しょうきょくてき,tiêu cực; thụ động,shoukyokuteki,TIÊU CỰC ĐÍCH,false,3,,55
+n3-0687,2634,美人,びじん,mỹ nhân; người đẹp,bijin,MỸ NHÂN,false,3,,55
+n3-0688,2635,スマート,スマート,thon thả; lịch lãm,sumaato,,true,3,,55
+n3-0689,2636,意地悪,いじわる,xấu bụng; hay chơi xấu,ijiwaru,Ý ĐỊA ÁC,false,3,,55
+n3-0690,2637,うそつき,うそつき,kẻ nói dối,usotsuki,,true,3,,55
+n3-0691,2638,ずるい,ずるい,láu cá; gian xảo,zurui,,true,3,,55
+n3-0692,2639,ずうずうしい,ずうずうしい,trơ tráo; mặt dày,zuuzuushii,,true,3,,55
+n3-0693,2640,しつこい,しつこい,dai dẳng; lằng nhằng,shitsukoi,,true,3,,55
+n3-0694,2641,だらしない,だらしない,lôi thôi; luộm thuộm,darashinai,,true,3,,55
+n3-0695,2642,いいかげん,いいかげん,vô trách nhiệm; qua loa,iikagen,,true,3,,55
+n3-0696,2643,無責任,むせきにん,thiếu trách nhiệm,musekinin,VÔ TRÁCH NHIỆM,false,3,,55
+n3-0697,2644,めまい,めまい,chóng mặt,memai,,true,3,,55
+n3-0698,2645,頭痛,ずつう,đau đầu,zutsuu,ĐẦU THỐNG,false,3,,55
+n3-0699,2646,痛い,いたい,đau,itai,THỐNG,false,3,,55
+n3-0700,2647,腰,こし,thắt lưng; eo,koshi,YÊU,false,3,,55
+n3-0701,2648,息,いき,hơi thở,iki,TỨC,false,3,,55
+n3-0702,2649,苦しい,くるしい,khó chịu; đau đớn; khó khăn,kurushii,KHỔ,false,3,,55
+n3-0703,2650,苦しむ,くるしむ,đau khổ; chịu đựng,kurushimu,KHỔ,false,3,,55
+n3-0704,2651,鼻,はな,mũi,hana,TỴ,false,3,,55
+n3-0705,2652,つまる,つまる,bị tắc; nghẹt,tsumaru,,true,3,,55
+n3-0706,2653,吐き気,はきけ,buồn nôn,hakike,THỔ KHÍ,false,3,,55
+n3-0707,2654,気分,きぶん,tâm trạng; cảm giác (trong người),kibun,KHÍ PHÂN,false,3,,55
+n3-0708,2655,気持ち悪い,きもちわるい,khó chịu; ghê tởm,kimochiwarui,KHÍ TRÌ ÁC,false,3,,55
+n3-0709,2656,かゆい,かゆい,ngứa,kayui,,true,3,,55
+n3-0710,2657,アレルギー,アレルギー,dị ứng,arerugii,,true,3,,55
+n3-0711,2658,患者,かんじゃ,bệnh nhân,kanja,HOẠN GIẢ,false,3,,55
+n3-0712,2659,お世話,おせわ,sự chăm sóc; giúp đỡ,osewa,THẾ THOẠI,false,3,,55
+n3-0713,2660,看護師,かんごし,y tá,kangoshi,KHÁN HỘ SƯ,false,3,,55
+n3-0714,2661,医師,いし,bác sĩ (cách nói trang trọng),ishi,Y SƯ,false,3,,55
+n3-0715,2662,花粉症,かふんしょう,dị ứng phấn hoa,kafunshou,HOA PHẤN CHỨNG,false,3,,55
+n3-0716,2663,診察,しんさつ,khám bệnh,shinsatsu,CHẨN SÁT,false,3,,55
+n3-0717,2664,うがい,うがい,súc miệng,ugai,,true,3,,55
+n3-0718,2665,治す,なおす,chữa (bệnh),naosu,TRỊ,false,3,,55
+n3-0719,2666,症状,しょうじょう,triệu chứng,shoujou,CHỨNG TRẠNG,false,3,,55
+n3-0720,2667,大した,たいした,đáng kể; to tát,taishita,ĐẠI,false,3,,55
+n3-0721,2668,手術,しゅじゅつ,phẫu thuật,shujutsu,THỦ THUẬT,false,3,,55
+n3-0722,2669,痛み,いたみ,cơn đau,itami,THỐNG,false,3,,55
+n3-0723,2670,がまん,がまん,chịu đựng; nhẫn nhịn,gaman,,true,3,,55
+n3-0724,2671,見舞い,みまい,sự thăm người ốm,mimai,KIẾN VŨ,false,3,,55
+n3-0725,2672,ため息,ためいき,tiếng thở dài,tameiki,TỨC,false,3,,55
+n3-0726,2673,流す,ながす,cho chảy; xả (nước),nagasu,LƯU,false,3,,55
+n3-0727,2674,くさい,くさい,hôi; có mùi khó chịu,kusai,,true,3,,55
+n3-0728,2675,よだれ,よだれ,nước dãi,yodare,,true,3,,55
+n3-0729,2676,しゃっくり,しゃっくり,nấc cụt,shakkuri,,true,3,,55
+n3-0730,2677,くしゃみ,くしゃみ,hắt hơi,kushami,,true,3,,55
+n3-0731,2678,あくび,あくび,ngáp,akubi,,true,3,,55
+n3-0732,2679,げっぷ,げっぷ,ợ,geppu,,true,3,,55
+n3-0733,2680,おなら,おなら,xì hơi,onara,,true,3,,55
+n3-0734,2681,体重,たいじゅう,cân nặng,taijuu,THỂ TRÙNG,false,3,,55
+n3-0735,2682,増やす,ふやす,làm tăng,fuyasu,TĂNG,false,3,,55
+n3-0736,2683,減らす,へらす,làm giảm,herasu,GIẢM,false,3,,55
+n3-0737,2684,いびき,いびき,tiếng ngáy,ibiki,,true,3,,55
+n3-0738,2685,しびれる,しびれる,tê,shibireru,,true,3,,55
+n3-0739,2686,ふるえる,ふるえる,run,furueru,,true,3,,55
+n3-0740,2687,肩,かた,vai,kata,KIÊN,false,3,,55
+n3-0741,2688,生える,はえる,mọc,haeru,SINH,false,3,,55
+n3-0742,2689,髪の毛,かみのけ,sợi tóc; mái tóc,kaminoke,PHÁT MAO,false,3,,55
+n3-0743,2690,抜ける,ぬける,rụng; tuột ra,nukeru,BẠT,false,3,,55
+n3-0744,2691,はげる,はげる,hói; tróc,hageru,,true,3,,55
+n3-0745,2692,染める,そめる,nhuộm,someru,NHIỄM,false,3,,55
+n3-0746,2693,散る,ちる,"rơi; rụng (hoa, lá)",chiru,TÁN,false,3,,55
+n3-0747,2694,枯れる,かれる,khô héo,kareru,KHÔ,false,3,,55
+n3-0748,2695,くずれる,くずれる,sụp đổ; sạt lở,kuzureru,,true,3,,55
+n3-0749,2696,険しい,けわしい,dốc đứng; hiểm trở,kewashii,HIỂM,false,3,,55
+n3-0750,2697,坂,さか,con dốc,saka,PHẢN,false,3,,55
+n3-0751,2698,つぶれる,つぶれる,bị bẹp; bị phá sản,tsubureru,,true,3,,55
+n3-0752,2699,つぶす,つぶす,đè bẹp; nghiền nát,tsubusu,,true,3,,55
+n3-0753,2700,浮く,うく,nổi; lơ lửng,uku,PHÙ,false,3,,55
+n3-0754,2701,沈む,しずむ,chìm; đắm,shizumu,TRẦM,false,3,,55
+n3-0755,2702,蒸し暑い,むしあつい,oi bức,mushiatsui,CHƯNG THỬ,false,3,,55
+n3-0756,2703,くさる,くさる,thối; hỏng,kusaru,,true,3,,55
+n3-0757,2704,匂う,におう,có mùi,niou,MÙI,false,3,,55
+n3-0758,2705,気味,きみ,cảm giác (khó chịu),kimi,KHÍ VỊ,false,3,,55
+n3-0759,2706,生き物,いきもの,sinh vật,ikimono,SINH VẬT,false,3,,55
+n3-0760,2707,親しい,したしい,thân thiết,shitashii,THÂN,false,3,,55
+n3-0761,2708,友人,ゆうじん,bạn bè,yuujin,HỮU NHÂN,false,3,,55
+n3-0762,2709,親友,しんゆう,bạn thân,shin'yuu,THÂN HỮU,false,3,,55
+n3-0763,2710,恐ろしい,おそろしい,đáng sợ; khủng khiếp,osoroshii,KHỦNG,false,3,,55
+n3-0764,2711,さびる,さびる,gỉ sét,sabiru,,true,3,,55
+n3-0765,2712,鋭い,するどい,sắc bén,surudoi,DUỆ,false,3,,55
+n3-0766,2713,鈍い,にぶい,cùn; chậm chạp,nibui,ĐỘN,false,3,,55
+n3-0767,2714,薄暗い,うすぐらい,tối mờ; lờ mờ,usugurai,BẠC ÁM,false,3,,55
+n3-0768,2715,明かり,あかり,ánh sáng; đèn,akari,MINH,false,3,,55
+n3-0769,2716,でたらめ,でたらめ,bậy bạ; linh tinh,detarame,,true,3,,55
+n3-0770,2717,突然,とつぜん,đột nhiên; đột ngột,totsuzen,ĐỘT NHIÊN,false,3,,56
+n3-0771,2718,いきなり,いきなり,bất ngờ; đột ngột,ikinari,,true,3,,56
+n3-0772,2719,泣き出す,なきだす,bật khóc,nakidasu,KHẤP XUẤT,false,3,,56
+n3-0773,2720,とたんに,とたんに,vừa mới… thì,totanni,,true,3,,56
+n3-0774,2721,とうとう,とうとう,cuối cùng; sau cùng,toutou,,true,3,,56
+n3-0775,2722,結局,けっきょく,kết cục; rốt cuộc,kekkyoku,KẾT CỤC,false,3,,56
+n3-0776,2723,努力,どりょく,nỗ lực,doryoku,NỖ LỰC,false,3,,56
+n3-0777,2724,ついに,ついに,cuối cùng thì (sau bao chờ đợi),tsuini,,true,3,,56
+n3-0778,2725,完成,かんせい,hoàn thành (tác phẩm),kansei,HOÀN THÀNH,false,3,,56
+n3-0779,2726,ふだん,ふだん,thường ngày; thường thường,fudan,,true,3,,56
+n3-0780,2727,梅雨,つゆ,mùa mưa (tháng 6),tsuyu,MAI VŨ,false,3,,56
+n3-0781,2728,時期,じき,thời kỳ,jiki,THỜI KỲ,false,3,,56
+n3-0782,2729,けっこう,けっこう,khá là; kha khá,kekkou,,true,3,,56
+n3-0783,2730,すごく,すごく,cực kỳ; rất,sugoku,,true,3,,56
+n3-0784,2731,めちゃくちゃ,めちゃくちゃ,bừa bãi; quá mức,mechakucha,,true,3,,56
+n3-0785,2732,むちゃくちゃ,むちゃくちゃ,vô lý; bừa bãi,muchakucha,,true,3,,56
+n3-0786,2733,順番,じゅんばん,thứ tự; lượt,junban,THUẬN PHIÊN,false,3,,56
+n3-0787,2734,ぜひとも,ぜひとも,nhất định (bằng mọi giá),zehitomo,,true,3,,56
+n3-0788,2735,お越し,おこし,sự đến (kính ngữ),okoshi,VIỆT,false,3,,56
+n3-0789,2736,どうか,どうか,xin làm ơn; bằng cách nào đó,douka,,true,3,,56
+n3-0790,2737,とにかく,とにかく,dù sao đi nữa,tonikaku,,true,3,,56
+n3-0791,2738,ともかく,ともかく,dù sao thì,tomokaku,,true,3,,56
+n3-0792,2739,言い訳,いいわけ,lời bào chữa; viện cớ,iiwake,NGÔN DỊCH,false,3,,56
+n3-0793,2740,一度に,いちどに,cùng một lúc,ichidoni,NHẤT ĐỘ,false,3,,56
+n3-0794,2741,いっぺんに,いっぺんに,cùng một lúc; một lần,ippenni,,true,3,,56
+n3-0795,2742,うっかり,うっかり,lơ đễnh; vô tâm,ukkari,,true,3,,56
+n3-0796,2743,すっかり,すっかり,hoàn toàn; toàn bộ,sukkari,,true,3,,56
+n3-0797,2744,やっぱり,やっぱり,quả nhiên (khẩu ngữ),yappari,,true,3,,56
+n3-0798,2745,やはり,やはり,quả nhiên; vẫn như dự đoán,yahari,,true,3,,56
+n3-0799,2746,しっかり,しっかり,vững vàng; chắc chắn,shikkari,,true,3,,56
+n3-0800,2747,すっきり,すっきり,sảng khoái; gọn gàng,sukkiri,,true,3,,56
+n3-0801,2748,さっぱり,さっぱり,sảng khoái; (không) chút nào,sappari,,true,3,,56
+n3-0802,2749,風呂,ふろ,bồn tắm; tắm,furo,PHONG LỮ,false,3,,56
+n3-0803,2750,ぐっすり,ぐっすり,(ngủ) say,gussuri,,true,3,,56
+n3-0804,2751,にっこり,にっこり,(cười) tươi,nikkori,,true,3,,56
+n3-0805,2752,そっくり,そっくり,giống như đúc,sokkuri,,true,3,,56
+n3-0806,2753,親子,おやこ,cha mẹ và con cái,oyako,THÂN TỬ,false,3,,56
+n3-0807,2754,ぼんやり,ぼんやり,lơ đãng; mơ hồ,bon'yari,,true,3,,56
+n3-0808,2755,のんびり,のんびり,thong thả; thong dong,nonbiri,,true,3,,56
+n3-0809,2756,ふと,ふと,bỗng nhiên; tình cờ,futo,,true,3,,56
+n3-0810,2757,わざと,わざと,cố ý; cố tình,wazato,,true,3,,56
+n3-0811,2758,ほっと,ほっと,nhẹ nhõm; yên tâm,hotto,,true,3,,56
+n3-0812,2759,じっと,じっと,chăm chú; im lặng (không cử động),jitto,,true,3,,56
+n3-0813,2760,ざっと,ざっと,sơ qua; đại khái,zatto,,true,3,,56
+n3-0814,2761,そっと,そっと,nhẹ nhàng; lặng lẽ,sotto,,true,3,,56
+n3-0815,2762,近づく,ちかづく,đến gần,chikazuku,CẬN,false,3,,56
+n3-0816,2763,どきどき,どきどき,hồi hộp; tim đập thình thịch,dokidoki,,true,3,,56
+n3-0817,2764,胸,むね,ngực,mune,HUNG,false,3,,56
+n3-0818,2765,いらいら,いらいら,bồn chồn; bực bội,iraira,,true,3,,56
+n3-0819,2766,はきはき,はきはき,nhanh nhẹn; rõ ràng (trong lời nói),hakihaki,,true,3,,56
+n3-0820,2767,感じ,かんじ,cảm giác; ấn tượng,kanji,CẢM,false,3,,56
+n3-0821,2768,ぶつぶつ,ぶつぶつ,làu bàu; lầm bầm,butsubutsu,,true,3,,56
+n3-0822,2769,文句,もんく,lời phàn nàn,monku,VĂN CÚ,false,3,,56
+n3-0823,2770,うろうろ,うろうろ,quanh quẩn; đi tha thẩn,urouro,,true,3,,56
+n3-0824,2771,ぶらぶら,ぶらぶら,lang thang; đung đưa,burabura,,true,3,,56
+n3-0825,2772,街,まち,phố; khu phố,machi,NHAI,false,3,,56
+n3-0826,2773,ぎりぎり,ぎりぎり,sát nút; vừa kịp,girigiri,,true,3,,56
+n3-0827,2774,最終電車,さいしゅうでんしゃ,chuyến tàu cuối,saishuudensha,TỐI CHUNG ĐIỆN XA,false,3,,56
+n3-0828,2775,締め切り,しめきり,hạn chót,shimekiri,ĐẾ THIẾT,false,3,,56
+n3-0829,2776,願書,がんしょ,đơn đăng ký,gansho,NGUYỆN THƯ,false,3,,56
+n3-0830,2777,ぴかぴか,ぴかぴか,sáng bóng; lấp lánh,pikapika,,true,3,,56
+n3-0831,2778,のろのろ,のろのろ,chầm chậm; chậm chạp,noronoro,,true,3,,56
+n3-0832,2779,ぺらぺら,ぺらぺら,lưu loát; nói tía lia,perapera,,true,3,,56
+n3-0833,2780,秘密,ひみつ,bí mật,himitsu,BÍ MẬT,false,3,,56
+n3-0834,2781,ぺこぺこ,ぺこぺこ,đói meo; khúm núm,pekopeko,,true,3,,56
+n3-0835,2782,ますます,ますます,ngày càng,masumasu,,true,3,,56
+n3-0836,2783,どんどん,どんどん,nhanh chóng; mau lẹ,dondon,,true,3,,56
+n3-0837,2784,上達,じょうたつ,tiến bộ,joutatsu,THƯỢNG ĐẠT,false,3,,56
+n3-0838,2785,そろそろ,そろそろ,sắp đến lúc; dần dần,sorosoro,,true,3,,56
+n3-0839,2786,仕方,しかた,cách làm,shikata,SĨ PHƯƠNG,false,3,,56
+n3-0840,2787,たまたま,たまたま,tình cờ; ngẫu nhiên,tamatama,,true,3,,56
+n3-0841,2788,高校時代,こうこうじだい,thời cấp ba,koukoujidai,CAO HIỆU THỜI ĐẠI,false,3,,56
+n3-0842,2789,まあまあ,まあまあ,tàm tạm; cũng được,maamaa,,true,3,,56
+n3-0843,2790,さまざま,さまざま,nhiều loại; đa dạng,samazama,,true,3,,56
+n3-0844,2791,理想,りそう,lý tưởng,risou,LÝ TƯỞNG,false,3,,56
+n3-0845,2792,出会う,であう,tình cờ gặp,deau,XUẤT HỘI,false,3,,56
+n3-0846,2793,出会い,であい,sự gặp gỡ,deai,XUẤT HỘI,false,3,,56
+n3-0847,2794,出迎える,でむかえる,ra đón,demukaeru,XUẤT NGHINH,false,3,,56
+n3-0848,2795,出迎え,でむかえ,sự ra đón,demukae,XUẤT NGHINH,false,3,,56
+n3-0849,2796,見送る,みおくる,tiễn,miokuru,KIẾN TỐNG,false,3,,56
+n3-0850,2797,見送り,みおくり,sự tiễn,miokuri,KIẾN TỐNG,false,3,,56
+n3-0851,2798,見上げる,みあげる,ngước nhìn lên,miageru,KIẾN THƯỢNG,false,3,,56
+n3-0852,2799,通り,とおり,con đường; phố,toori,THÔNG,false,3,,56
+n3-0853,2800,見下ろす,みおろす,nhìn xuống,miorosu,KIẾN HẠ,false,3,,56
+n3-0854,2801,立ち止まる,たちどまる,dừng chân; đứng lại,tachidomaru,LẬP CHỈ,false,3,,56
+n3-0855,2802,立ち上がる,たちあがる,đứng dậy,tachiagaru,LẬP THƯỢNG,false,3,,56
+n3-0856,2803,通りかかる,とおりかかる,tình cờ đi ngang qua,toorikakaru,THÔNG,false,3,,56
+n3-0857,2804,通り過ぎる,とおりすぎる,đi ngang qua; vượt qua,toorisugiru,THÔNG QUÁ,false,3,,56
+n3-0858,2805,話しかける,はなしかける,bắt chuyện,hanashikakeru,THOẠI,false,3,,56
+n3-0859,2806,話し合う,はなしあう,bàn bạc; thảo luận,hanashiau,THOẠI HỢP,false,3,,56
+n3-0860,2807,話し合い,はなしあい,cuộc thảo luận,hanashiai,THOẠI HỢP,false,3,,56
+n3-0861,2808,知り合い,しりあい,người quen,shiriai,TRI HỢP,false,3,,56
+n3-0862,2809,待ち合わせる,まちあわせる,hẹn gặp,machiawaseru,ĐÃI HỢP,false,3,,56
+n3-0863,2810,待ち合わせ,まちあわせ,cuộc hẹn gặp,machiawase,ĐÃI HỢP,false,3,,56
+n3-0864,2811,問い合わせる,といあわせる,hỏi; liên hệ hỏi,toiawaseru,VẤN HỢP,false,3,,56
+n3-0865,2812,問い合わせ,といあわせ,sự hỏi thông tin,toiawase,VẤN HỢP,false,3,,56
+n3-0866,2813,締め切る,しめきる,khóa sổ; hết hạn nhận,shimekiru,ĐẾ THIẾT,false,3,,56
+n3-0867,2814,受け付ける,うけつける,tiếp nhận,uketsukeru,THỤ PHÓ,false,3,,56
+n3-0868,2815,受け取る,うけとる,nhận; lĩnh,uketoru,THỤ THỦ,false,3,,56
+n3-0869,2816,受け取り,うけとり,biên nhận; biên lai,uketori,THỤ THỦ,false,3,,56
+n3-0870,2817,取り消し,とりけし,sự hủy bỏ,torikeshi,THỦ TIÊU,false,3,,56
+n3-0871,2818,取り出す,とりだす,lấy ra,toridasu,THỦ XUẤT,false,3,,56
+n3-0872,2819,飛び出す,とびだす,lao ra; nhảy ra,tobidasu,PHI XUẤT,false,3,,56
+n3-0873,2820,飛び込む,とびこむ,nhảy vào; lao vào,tobikomu,PHI NHẬP,false,3,,56
+n3-0874,2821,結論,けつろん,kết luận,ketsuron,KẾT LUẬN,false,3,,56
+n3-0875,2822,発売,はつばい,phát hành; bán ra,hatsubai,PHÁT MẠI,false,3,,56
+n3-0876,2823,芽,め,mầm,me,NHA,false,3,,56
+n3-0877,2824,ゴキブリ,ゴキブリ,con gián,gokiburi,,true,3,,56
+n3-0878,2825,現れる,あらわれる,xuất hiện,arawareru,HIỆN,false,3,,56
+n3-0879,2826,載る,のる,được đăng (báo); được đặt lên,noru,TẢI,false,3,,56
+n3-0880,2827,盗む,ぬすむ,trộm cắp,nusumu,ĐẠO,false,3,,56
+n3-0881,2828,運転免許,うんてんめんきょ,giấy phép lái xe,untenmenkyo,VẬN CHUYỂN MIỄN HỨA,false,3,,56
+n3-0882,2829,睡眠,すいみん,giấc ngủ,suimin,THỤY MIÊN,false,3,,56
+n3-0883,2830,新入社員,しんにゅうしゃいん,nhân viên mới,shinnyuushain,TÂN NHẬP XÃ VIÊN,false,3,,56
+n3-0884,2831,採用,さいよう,tuyển dụng; áp dụng,saiyou,THẢI DỤNG,false,3,,56
+n3-0885,2832,毛布,もうふ,chăn,moufu,MAO BỐ,false,3,,56
+n3-0886,2833,立てる,たてる,dựng; lập (kế hoạch),tateru,LẬP,false,3,,56
+n3-0887,2834,計画,けいかく,kế hoạch,keikaku,KẾ HOẠ,false,3,,56
+n3-0888,2835,効果,こうか,hiệu quả,kouka,HIỆU QUẢ,false,3,,56
+n3-0889,2836,例,れい,ví dụ; tiền lệ,rei,LỆ,false,3,,56
+n3-0890,2837,評判,ひょうばん,tiếng tăm; danh tiếng,hyouban,BÌNH PHÁN,false,3,,56
+n3-0891,2838,買い物かご,かいものかご,giỏ mua hàng,kaimonokago,MÃI VẬT,false,3,,56
+n3-0892,2839,泥,どろ,bùn,doro,NÊ,false,3,,56
+n3-0893,2840,おまけ,おまけ,quà tặng kèm; giảm giá thêm,omake,,true,3,,56
+n3-0894,2841,印,しるし,dấu; ký hiệu,shirushi,ẤN,false,3,,56
+n3-0895,2842,高齢,こうれい,cao tuổi,kourei,CAO LINH,false,3,,57
+n3-0896,2843,年上,としうえ,người lớn tuổi hơn,toshiue,NIÊN THƯỢNG,false,3,,57
+n3-0897,2844,目上,めうえ,người bề trên,meue,MỤC THƯỢNG,false,3,,57
+n3-0898,2845,生年月日,せいねんがっぴ,ngày tháng năm sinh,seinengappi,SINH NIÊN NGUYỆT NHẬT,false,3,,57
+n3-0899,2846,誕生,たんじょう,sự ra đời,tanjou,ĐẢN SINH,false,3,,57
+n3-0900,2847,年,とし,tuổi (tác),toshi,NIÊN,false,3,,57
+n3-0901,2848,故郷,こきょう,quê hương; quê nhà,kokyou,CỐ HƯƠNG,false,3,,57
+n3-0902,2849,成人,せいじん,người trưởng thành,seijin,THÀNH NHÂN,false,3,,57
+n3-0903,2850,退学,たいがく,bỏ học; thôi học,taigaku,THOÁI HỌC,false,3,,57
+n3-0904,2851,就職,しゅうしょく,có việc làm; vào làm (công ty),shuushoku,TỰU CHỨC,false,3,,57
+n3-0905,2852,退職,たいしょく,nghỉ việc,taishoku,THOÁI CHỨC,false,3,,57
+n3-0906,2853,失業,しつぎょう,thất nghiệp,shitsugyou,THẤT NGHIỆP,false,3,,57
+n3-0907,2854,学歴,がくれき,quá trình học hành; bằng cấp,gakureki,HỌC LỊCH,false,3,,57
+n3-0908,2855,観光,かんこう,du lịch; thăm quan,kankou,QUAN QUANG,false,3,,57
+n3-0909,2856,帰国,きこく,về nước,kikoku,QUY QUỐC,false,3,,57
+n3-0910,2857,帰省,きせい,về quê,kisei,QUY TỈNH,false,3,,57
+n3-0911,2858,帰宅,きたく,về nhà,kitaku,QUY TRẠCH,false,3,,57
+n3-0912,2859,徹夜,てつや,thức trắng cả đêm; thức đêm,tetsuya,TRIỆT DẠ,false,3,,57
+n3-0913,2860,身長,しんちょう,chiều cao (cơ thể),shinchou,THÂN TRƯỜNG,false,3,,57
+n3-0914,2861,思い出,おもいで,kỷ niệm; hồi ức,omoide,TƯ XUẤT,false,3,,57
+n3-0915,2862,冗談,じょうだん,đùa; nói đùa,joudan,NHŨNG ĐÀM,false,3,,57
+n3-0916,2863,遠慮,えんりょ,ngại; khách khí; kiềm chế,enryo,VIỄN LỰ,false,3,,57
+n3-0917,2864,想像,そうぞう,tưởng tượng,souzou,TƯỞNG TƯỢNG,false,3,,57
+n3-0918,2865,温度,おんど,nhiệt độ,ondo,ÔN ĐỘ,false,3,,57
+n3-0919,2866,湿度,しつど,độ ẩm,shitsudo,THẤP ĐỘ,false,3,,57
+n3-0920,2867,湿気,しっけ,hơi ẩm,shikke,THẤP KHÍ,false,3,,57
+n3-0921,2868,かび,かび,mốc,kabi,,true,3,,57
+n3-0922,2869,記事,きじ,kí sự; phóng sự,kiji,KÝ SỰ,false,3,,57
+n3-0923,2870,小銭,こぜに,tiền xu; tiền lẻ (xu),kozeni,TIỂU TIỀN,false,3,,57
+n3-0924,2871,ごちそう,ごちそう,món ăn thịnh soạn; chiêu đãi,gochisou,,true,3,,57
+n3-0925,2872,作者,さくしゃ,tác giả,sakusha,TÁC GIẢ,false,3,,57
+n3-0926,2873,制服,せいふく,đồng phục,seifuku,CHẾ PHỤC,false,3,,57
+n3-0927,2874,判,はん,con dấu (khẩu ngữ),han,PHÁN,false,3,,57
+n3-0928,2875,免許,めんきょ,bằng; giấy phép; chứng chỉ,menkyo,MIỄN HỨA,false,3,,57
+n3-0929,2876,多く,おおく,phần lớn; nhiều,ooku,ĐA,false,3,,57
+n3-0930,2877,前半,ぜんはん,nửa đầu,zenhan,TIỀN BÁN,false,3,,57
+n3-0931,2878,後半,こうはん,nửa cuối,kouhan,HẬU BÁN,false,3,,57
+n3-0932,2879,最高,さいこう,tốt nhất; cao nhất,saikou,TỐI CAO,false,3,,57
+n3-0933,2880,最低,さいてい,thấp nhất; tệ nhất,saitei,TỐI ĐÊ,false,3,,57
+n3-0934,2881,最初,さいしょ,lần đầu; lúc đầu,saisho,TỐI SƠ,false,3,,57
+n3-0935,2882,最後,さいご,phần cuối; sau cùng,saigo,TỐI HẬU,false,3,,57
+n3-0936,2883,自動,じどう,tự động,jidou,TỰ ĐỘNG,false,3,,57
+n3-0937,2884,種類,しゅるい,loại; chủng loại,shurui,CHỦNG LOẠI,false,3,,57
+n3-0938,2885,性質,せいしつ,tính chất; thuộc tính,seishitsu,TÍNH CHẤT,false,3,,57
+n3-0939,2886,番,ばん,lượt; phiên (trực),ban,PHIÊN,false,3,,57
+n3-0940,2887,値上がり,ねあがり,tăng giá,neagari,TRỊ THƯỢNG,false,3,,57
+n3-0941,2888,生,なま,sống; tươi (chưa nấu chín),nama,SINH,false,3,,57
+n3-0942,2889,渇く,かわく,khát nước; khô nẻ,kawaku,KHÁT,false,3,,58
+n3-0943,2890,嗅ぐ,かぐ,ngửi,kagu,KHỨU,false,3,,58
+n3-0944,2891,殴る,なぐる,đấm,naguru,ẨU,false,3,,58
+n3-0945,2892,ける,ける,đá,keru,,true,3,,58
+n3-0946,2893,起こる,おこる,xảy ra,okoru,KHỞI,false,3,,58
+n3-0947,2894,尋ねる,たずねる,hỏi han; hỏi thăm,tazuneru,TẦM,false,3,,58
+n3-0948,2895,叫ぶ,さけぶ,kêu; hét; hú,sakebu,KHIẾU,false,3,,58
+n3-0949,2896,黙る,だまる,im lặng,damaru,MẶC,false,3,,58
+n3-0950,2897,写る,うつる,được chụp vào; hiện lên (ảnh),utsuru,TẢ,false,3,,58
+n3-0951,2898,写す,うつす,chụp; chép lại,utsusu,TẢ,false,3,,58
+n3-0952,2899,捕まえる,つかまえる,bắt; tóm,tsukamaeru,BỘ,false,3,,58
+n3-0953,2900,直る,なおる,được sửa; khỏi,naoru,TRỰC,false,3,,58
+n3-0954,2901,生む,うむ,sinh; đẻ; tạo nên (kỷ lục),umu,SINH,false,3,,58
+n3-0955,2902,訪ねる,たずねる,đến thăm; ghé thăm,tazuneru,PHỎNG,false,3,,58
+n3-0956,2903,はやる,はやる,thịnh hành; lan rộng (bệnh),hayaru,,true,3,,58
+n3-0957,2904,経つ,たつ,(thời gian) trôi qua,tatsu,KINH,false,3,,58
+n3-0958,2905,間に合わせる,まにあわせる,làm cho kịp; xoay xở tạm,maniawaseru,GIAN HỢP,false,3,,58
+n3-0959,2906,すれ違う,すれちがう,đi lướt qua nhau; lệch nhau,surechigau,VI,false,3,,58
+n3-0960,2907,離れる,はなれる,rời xa; cách,hanareru,LY,false,3,,58
+n3-0961,2908,離す,はなす,để xa; tránh xa; làm cho cách ly,hanasu,LY,false,3,,58
+n3-0962,2909,むける,むける,bị bóc; tróc (vỏ),mukeru,,true,3,,58
+n3-0963,2910,空く,あく,trống; rảnh,aku,KHÔNG,false,3,,58
+n3-0964,2911,空ける,あける,để trống; dọn trống,akeru,KHÔNG,false,3,,58
+n3-0965,2912,冷える,ひえる,lạnh đi; nguội đi,hieru,LÃNH,false,3,,58
+n3-0966,2913,燃やす,もやす,thiêu đốt; phóng hỏa,moyasu,NHIÊN,false,3,,58
+n3-0967,2914,鳴らす,ならす,làm phát ra tiếng kêu,narasu,MINH,false,3,,58
+n3-0968,2915,役立つ,やくだつ,có ích; hữu dụng,yakudatsu,DỊCH LẬP,false,3,,58
+n3-0969,2916,役立てる,やくだてる,tận dụng; đem dùng vào việc có ích,yakudateru,DỊCH LẬP,false,3,,58
+n3-0970,2917,役に立てる,やくにたてる,vận dụng cho có ích,yakunitateru,DỊCH LẬP,false,3,,58
+n3-0971,2918,飾り,かざり,sự trang trí; đồ trang trí,kazari,SỨC,false,3,,58
+n3-0972,2919,遊び,あそび,trò chơi; cách chơi,asobi,DU,false,3,,58
+n3-0973,2920,集まり,あつまり,cuộc họp; sự tụ họp,atsumari,TẬP,false,3,,58
+n3-0974,2921,教え,おしえ,lời dạy; giáo lý,oshie,GIÁO,false,3,,58
+n3-0975,2922,踊り,おどり,điệu múa; điệu nhảy,odori,DŨNG,false,3,,58
+n3-0976,2923,思い,おもい,tâm tư; cảm xúc,omoi,TƯ,false,3,,58
+n3-0977,2924,考え,かんがえ,suy nghĩ; ý kiến,kangae,KHẢO,false,3,,58
+n3-0978,2925,片づけ,かたづけ,việc dọn dẹp,katazuke,PHIẾN,false,3,,58
+n3-0979,2926,働き,はたらき,hoạt động; công năng,hataraki,ĐỘNG,false,3,,58
+n3-0980,2927,決まり,きまり,luật lệ; quy định; quyết định,kimari,QUYẾT,false,3,,58
+n3-0981,2928,騒ぎ,さわぎ,ồn ào; om xòm,sawagi,TAO,false,3,,58
+n3-0982,2929,知らせ,しらせ,tin tức; thông báo,shirase,TRI,false,3,,58
+n3-0983,2930,頼み,たのみ,yêu cầu; đề nghị; nhờ vả,tanomi,LẠI,false,3,,58
+n3-0984,2931,疲れ,つかれ,sự mệt mỏi,tsukare,BÌ,false,3,,58
+n3-0985,2932,違い,ちがい,sự khác biệt,chigai,VI,false,3,,58
+n3-0986,2933,続き,つづき,phần tiếp theo,tsuzuki,TỤC,false,3,,58
+n3-0987,2934,帰り,かえり,lúc về; đường về,kaeri,QUY,false,3,,58
+n3-0988,2935,急ぎ,いそぎ,sự gấp gáp,isogi,CẤP,false,3,,58
+n3-0989,2936,遅れ,おくれ,sự chậm trễ,okure,TRÌ,false,3,,58
+n3-0990,2937,貸し,かし,khoản cho vay; ân tình (người khác nợ mình),kashi,THẢI,false,3,,58
+n3-0991,2938,借り,かり,khoản vay; món nợ,kari,TÁ,false,3,,58
+n3-0992,2939,勝ち,かち,chiến thắng,kachi,THẮNG,false,3,,58
+n3-0993,2940,負け,まけ,thất bại; thua,make,PHỤ,false,3,,58
+n3-0994,2941,迎え,むかえ,sự đón; người đến đón,mukae,NGHINH,false,3,,58
+n3-0995,2942,始まり,はじまり,sự khởi đầu,hajimari,THUỶ,false,3,,58
+n3-0996,2943,戻り,もどり,sự trở về,modori,LỆ,false,3,,58
+n3-0997,2944,別れ,わかれ,sự chia ly,wakare,BIỆT,false,3,,58
+n3-0998,2945,喜び,よろこび,niềm vui,yorokobi,HỶ,false,3,,58
+n3-0999,2946,笑い,わらい,tiếng cười,warai,TIẾU,false,3,,58
+n3-1000,2947,驚き,おどろき,sự ngạc nhiên,odoroki,KINH,false,3,,58
+n3-1001,2948,怒り,いかり,cơn giận,ikari,NỘ,false,3,,58
+n3-1002,2949,悲しみ,かなしみ,nỗi buồn,kanashimi,BI,false,3,,58
+n3-1003,2950,退屈,たいくつ,buồn chán; nhàm chán,taikutsu,THOÁI KHUẤT,false,3,,58
+n3-1004,2951,平気,へいき,bình thản; không sao cả,heiki,BÌNH KHÍ,false,3,,58
+n3-1005,2952,悔しい,くやしい,cay cú; đáng tiếc; ân hận,kuyashii,HỐI,false,3,,58
+n3-1006,2953,我慢強い,がまんづよい,kiên trì; kiên nhẫn,gamanzuyoi,NGÃ MẠN CƯỜNG,false,3,,58
+n3-1007,2954,けち,けち,keo kiệt,kechi,,true,3,,58
+n3-1008,2955,わがまま,わがまま,ích kỷ; bướng bỉnh; cố chấp,wagamama,,true,3,,58
+n3-1009,2956,満足,まんぞく,thỏa mãn,manzoku,MÃN TÚC,false,3,,58
+n3-1010,2957,不満,ふまん,bất mãn,fuman,BẤT MÃN,false,3,,58
+n3-1011,2958,不安,ふあん,bất an,fuan,BẤT AN,false,3,,58
+n3-1012,2959,不注意,ふちゅうい,không chú ý,fuchuui,BẤT CHÚ Ý,false,3,,58
+n3-1013,2960,失礼,しつれい,thất lễ; vô lễ,shitsurei,THẤT LỄ,false,3,,58
+n3-1014,2961,当然,とうぜん,đương nhiên; tất nhiên,touzen,ĐƯƠNG NHIÊN,false,3,,58
+n3-1015,2962,意外,いがい,không ngờ đến; ngoài dự tính,igai,Ý NGOẠI,false,3,,58
+n3-1016,2963,派手,はで,lòe loẹt,hade,PHÁI THỦ,false,3,,58
+n3-1017,2964,まし,まし,đỡ hơn; khá hơn,mashi,,true,3,,58
+n3-1018,2965,自由,じゆう,sự tự do,jiyuu,TỰ DO,false,3,,58
+n3-1019,2966,暖まる,あたたまる,ấm lên,atatamaru,NOÃN,false,3,,58
+n3-1020,2967,高まる,たかまる,cao lên; được nâng lên,takamaru,CAO,false,3,,58
+n3-1021,2968,高める,たかめる,làm cao lên; nâng cao,takameru,CAO,false,3,,58
+n3-1022,2969,強まる,つよまる,mạnh lên; khỏe lên,tsuyomaru,CƯỜNG,false,3,,58
+n3-1023,2970,強める,つよめる,làm mạnh lên; khỏe lên,tsuyomeru,CƯỜNG,false,3,,58
+n3-1024,2971,弱まる,よわまる,yếu đi,yowamaru,NHƯỢC,false,3,,58
+n3-1025,2972,弱める,よわめる,làm yếu đi,yowameru,NHƯỢC,false,3,,58
+n3-1026,2973,広まる,ひろまる,được lan truyền,hiromaru,QUẢNG,false,3,,58
+n3-1027,2974,広める,ひろめる,loan tin; truyền bá,hiromeru,QUẢNG,false,3,,58
+n3-1028,2975,深まる,ふかまる,sâu hơn; sâu sắc thêm,fukamaru,THÂM,false,3,,58
+n3-1029,2976,深める,ふかめる,làm sâu thêm,fukameru,THÂM,false,3,,58
+n3-1030,2977,世話,せわ,chăm sóc; trông nom,sewa,THẾ THOẠI,false,3,,59
+n3-1031,2978,家庭,かてい,gia đình (tổ ấm),katei,GIA ĐÌNH,false,3,,59
+n3-1032,2979,お詫び,おわび,lời xin lỗi,owabi,SÁ,false,3,,59
+n3-1033,2980,おじぎ,おじぎ,cúi chào,ojigi,,true,3,,59
+n3-1034,2981,握手,あくしゅ,bắt tay,akushu,ÁC THỦ,false,3,,59
+n3-1035,2982,経営,けいえい,kinh doanh; điều hành (công ty),keiei,KINH DOANH,false,3,,59
+n3-1036,2983,反省,はんせい,tự kiểm điểm mình,hansei,PHẢN TỈNH,false,3,,59
+n3-1037,2984,実行,じっこう,thực hành,jikkou,THẬT HÀNH,false,3,,59
+n3-1038,2985,進歩,しんぽ,tiến bộ; sự tiến bộ,shinpo,TIẾN BỘ,false,3,,59
+n3-1039,2986,変化,へんか,thay đổi; biến hóa,henka,BIẾN HÓA,false,3,,59
+n3-1040,2987,発達,はったつ,phát triển,hattatsu,PHÁT ĐẠT,false,3,,59
+n3-1041,2988,体力,たいりょく,thể lực,tairyoku,THỂ LỰC,false,3,,59
+n3-1042,2989,出場,しゅつじょう,tham gia thi đấu; ra sân,shutsujou,XUẤT TRƯỜNG,false,3,,59
+n3-1043,2990,活躍,かつやく,hoạt động tích cực; tỏa sáng,katsuyaku,HOẠT DƯỢC,false,3,,59
+n3-1044,2991,応援,おうえん,cổ vũ,ouen,ỨNG VIỆN,false,3,,59
+n3-1045,2992,拍手,はくしゅ,vỗ tay,hakushu,PHÁCH THỦ,false,3,,59
+n3-1046,2993,交換,こうかん,trao đổi,koukan,GIAO HOÁN,false,3,,59
+n3-1047,2994,宣伝,せんでん,tuyên truyền,senden,TUYÊN TRUYỆN,false,3,,59
+n3-1048,2995,広告,こうこく,quảng cáo,koukoku,QUẢNG CÁO,false,3,,59
+n3-1049,2996,注目,ちゅうもく,chú ý; quan tâm,chuumoku,CHÚ MỤC,false,3,,59
+n3-1050,2997,伝言,でんごん,lời nhắn (nhắn lại qua người khác),dengon,TRUYỆN NGÔN,false,3,,59
+n3-1051,2998,報告,ほうこく,báo cáo (trình lên),houkoku,BÁO CÁO,false,3,,59
+n3-1052,2999,録画,ろくが,ghi hình,rokuga,LỤC HOẠ,false,3,,59
+n3-1053,3000,衝突,しょうとつ,xung đột,shoutotsu,XUNG ĐỘT,false,3,,59
+n3-1054,3001,被害,ひがい,thiệt hại,higai,BỊ HẠI,false,3,,59
+n3-1055,3002,停電,ていでん,mất điện,teiden,ĐÌNH ĐIỆN,false,3,,59
+n3-1056,3003,自信,じしん,tự tin,jishin,TỰ TÍN,false,3,,59
+n3-1057,3004,自慢,じまん,khoe khoang; tự hào,jiman,TỰ MẠN,false,3,,59
+n3-1058,3005,感心,かんしん,thán phục; ngưỡng mộ,kanshin,CẢM TÂM,false,3,,59
+n3-1059,3006,感動,かんどう,cảm động,kandou,CẢM ĐỘNG,false,3,,59
+n3-1060,3007,興奮,こうふん,hưng phấn,koufun,HỨNG PHẤN,false,3,,59
+n3-1061,3008,感想,かんそう,cảm tưởng,kansou,CẢM TƯỞNG,false,3,,59
+n3-1062,3009,予想,よそう,dự đoán,yosou,DỰ TƯỞNG,false,3,,59
+n3-1063,3010,解決,かいけつ,giải quyết,kaiketsu,GIẢI QUYẾT,false,3,,59
+n3-1064,3011,理解,りかい,lý giải; hiểu,rikai,LÝ GIẢI,false,3,,59
+n3-1065,3012,団体,だんたい,đoàn thể,dantai,ĐOÀN THỂ,false,3,,59
+n3-1066,3013,選挙,せんきょ,bầu cử,senkyo,TUYỂN CỬ,false,3,,59
+n3-1067,3014,税金,ぜいきん,thuế,zeikin,THUẾ KIM,false,3,,59
+n3-1068,3015,責任,せきにん,trách nhiệm,sekinin,TRÁCH NHIỆM,false,3,,59
+n3-1069,3016,題名,だいめい,tên (tác phẩm); nhan đề,daimei,ĐỀ DANH,false,3,,59
+n3-1070,3017,条件,じょうけん,điều kiện,jouken,ĐIỀU KIỆN,false,3,,59
+n3-1071,3018,期間,きかん,thời gian; thời kỳ,kikan,KỲ GIAN,false,3,,59
+n3-1072,3019,くじ,くじ,xổ số; rút thăm,kuji,,true,3,,59
+n3-1073,3020,中心,ちゅうしん,trung tâm,chuushin,TRUNG TÂM,false,3,,59
+n3-1074,3021,辺り,あたり,gần; lân cận,atari,BIÊN,false,3,,59
+n3-1075,3022,範囲,はんい,phạm vi,han'i,PHẠM VI,false,3,,59
+n3-1076,3023,内容,ないよう,nội dung,naiyou,NỘI DUNG,false,3,,59
+n3-1077,3024,特徴,とくちょう,đặc trưng,tokuchou,ĐẶC TRƯNG,false,3,,59
+n3-1078,3025,当たり前,あたりまえ,chuyện thường tình; lẽ đương nhiên,atarimae,ĐƯƠNG TIỀN,false,3,,59
+n3-1079,3026,偽,にせ,giả; đồ giả,nise,NGỤY,false,3,,59
+n3-1080,3027,別,べつ,khác; riêng,betsu,BIỆT,false,3,,59
+n3-1081,3028,国籍,こくせき,quốc tịch,kokuseki,QUỐC TỊCH,false,3,,59
+n3-1082,3029,東洋,とうよう,phương đông,touyou,ĐÔNG DƯƠNG,false,3,,59
+n3-1083,3030,西洋,せいよう,phương tây,seiyou,TÂY DƯƠNG,false,3,,59
+n3-1084,3031,宗教,しゅうきょう,tôn giáo,shuukyou,TÔN GIÁO,false,3,,59
+n3-1085,3032,愛,あい,tình thương; tình yêu (nói chung),ai,ÁI,false,3,,59
+n3-1086,3033,つかむ,つかむ,nắm; giữ; bắt tóm; nắm bắt (nội dung),tsukamu,,true,3,,60
+n3-1087,3034,押さえる,おさえる,giữ; nắm,osaeru,ÁP,false,3,,60
+n3-1088,3035,近づける,ちかづける,di chuyển đến gần,chikazukeru,CẬN,false,3,,60
+n3-1089,3036,合わせる,あわせる,hợp lại; kết hợp; hợp nhất,awaseru,HỢP,false,3,,60
+n3-1090,3037,当たる,あたる,trúng; va vào; trúng (xổ số),ataru,ĐƯƠNG,false,3,,60
+n3-1091,3038,当てる,あてる,đánh trúng; bắn trúng,ateru,ĐƯƠNG,false,3,,60
+n3-1092,3039,似る,にる,giống (với),niru,TỰ,false,3,,60
+n3-1093,3040,似せる,にせる,bắt chước; mô phỏng,niseru,TỰ,false,3,,60
+n3-1094,3041,分かれる,わかれる,được chia ra,wakareru,PHÂN,false,3,,60
+n3-1095,3042,替わる,かわる,thay; thay thế; thay đổi,kawaru,THẾ,false,3,,60
+n3-1096,3043,だます,だます,lừa; đánh lừa; lừa gạt,damasu,,true,3,,60
+n3-1097,3044,刺さる,ささる,bị đâm; găm vào,sasaru,THÍCH,false,3,,60
+n3-1098,3045,殺す,ころす,giết hại,korosu,SÁT,false,3,,60
+n3-1099,3046,隠れる,かくれる,lẩn trốn,kakureru,ẨN,false,3,,60
+n3-1100,3047,隠す,かくす,che giấu; giấu giếm,kakusu,ẨN,false,3,,60
+n3-1101,3048,埋まる,うまる,được chôn; bị lấp,umaru,MAI,false,3,,60
+n3-1102,3049,囲む,かこむ,bao bọc; vây quanh,kakomu,VI,false,3,,60
+n3-1103,3050,飛ばす,とばす,làm bay; thổi bay; bỏ qua,tobasu,PHI,false,3,,60
+n3-1104,3051,めくる,めくる,lật lên; bóc,mekuru,,true,3,,60
+n3-1105,3052,見かける,みかける,bắt gặp; tình cờ thấy,mikakeru,KIẾN,false,3,,60
+n3-1106,3053,試す,ためす,thử nghiệm; thí nghiệm,tamesu,THÍ,false,3,,60
+n3-1107,3054,訳す,やくす,dịch (phiên dịch; thông dịch),yakusu,DỊCH,false,3,,60
+n3-1108,3055,許す,ゆるす,cho phép; tha thứ,yurusu,HỨA,false,3,,60
+n3-1109,3056,慣らす,ならす,làm cho quen,narasu,QUÁN,false,3,,60
+n3-1110,3057,建つ,たつ,được xây lên,tatsu,KIẾN,false,3,,60
+n3-1111,3058,生やす,はやす,"để (râu, tóc) mọc",hayasu,SINH,false,3,,60
+n3-1112,3059,破る,やぶる,làm rách; xé rách; phá vỡ kỷ lục,yaburu,PHÁ,false,3,,60
+n3-1113,3060,曲げる,まげる,gập; uốn cong,mageru,KHÚC,false,3,,60
+n3-1114,3061,揺らす,ゆらす,làm dao động; lung lay,yurasu,DAO,false,3,,60
+n3-1115,3062,流れる,ながれる,chảy; trôi; được lan truyền,nagareru,LƯU,false,3,,60
+n3-1116,3063,迷う,まよう,lạc đường; phân vân,mayou,MÊ,false,3,,60
+n3-1117,3064,悩む,なやむ,khổ; lo lắng; buồn phiền,nayamu,NÃO,false,3,,60
+n3-1118,3065,慌てる,あわてる,trở nên lộn xộn; hốt hoảng; bối rối,awateru,HOẢNG,false,3,,60
+n3-1119,3066,覚める,さめる,tỉnh dậy; thức giấc,sameru,GIÁC,false,3,,60
+n3-1120,3067,覚ます,さます,đánh thức; làm tỉnh giấc,samasu,GIÁC,false,3,,60
+n3-1121,3068,祈る,いのる,cầu khấn; cầu mong,inoru,KỲ,false,3,,60
+n3-1122,3069,祝う,いわう,ăn mừng; chúc mừng (sự kiện),iwau,CHÚC,false,3,,60
+n3-1123,3070,感じる,かんじる,cảm thấy; cảm nhận,kanjiru,CẢM,false,3,,60
+n3-1124,3071,クラスメート,クラスメート,bạn cùng lớp,kurasumeeto,,true,3,,60
+n3-1125,3072,プロフェッショナル,プロフェッショナル,chuyên nghiệp,purofesshonaru,,true,3,,60
+n3-1126,3073,アマチュア,アマチュア,nghiệp dư,amachua,,true,3,,60
+n3-1127,3074,トレーニング,トレーニング,luyện tập (thể lực),toreeningu,,true,3,,60
+n3-1128,3075,マッサージ,マッサージ,mát-xa,massaaji,,true,3,,60
+n3-1129,3076,アドバイス,アドバイス,lời khuyên,adobaisu,,true,3,,60
+n3-1130,3077,アイデア,アイデア,ý tưởng,aidea,,true,3,,60
+n3-1131,3078,トップ,トップ,đứng đầu,toppu,,true,3,,60
+n3-1132,3079,バイク,バイク,xe máy (khẩu ngữ),baiku,,true,3,,60
+n3-1133,3080,ヘルメット,ヘルメット,mũ bảo hiểm,herumetto,,true,3,,60
+n3-1134,3081,コンタクトレンズ,コンタクトレンズ,kính áp tròng,kontakutorenzu,,true,3,,60
+n3-1135,3082,プラスチック,プラスチック,nhựa,purasuchikku,,true,3,,60
+n3-1136,3083,ベランダ,ベランダ,ban công,beranda,,true,3,,60
+n3-1137,3084,ベンチ,ベンチ,ghế dài,benchi,,true,3,,60
+n3-1138,3085,バーゲンセール,バーゲンセール,đợt bán giảm giá lớn,baagenseeru,,true,3,,60
+n3-1139,3086,コンビニエンスストア,コンビニエンスストア,cửa hàng tiện lợi (tên đầy đủ),konbiniensusutoa,,true,3,,60
+n3-1140,3087,インスタント,インスタント,ăn liền; tức thì,insutanto,,true,3,,60
+n3-1141,3088,ファストフード,ファストフード,đồ ăn nhanh,fasutofuudo,,true,3,,60
+n3-1142,3089,フルーツ,フルーツ,trái cây,furuutsu,,true,3,,60
+n3-1143,3090,チャイム,チャイム,"chuông (cửa, trường học)",chaimu,,true,3,,60
+n3-1144,3091,メッセージ,メッセージ,lời nhắn,messeeji,,true,3,,60
+n3-1145,3092,インタビュー,インタビュー,cuộc phỏng vấn (báo chí),intabyuu,,true,3,,60
+n3-1146,3093,アンケート,アンケート,phiếu khảo sát,ankeeto,,true,3,,60
+n3-1147,3094,浅い,あさい,nông cạn; hời hợt,asai,THIỂN,false,3,,61
+n3-1148,3095,ぬるい,ぬるい,nguội; ấm,nurui,,true,3,,61
+n3-1149,3096,まぶしい,まぶしい,chói,mabushii,,true,3,,61
+n3-1150,3097,清潔,せいけつ,sạch sẽ; thanh khiết,seiketsu,THANH KHIẾT,false,3,,61
+n3-1151,3098,新鮮,しんせん,tươi mới,shinsen,TÂN TIÊN,false,3,,61
+n3-1152,3099,豊か,ゆたか,phong phú; sung túc,yutaka,PHONG,false,3,,61
+n3-1153,3100,立派,りっぱ,tuyệt vời; đáng nể,rippa,LẬP PHÁI,false,3,,61
+n3-1154,3101,正確,せいかく,chính xác,seikaku,CHÍNH XÁC,false,3,,61
+n3-1155,3102,重要,じゅうよう,quan trọng; trọng yếu,juuyou,TRÙNG YẾU,false,3,,61
+n3-1156,3103,激しい,はげしい,mãnh liệt,hageshii,KÍCH,false,3,,61
+n3-1157,3104,急,きゅう,gấp; đột ngột; dốc,kyuu,CẤP,false,3,,61
+n3-1158,3105,完全,かんぜん,hoàn toàn; hoàn hảo,kanzen,HOÀN TOÀN,false,3,,61
+n3-1159,3106,盛ん,さかん,thịnh hành; sôi nổi,sakan,THỊNH,false,3,,61
+n3-1160,3107,可能,かのう,có thể; khả năng,kanou,KHẢ NĂNG,false,3,,61
+n3-1161,3108,不可能,ふかのう,không thể,fukanou,BẤT KHẢ NĂNG,false,3,,61
+n3-1162,3109,基本的,きほんてき,mang tính cơ bản,kihonteki,CƠ BẢN ĐÍCH,false,3,,61
+n3-1163,3110,国際的,こくさいてき,mang tính quốc tế,kokusaiteki,QUỐC TẾ ĐÍCH,false,3,,61
+n3-1164,3111,ばらばら,ばらばら,rời rạc; tản mát,barabara,,true,3,,61
+n3-1165,3112,ぼろぼろ,ぼろぼろ,rách nát; tả tơi,boroboro,,true,3,,61
+n3-1166,3113,非常に,ひじょうに,vô cùng; cực kỳ,hijouni,PHI THƯỜNG,false,3,,61
+n3-1167,3114,大分,だいぶ,khá; đáng kể,daibu,ĐẠI PHÂN,false,3,,61
+n3-1168,3115,一杯,いっぱい,đầy; một chén,ippai,NHẤT BÔI,false,3,,61
+n3-1169,3116,同時に,どうじに,đồng thời,doujini,ĐỒNG THỜI,false,3,,61
+n3-1170,3117,前もって,まえもって,trước (chuẩn bị sẵn),maemotte,TIỀN,false,3,,61
+n3-1171,3118,あっという間,あっというま,chỉ trong chớp mắt,attoiuma,GIAN,false,3,,61
+n3-1172,3119,いつの間にか,いつのまにか,lúc nào không hay,itsunomanika,GIAN,false,3,,61
+n3-1173,3120,相変わらず,あいかわらず,vẫn như mọi khi,aikawarazu,TƯƠNG BIẾN,false,3,,61
+n3-1174,3121,次々に,つぎつぎに,lần lượt; liên tiếp,tsugitsugini,THỨ THỨ,false,3,,61
+n3-1175,3122,なるべく,なるべく,cố gắng hết mức có thể,narubeku,,true,3,,61
+n3-1176,3123,案外,あんがい,ngoài dự đoán; bất ngờ,angai,ÁN NGOẠI,false,3,,61
+n3-1177,3124,もしかすると,もしかすると,có lẽ; biết đâu,moshikasuruto,,true,3,,61
+n3-1178,3125,もしかして,もしかして,phải chăng là,moshikashite,,true,3,,61
+n3-1179,3126,まさか,まさか,lẽ nào; không lẽ,masaka,,true,3,,61
+n3-1180,3127,つい,つい,lỡ; buột (vô tình),tsui,,true,3,,61
+n3-1181,3128,思わず,おもわず,bất giác; vô thức,omowazu,TƯ,false,3,,61
+n3-1182,3129,読書,どくしょ,đọc sách,dokusho,ĐỘC THƯ,false,3,,62
+n3-1183,3130,演奏,えんそう,biểu diễn (nhạc cụ),ensou,DIỄN TẤU,false,3,,62
+n3-1184,3131,芸術,げいじゅつ,nghệ thuật,geijutsu,NGHỆ THUẬT,false,3,,62
+n3-1185,3132,検査,けんさ,kiểm tra; xét nghiệm,kensa,KIỂM TRA,false,3,,62
+n3-1186,3133,血液,けつえき,máu,ketsueki,HUYẾT DỊCH,false,3,,62
+n3-1187,3134,治療,ちりょう,điều trị,chiryou,TRỊ LIỆU,false,3,,62
+n3-1188,3135,予防,よぼう,phòng ngừa,yobou,DỰ PHÒNG,false,3,,62
+n3-1189,3136,死亡,しぼう,tử vong,shibou,TỬ VONG,false,3,,62
+n3-1190,3137,命,いのち,sinh mạng; tính mạng,inochi,MỆNH,false,3,,62
+n3-1191,3138,一生,いっしょう,cả đời,isshou,NHẤT SINH,false,3,,62
+n3-1192,3139,誤解,ごかい,hiểu nhầm,gokai,NGỘ GIẢI,false,3,,62
+n3-1193,3140,後悔,こうかい,hối hận,koukai,HẬU HỐI,false,3,,62
+n3-1194,3141,訳,わけ,lý do; nghĩa,wake,DỊCH,false,3,,62
+n3-1195,3142,癖,くせ,thói quen; tật,kuse,PHÍCH,false,3,,62
+n3-1196,3143,礼儀,れいぎ,lễ nghĩa,reigi,LỄ NGHI,false,3,,62
+n3-1197,3144,表情,ひょうじょう,nét mặt; biểu cảm,hyoujou,BIỂU TÌNH,false,3,,62
+n3-1198,3145,表面,ひょうめん,bề mặt,hyoumen,BIỂU DIỆN,false,3,,62
+n3-1199,3146,禁止,きんし,cấm,kinshi,CẤM CHỈ,false,3,,62
+n3-1200,3147,課題,かだい,đề tài; bài tập; vấn đề,kadai,KHOÁ ĐỀ,false,3,,62
+n3-1201,3148,例外,れいがい,ngoại lệ,reigai,LỆ NGOẠI,false,3,,62
+n3-1202,3149,基本,きほん,cơ bản,kihon,CƠ BẢN,false,3,,62
+n3-1203,3150,記録,きろく,ghi chép; kỷ lục,kiroku,KÝ LỤC,false,3,,62
+n3-1204,3151,状態,じょうたい,trạng thái,joutai,TRẠNG THÁI,false,3,,62
+n3-1205,3152,出来事,できごと,sự việc; chuyện xảy ra,dekigoto,XUẤT LAI SỰ,false,3,,62
+n3-1206,3153,場面,ばめん,cảnh; tình huống,bamen,TRƯỜNG DIỆN,false,3,,62
+n3-1207,3154,距離,きょり,khoảng cách,kyori,CỰ LY,false,3,,62
+n3-1208,3155,提案,ていあん,đề xuất,teian,ĐỀ ÁN,false,3,,62
+n3-1209,3156,実力,じつりょく,thực lực,jitsuryoku,THẬT LỰC,false,3,,62
+n3-1210,3157,手段,しゅだん,cách thức,shudan,THỦ ĐOẠN,false,3,,62
+n3-1211,3158,代表,だいひょう,đại biểu,daihyou,ĐẠI BIỂU,false,3,,62
+n3-1212,3159,影響,えいきょう,ảnh hưởng,eikyou,ẢNH HƯỞNG,false,3,,62
+n3-1213,3160,印象,いんしょう,ấn tượng,inshou,ẤN TƯỢNG,false,3,,62
+n3-1214,3161,合図,あいず,ám hiệu; tín hiệu,aizu,HỢP ĐỒ,false,3,,62
+n3-1215,3162,共通,きょうつう,chung,kyoutsuu,CỘNG THÔNG,false,3,,62
+n3-1216,3163,強調,きょうちょう,nhấn mạnh,kyouchou,CƯỜNG ĐIỆU,false,3,,62
+n3-1217,3164,省略,しょうりゃく,lược bớt,shouryaku,TỈNH LƯỢC,false,3,,62
+n3-1218,3165,挑戦,ちょうせん,thử thách; khiêu chiến,chousen,KHIÊU CHIẾN,false,3,,62
+n3-1219,3166,やる気,やるき,động lực; hăng hái,yaruki,KHÍ,false,3,,62
+n3-1220,3167,資格,しかく,tư cách; chứng chỉ,shikaku,TƯ CÁCH,false,3,,62
+n3-1221,3168,申請,しんせい,đơn xin; nộp đơn,shinsei,THÂN THỈNH,false,3,,62
+n3-1222,3169,本人,ほんにん,chính người đó,honnin,BẢN NHÂN,false,3,,62
+n3-1223,3170,契約,けいやく,hợp đồng,keiyaku,KHẾ ƯỚC,false,3,,62
+n3-1224,3171,証明,しょうめい,chứng minh,shoumei,CHỨNG MINH,false,3,,62
+n3-1225,3172,保護,ほご,bảo hộ; bảo vệ,hogo,BẢO HỘ,false,3,,62
+n3-1226,3173,環境,かんきょう,môi trường,kankyou,HOÀN CẢNH,false,3,,62
+n3-1227,3174,資源,しげん,tài nguyên,shigen,TƯ NGUYÊN,false,3,,62
+n3-1228,3175,平均,へいきん,trung bình,heikin,BÌNH QUÂN,false,3,,62
+n3-1229,3176,割合,わりあい,tỷ lệ,wariai,CÁT HỢP,false,3,,62
+n3-1230,3177,商売,しょうばい,buôn bán,shoubai,THƯƠNG MẠI,false,3,,62
+n3-1231,3178,質,しつ,chất lượng; tính chất,shitsu,CHẤT,false,3,,62
+n3-1232,3179,型,かた,kiểu; mẫu; khuôn,kata,HÌNH,false,3,,62
+n3-1233,3180,生産,せいさん,sản xuất,seisan,SINH SẢN,false,3,,62
+n3-1234,3181,消費,しょうひ,tiêu dùng,shouhi,TIÊU PHÍ,false,3,,62
+n3-1235,3182,倒産,とうさん,phá sản,tousan,ĐẢO SẢN,false,3,,62
+n3-1236,3183,現代,げんだい,thời hiện đại,gendai,HIỆN ĐẠI,false,3,,62
+n3-1237,3184,都市,とし,đô thị,toshi,ĐÔ THỊ,false,3,,62
+n3-1238,3185,地方,ちほう,địa phương; vùng,chihou,ĐỊA PHƯƠNG,false,3,,62
+n3-1239,3186,進む,すすむ,tiến lên; tiến triển,susumu,TIẾN,false,3,,63
+n3-1240,3187,進める,すすめる,xúc tiến; đẩy mạnh,susumeru,TIẾN,false,3,,63
+n3-1241,3188,通す,とおす,cho đi qua; xuyên qua,toosu,THÔNG,false,3,,63
+n3-1242,3189,超える,こえる,vượt quá (mức),koeru,SIÊU,false,3,,63
+n3-1243,3190,移る,うつる,di chuyển; lây (bệnh),utsuru,DI,false,3,,63
+n3-1244,3191,移す,うつす,dời; chuyển; lây,utsusu,DI,false,3,,63
+n3-1245,3192,寄せる,よせる,dồn lại; gửi đến; ghé sát,yoseru,KÝ,false,3,,63
+n3-1246,3193,向く,むく,hướng về; quay về,muku,HƯỚNG,false,3,,63
+n3-1247,3194,向ける,むける,hướng vào; chĩa vào,mukeru,HƯỚNG,false,3,,63
+n3-1248,3195,勧める,すすめる,khuyên; mời,susumeru,KHUYẾN,false,3,,63
+n3-1249,3196,薦める,すすめる,tiến cử; giới thiệu,susumeru,TIẾN,false,3,,63
+n3-1250,3197,任せる,まかせる,giao phó,makaseru,NHIỆM,false,3,,63
+n3-1251,3198,争う,あらそう,tranh giành; tranh cãi,arasou,TRANH,false,3,,63
+n3-1252,3199,望む,のぞむ,mong muốn,nozomu,VỌNG,false,3,,63
+n3-1253,3200,通じる,つうじる,thông suốt; hiểu được,tsuujiru,THÔNG,false,3,,63
+n3-1254,3201,飽きる,あきる,chán; ngấy,akiru,BÃO,false,3,,63
+n3-1255,3202,思いつく,おもいつく,nảy ra (ý tưởng),omoitsuku,TƯ,false,3,,63
+n3-1256,3203,思いやる,おもいやる,quan tâm; thông cảm,omoiyaru,TƯ,false,3,,63
+n3-1257,3204,熱中する,ねっちゅうする,say mê; mải mê (vào việc gì),netchuusuru,NHIỆT TRUNG,false,3,,63
+n3-1258,3205,切らす,きらす,"hết (hàng, tiền)",kirasu,THIẾT,false,3,,63
+n3-1259,3206,伝わる,つたわる,được truyền đi; lan truyền,tsutawaru,TRUYỆN,false,3,,63
+n3-1260,3207,つながる,つながる,được kết nối; liên quan,tsunagaru,,true,3,,63
+n3-1261,3208,つなげる,つなげる,nối lại,tsunageru,,true,3,,63
+n3-1262,3209,延びる,のびる,bị hoãn; kéo dài,nobiru,DIÊN,false,3,,63
+n3-1263,3210,延ばす,のばす,hoãn; kéo dài,nobasu,DIÊN,false,3,,63
+n3-1264,3211,重なる,かさなる,chồng lên; trùng nhau,kasanaru,TRÙNG,false,3,,63
+n3-1265,3212,重ねる,かさねる,chồng lên; lặp đi lặp lại,kasaneru,TRÙNG,false,3,,63
+n3-1266,3213,広がる,ひろがる,lan rộng; mở rộng,hirogaru,QUẢNG,false,3,,63
+n3-1267,3214,広げる,ひろげる,mở rộng; trải ra,hirogeru,QUẢNG,false,3,,63
+n3-1268,3215,そろう,そろう,đủ; đông đủ,sorou,,true,3,,63
+n3-1269,3216,まとまる,まとまる,được thống nhất; gọn gàng,matomaru,,true,3,,63
+n3-1270,3217,混じる,まじる,lẫn vào,majiru,HỖN,false,3,,63
+n3-1271,3218,混ざる,まざる,bị trộn lẫn,mazaru,HỖN,false,3,,63
+n3-1272,3219,溶ける,とける,tan; chảy,tokeru,DUNG,false,3,,63
+n3-1273,3220,解く,とく,giải (bài); cởi,toku,GIẢI,false,3,,63
+n3-1274,3221,含む,ふくむ,chứa; bao gồm,fukumu,HÀM,false,3,,63
+n3-1275,3222,含める,ふくめる,tính cả; kể cả,fukumeru,HÀM,false,3,,63
+n3-1276,3223,抜く,ぬく,rút ra; nhổ; bỏ qua,nuku,BẠT,false,3,,63
+n3-1277,3224,現す,あらわす,để lộ ra; xuất hiện,arawasu,HIỆN,false,3,,63
+n3-1278,3225,表れる,あらわれる,biểu hiện ra (cảm xúc),arawareru,BIỂU,false,3,,63
+n3-1279,3226,表す,あらわす,biểu thị; thể hiện,arawasu,BIỂU,false,3,,63
+n3-1280,3227,散らす,ちらす,làm vương vãi; rải,chirasu,TÁN,false,3,,63
+n3-1281,3228,明ける,あける,(trời) sáng; (năm mới) bắt đầu; (mùa mưa) kết thúc,akeru,MINH,false,3,,63
+n3-1282,3229,パートナー,パートナー,đối tác; bạn đời,paatonaa,,true,3,,63
+n3-1283,3230,リーダー,リーダー,người lãnh đạo; trưởng nhóm,riidaa,,true,3,,63
+n3-1284,3231,コミュニケーション,コミュニケーション,giao tiếp,komyunikeeshon,,true,3,,63
+n3-1285,3232,ショック,ショック,cú sốc,shokku,,true,3,,63
+n3-1286,3233,レベル,レベル,trình độ; cấp độ,reberu,,true,3,,63
+n3-1287,3234,アップ,アップ,tăng lên,appu,,true,3,,63
+n3-1288,3235,ダウン,ダウン,giảm xuống,daun,,true,3,,63
+n3-1289,3236,プラス,プラス,cộng; điểm cộng,purasu,,true,3,,63
+n3-1290,3237,マイナス,マイナス,trừ; điểm trừ,mainasu,,true,3,,63
+n3-1291,3238,イメージ,イメージ,hình ảnh; ấn tượng,imeeji,,true,3,,63
+n3-1292,3239,マスコミ,マスコミ,truyền thông đại chúng,masukomi,,true,3,,63
+n3-1293,3240,プライバシー,プライバシー,sự riêng tư,puraibashii,,true,3,,63
+n3-1294,3241,オフィス,オフィス,văn phòng (công ty),ofisu,,true,3,,63
+n3-1295,3242,ルール,ルール,quy tắc,ruuru,,true,3,,63
+n3-1296,3243,マナー,マナー,phép lịch sự,manaa,,true,3,,63
+n3-1297,3244,ミス,ミス,lỗi; sai sót,misu,,true,3,,63
+n3-1298,3245,タイトル,タイトル,tiêu đề (tác phẩm),taitoru,,true,3,,63
+n3-1299,3246,テーマ,テーマ,chủ đề,teema,,true,3,,63
+n3-1300,3247,ストーリー,ストーリー,cốt truyện,sutoorii,,true,3,,63
+n3-1301,3248,ヒット,ヒット,thành công lớn; ăn khách,hitto,,true,3,,63
+n3-1302,3249,ブランド,ブランド,thương hiệu,burando,,true,3,,63
+n3-1303,3250,レンタル,レンタル,cho thuê,rentaru,,true,3,,63
+n3-1304,3251,リサイクル,リサイクル,tái chế,risaikuru,,true,3,,63
+n3-1305,3252,ラベル,ラベル,nhãn dán,raberu,,true,3,,63
+n3-1306,3253,タイプ,タイプ,kiểu; loại,taipu,,true,3,,63
+n3-1307,3254,スタイル,スタイル,phong cách; vóc dáng,sutairu,,true,3,,63
+n3-1308,3255,ウイルス,ウイルス,virus,uirusu,,true,3,,63
+n3-1309,3256,エネルギー,エネルギー,năng lượng,enerugii,,true,3,,63
+n3-1310,3257,デジタル,デジタル,kỹ thuật số,dejitaru,,true,3,,63
+n3-1311,3258,マイク,マイク,micro,maiku,,true,3,,63
+n3-1312,3259,ペンキ,ペンキ,sơn,penki,,true,3,,63
+n3-1313,3260,炊ける,たける,(cơm) chín,takeru,XUY,false,3,,63
+n3-1314,3261,それぞれ,それぞれ,mỗi; từng,sorezore,,true,3,,63
+n3-1315,3262,絶対,ぜったい,tuyệt đối; nhất định,zettai,TUYỆT ĐỐI,false,3,,63
+n3-1316,3263,少なくとも,すくなくとも,ít nhất,sukunakutomo,THIỂU,false,3,,63
+n3-1317,3264,決して,けっして,tuyệt đối không,kesshite,QUYẾT,false,3,,63
+n3-1318,3265,少しも,すこしも,(không) một chút nào,sukoshimo,THIỂU,false,3,,63
+n3-1319,3266,全く,まったく,hoàn toàn (không),mattaku,TOÀN,false,3,,63
+n3-1320,3267,どんなに,どんなに,dù thế nào; biết bao,donnani,,true,3,,63
+n3-1321,3268,どうしても,どうしても,bằng mọi giá; dù thế nào,doushitemo,,true,3,,63
+n3-1322,3269,まるで,まるで,cứ như là,marude,,true,3,,63
+n3-1323,3270,一体,いったい,rốt cuộc là (cái gì),ittai,NHẤT THỂ,false,3,,63
+n3-1324,3271,別に,べつに,không có gì đặc biệt; riêng,betsuni,BIỆT,false,3,,63
+n3-1325,3272,たった,たった,chỉ vẻn vẹn,tatta,,true,3,,63
+n3-1326,3273,ほんの,ほんの,chỉ một chút,honno,,true,3,,63
+n3-1327,3274,そこで,そこで,vì thế; thế là,sokode,,true,3,,63
+n3-1328,3275,または,または,hoặc là,mataha,,true,3,,63
+n3-1329,3276,それとも,それとも,hay là,soretomo,,true,3,,63
+n3-1330,3277,つまり,つまり,tóm lại; tức là,tsumari,,true,3,,63
+n3-1331,3278,溶かす,とかす,làm tan; nấu chảy,tokasu,DUNG,false,3,,63

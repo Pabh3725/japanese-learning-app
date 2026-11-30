@@ -4,6 +4,13 @@ import { PageHeader } from '@/components/page-header'
 import { getLevelProgress, getProgressStats } from '@/lib/dal/progress'
 import { TARGET_RETENTION } from '@/lib/srs/retention'
 import { cn } from '@/lib/utils'
+import type { ToneName } from '@/lib/tones'
+
+const LEVEL_CARD: Record<'N5' | 'N4' | 'N3', { tone: ToneName; jp: string }> = {
+  N5: { tone: 'cyan', jp: '語' },
+  N4: { tone: 'primary', jp: '話' },
+  N3: { tone: 'success', jp: '文' },
+}
 
 export default async function ProgressPage() {
   const [progress, learn] = await Promise.all([getProgressStats(), getLevelProgress()])
@@ -43,9 +50,9 @@ export default async function ProgressPage() {
       </dl>
 
       {/* Chuyển từ Home sang (2026-11-14): tiến độ theo cấp, từ đang học, Card đã tạo */}
-      <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-5">
         {learn.levels.map((level) => (
-          <DashboardStatCard key={level.level} label={`${level.level} completed`} value={level.completed} total={level.total} icon={BookText} tone={level.level === 'N5' ? 'cyan' : 'primary'} jp={level.level === 'N5' ? '語' : '話'} />
+          <DashboardStatCard key={level.level} label={`${level.level} completed`} value={level.completed} total={level.total} icon={BookText} tone={LEVEL_CARD[level.level].tone} jp={LEVEL_CARD[level.level].jp} />
         ))}
         <DashboardStatCard label="Items in progress" value={learn.inProgress} icon={Languages} tone="yellow" jp="習" />
         <DashboardStatCard label="Cards created" value={cards} icon={Layers} tone="pink" jp="札" />

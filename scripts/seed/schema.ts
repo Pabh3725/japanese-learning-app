@@ -152,7 +152,7 @@ export const vocabRowSchema = z
     jlpt_level: intIn(1, 5),
     emoji: optionalText((v) => !/\s/.test(v), 'không được có khoảng trắng').optional(),
     /** Bài trong giáo trình. */
-    lesson: optionalInt(1, 50).optional(),
+    lesson: optionalInt(1, 63).optional(),
   })
   .superRefine((row, ctx) => {
     const kanji = hasKanji(row.expression)
