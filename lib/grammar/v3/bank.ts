@@ -3,6 +3,14 @@
 import 'server-only'
 import bank0105 from '@/data/grammar/v3/bank-01-05.json'
 import bank0610 from '@/data/grammar/v3/bank-06-10.json'
+import bank1115 from '@/data/grammar/v3/bank-11-15.json'
+import bank1620 from '@/data/grammar/v3/bank-16-20.json'
+import bank2125 from '@/data/grammar/v3/bank-21-25.json'
+import bank2630 from '@/data/grammar/v3/bank-26-30.json'
+import bank3135 from '@/data/grammar/v3/bank-31-35.json'
+import bank3640 from '@/data/grammar/v3/bank-36-40.json'
+import bank4145 from '@/data/grammar/v3/bank-41-45.json'
+import bank4650 from '@/data/grammar/v3/bank-46-50.json'
 import type { V3Type } from './rules'
 
 export interface BankQuestion {
@@ -59,7 +67,7 @@ export interface BankPoint {
 }
 
 const BANK: ReadonlyMap<string, BankPoint> = new Map(
-  [bank0105, bank0610].flatMap((file) => Object.values((file as unknown as { points: Record<string, BankPoint> }).points)).map((p) => [p.code, p]),
+  [bank0105, bank0610, bank1115, bank1620, bank2125, bank2630, bank3135, bank3640, bank4145, bank4650].flatMap((file) => Object.values((file as unknown as { points: Record<string, BankPoint> }).points)).map((p) => [p.code, p]),
 )
 
 export function bankPoint(code: string): BankPoint | undefined {
