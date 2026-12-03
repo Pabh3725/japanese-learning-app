@@ -348,10 +348,12 @@ export type CardView = CardBase &
     | { kind: 'review'; card: ReviewCardType; cardId: string; retry: boolean; prompt: string; promptKind: string; reading?: string; speak?: string; parts: CardPart[] }
   )
 
-/** Từ / chữ vừa học, hiện sau khi chấm để đọc lại (shadowing): chữ, cách đọc, Hán Việt, nghĩa. */
+/** Từ / chữ vừa học, hiện sau khi chấm để đọc lại (shadowing): chữ, cách đọc, romaji, Hán Việt, nghĩa. */
 export interface WordInfo {
   text: string
   reading?: string
+  /** Romaji của từ (chủ dự án yêu cầu 2026-12-03); chữ Kanji đơn và bộ thủ không có. */
+  romaji?: string
   hanViet?: string
   meaning: string
 }
@@ -367,11 +369,12 @@ function wordOf(item: ItemRow, data: NonNullable<ReturnType<typeof itemData>>): 
   if (item.area === 'kana') {
     const w = data as V12Content['words'][number]
     // Từ có dạng Kanji: hiện cả chữ Kanji để tiếp xúc với Hán tự
-    return w.expression !== w.kana && !w.kanaOnly ? { text: w.expression, reading: w.kana, hanViet, meaning: w.meaning } : { text: w.kana, hanViet, meaning: w.meaning }
+    const romaji = romajiOf(w.kana)
+    return w.expression !== w.kana && !w.kanaOnly ? { text: w.expression, reading: w.kana, romaji, hanViet, meaning: w.meaning } : { text: w.kana, romaji, hanViet, meaning: w.meaning }
   }
   if (item.area === 'word_kanji') {
     const w = data as V12Content['wordKanji'][number]
-    return { text: w.expression, reading: w.kana, hanViet, meaning: w.meaning }
+    return { text: w.expression, reading: w.kana, romaji: romajiOf(w.kana), hanViet, meaning: w.meaning }
   }
   const k = data as { char: string; meaning: string }
   return { text: k.char, hanViet, meaning: k.meaning }

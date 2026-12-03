@@ -105,7 +105,7 @@ function Prompt({ text, kind, speakText, hanViet, hint, reading, romaji, word }:
   )
 }
 
-/** Sau khi chấm: chữ, cách đọc, Hán Việt, nghĩa của mục vừa học — để đọc lại (shadowing) và tiếp xúc với Hán tự. */
+/** Sau khi chấm: chữ, cách đọc, romaji, Hán Việt, nghĩa của mục vừa học — để đọc lại (shadowing) và tiếp xúc với Hán tự. */
 function WordLine({ word }: { word: WordInfo }) {
   return (
     <div className="mt-2 flex animate-in flex-col items-center gap-1 rounded-2xl border border-border bg-card/60 px-5 py-3 fade-in">
@@ -113,6 +113,7 @@ function WordLine({ word }: { word: WordInfo }) {
         <span lang="ja" className="font-jp text-3xl font-medium">{word.text}</span>
         {word.reading && <span lang="ja" className="font-jp text-lg text-cyan">{word.reading}</span>}
       </p>
+      {word.romaji && <p className="text-base tracking-wide text-subtle">{word.romaji}</p>}
       {word.hanViet && <p className="text-sm font-semibold tracking-wider text-yellow">{word.hanViet}</p>}
       <p className="text-sm text-subtle">{word.meaning}</p>
     </div>
