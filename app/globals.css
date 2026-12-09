@@ -3,6 +3,8 @@
 @import 'shadcn/tailwind.css';
 
 @custom-variant dark (&:is(.dark *));
+/* Màn hình thấp: điện thoại đang mở bàn phím (viewport co lại nhờ interactive-widget=resizes-content) */
+@custom-variant short (@media (max-height: 560px));
 
 @theme inline {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;

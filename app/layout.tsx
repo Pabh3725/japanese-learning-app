@@ -21,6 +21,8 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   colorScheme: 'dark',
   themeColor: '#0F1115',
+  // Android: bàn phím mở thì trang co lại thay vì bị đẩy lên, để chữ ở đầu màn học vẫn thấy được
+  interactiveWidget: 'resizes-content',
 }
 
 export default function RootLayout({

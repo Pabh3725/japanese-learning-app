@@ -138,6 +138,11 @@ export function ExerciseFooter({
   const checked = status !== 'idle'
   const continueRef = useRef<HTMLButtonElement>(null)
   useContinueKeys(checked, onContinue, continueRef)
+  // Focus nút Continue sau khi chấm, trừ khi ô gõ còn giữ focus: lấy focus khỏi ô gõ sẽ đóng bàn phím điện thoại.
+  // Enter / Space vẫn bấm Continue nhờ useContinueKeys (ô gõ đã khoá readOnly).
+  useEffect(() => {
+    if (checked && !(document.activeElement instanceof HTMLInputElement)) continueRef.current?.focus()
+  }, [checked])
   return (
     <div
       className={cn(
@@ -147,7 +152,7 @@ export function ExerciseFooter({
         status === 'incorrect' && 'border-error/30 bg-[#221416]',
       )}
     >
-      <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:flex-row md:items-center md:justify-between md:py-6">
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] short:gap-2 short:py-2 md:flex-row md:items-center md:justify-between md:py-6">
         <div aria-live="polite" className="min-h-0 md:min-h-12">
           {checked && (
             <div className="flex items-start gap-3 animate-in fade-in slide-in-from-bottom-1 duration-200">
@@ -178,8 +183,9 @@ export function ExerciseFooter({
           <button
             ref={continueRef}
             type="button"
+            // Chạm nút không lấy focus khỏi ô gõ, để bàn phím điện thoại không đóng rồi mở lại
+            onMouseDown={(e) => e.preventDefault()}
             onClick={onContinue}
-            autoFocus
             className={cn(actionButton({ size: 'lg', variant: status === 'correct' ? 'success' : 'primary' }), 'w-full md:w-48')}
           >
             Continue
@@ -187,6 +193,7 @@ export function ExerciseFooter({
         ) : (
           <button
             type="button"
+            onMouseDown={(e) => e.preventDefault()}
             onClick={onCheck}
             disabled={!canCheck}
             className={cn(actionButton({ size: 'lg' }), 'w-full md:w-48')}

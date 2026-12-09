@@ -76,19 +76,19 @@ function Prompt({ text, kind, speakText, hanViet, hint, reading, romaji, word }:
     )
   const japanese = kind === 'kana' || kind === 'kanji'
   return (
-    <div className="flex flex-col items-center gap-3 text-center">
+    <div className="flex flex-col items-center gap-3 text-center short:gap-1">
       {japanese ? (
-        <p lang="ja" className={cn('font-jp leading-none font-medium', jpSizeClass(text, kind === 'kanji' ? (Array.from(text).length === 1 ? 'kanji' : 'vocab') : 'kana'))}>
+        <p lang="ja" className={cn('font-jp leading-none font-medium', jpSizeClass(text, kind === 'kanji' ? (Array.from(text).length === 1 ? 'kanji' : 'vocab') : 'kana'), 'short:text-[44px]')}>
           {text}
         </p>
       ) : kind === 'hanviet' ? (
         <>
-          <p className="text-4xl font-semibold tracking-wide text-yellow md:text-5xl">{text}</p>
+          <p className="text-4xl font-semibold tracking-wide text-yellow short:text-2xl md:text-5xl">{text}</p>
           {hint && <p className="text-lg text-subtle">{hint}</p>}
         </>
       ) : (
         <>
-          <p className="text-balance text-3xl font-semibold md:text-4xl">{text}</p>
+          <p className="text-balance text-3xl font-semibold short:text-2xl md:text-4xl">{text}</p>
           {hint && <p className="text-lg text-subtle">{hint}</p>}
         </>
       )}
@@ -108,9 +108,9 @@ function Prompt({ text, kind, speakText, hanViet, hint, reading, romaji, word }:
 /** Sau khi chấm: chữ, cách đọc, romaji, Hán Việt, nghĩa của mục vừa học — để đọc lại (shadowing) và tiếp xúc với Hán tự. */
 function WordLine({ word }: { word: WordInfo }) {
   return (
-    <div className="mt-2 flex animate-in flex-col items-center gap-1 rounded-2xl border border-border bg-card/60 px-5 py-3 fade-in">
+    <div className="mt-2 flex animate-in flex-col items-center gap-1 rounded-2xl border border-border bg-card/60 px-5 py-3 fade-in short:mt-1 short:gap-0 short:py-2">
       <p className="flex items-baseline gap-3">
-        <span lang="ja" className="font-jp text-3xl font-medium">{word.text}</span>
+        <span lang="ja" className="font-jp text-3xl font-medium short:text-2xl">{word.text}</span>
         {word.reading && <span lang="ja" className="font-jp text-lg text-cyan">{word.reading}</span>}
       </p>
       {word.romaji && <p className="text-base tracking-wide text-subtle">{word.romaji}</p>}
@@ -222,7 +222,7 @@ function QuestionScreen({ label, q, hanViet, word, afterSpeak, onGrade, onContin
           autoCapitalize="off"
           spellCheck={false}
           className={cn(
-            'h-16 w-full rounded-2xl border-2 bg-card px-5 text-center text-3xl outline-none focus:border-primary',
+            'h-16 w-full rounded-2xl border-2 bg-card px-5 text-center text-3xl outline-none focus:border-primary short:h-12 short:text-2xl',
             q.input !== 'text' && 'font-jp',
             status === 'idle' && 'border-border',
             status === 'correct' && 'border-success bg-success/10',
@@ -318,6 +318,7 @@ function ReviewScreen({ label, card, onGrade, onContinue }: { label: string; car
   const locked = status !== 'idle'
   const ready = parts.every((p) => p !== null && p.trim() !== '')
   const allChoice = card.parts.every((p) => p.question.kind === 'choice')
+  const firstTyping = card.parts.findIndex((p) => p.question.kind === 'typing')
   const set = (i: number, v: string) => {
     if (locked) return
     const nextParts = parts.map((x, j) => (j === i ? v : x))
@@ -375,7 +376,7 @@ function ReviewScreen({ label, card, onGrade, onContinue }: { label: string; car
                     ))}
                   </div>
                 ) : q.kind === 'typing' ? (
-                  <ReviewTyping q={q} value={parts[i] ?? ''} locked={locked} autoFocus={i === 0} status={status === 'idle' ? 'idle' : answer !== undefined && result?.correct ? 'correct' : 'checked'} onChange={(v) => set(i, v)} />
+                  <ReviewTyping q={q} value={parts[i] ?? ''} locked={locked} autoFocus={i === firstTyping} status={status === 'idle' ? 'idle' : answer !== undefined && result?.correct ? 'correct' : 'checked'} onChange={(v) => set(i, v)} />
                 ) : null}
                 {status !== 'idle' && q.kind === 'typing' && answer && (
                   <p className="text-sm text-subtle">
@@ -426,7 +427,7 @@ function ReviewTyping({ q, value, locked, autoFocus, status, onChange }: { q: Ex
       autoCapitalize="off"
       spellCheck={false}
       className={cn(
-        'h-14 w-full rounded-2xl border-2 bg-card px-4 text-center text-2xl outline-none focus:border-primary',
+        'h-14 w-full rounded-2xl border-2 bg-card px-4 text-center text-2xl outline-none focus:border-primary short:h-12',
         q.input !== 'text' && 'font-jp',
         status === 'idle' ? 'border-border' : status === 'correct' ? 'border-success bg-success/10' : 'border-border',
       )}
@@ -616,6 +617,10 @@ function Pause({ header, home, title, body, note, primary, onPrimary }: { header
   )
 }
 
+/** Thẻ có ô gõ: câu gõ, hoặc Card Review có phần gõ. */
+const hasTyping = (c: CardView) =>
+  c.kind === 'stage' || c.kind === 'star' ? c.question.kind === 'typing' : c.kind === 'review' && c.parts.some((p) => p.question.kind === 'typing')
+
 const setIndex = (d: DeckView) => Math.floor(d.position / d.setSize)
 
 export function V12Player({ initial }: { initial: DeckView }) {
@@ -633,13 +638,21 @@ export function V12Player({ initial }: { initial: DeckView }) {
 
   useEffect(() => {
     shownAt.current = performance.now()
+    // Thẻ mới không có ô gõ (hoặc ô gõ chưa nhận focus): đóng bàn phím đang giữ
+    if (document.activeElement === keyboardKeeper.current) keyboardKeeper.current?.blur()
   }, [card?.position])
 
   /** Câu trả lời đang gửi server: sang thẻ sau thì chờ nó xong (thường đã xong khi người học đọc kết quả). */
   const pending = useRef<Promise<unknown> | null>(null)
 
+  /** Ô ẩn giữ bàn phím điện thoại giữa hai thẻ: focus nó ngay lúc chạm Continue, ô gõ của thẻ sau nhận focus từ nó. */
+  const keyboardKeeper = useRef<HTMLInputElement>(null)
+
   const advance = () => {
     if (busy) return
+    // Phải focus trong lúc chạm (trình duyệt điện thoại chỉ mở bàn phím khi đó); thẻ sau chưa biết thì giữ nếu bàn phím đang mở
+    const upcoming = nextDeck.current?.card
+    if (upcoming ? hasTyping(upcoming) : document.activeElement instanceof HTMLInputElement) keyboardKeeper.current?.focus({ preventScroll: true })
     start(async () => {
       if (pending.current) await pending.current
       pending.current = null
@@ -733,7 +746,8 @@ export function V12Player({ initial }: { initial: DeckView }) {
           : `Review · ${REVIEW_CARDS[card.card].label}${card.retry ? ' · again' : ''}`
 
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex h-dvh flex-col">
+      <input ref={keyboardKeeper} aria-hidden="true" tabIndex={-1} autoComplete="off" className="pointer-events-none fixed top-0 left-0 size-px opacity-0" />
       {header}
       {error && <p role="alert" className="mx-auto w-full max-w-2xl px-4 pt-2 text-sm text-error">{error}</p>}
       <Fragment key={card.position}>
