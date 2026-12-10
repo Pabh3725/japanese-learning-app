@@ -13,7 +13,7 @@ import { AnswerOption, type AnswerState } from '@/components/learning/answer-opt
 import { ContinueFooter, ExerciseFooter, type CheckStatus } from '@/components/learning/exercise-footer'
 import { ExercisePanel } from '@/components/learning/exercise-panel'
 import { SessionHeader } from '@/components/learning/session-header'
-import { SpeakerButton, useAutoSpeak } from '@/components/learning/speaker-button'
+import { NoVoiceNote, SpeakerButton, useAutoSpeak, useJapaneseVoice } from '@/components/learning/speaker-button'
 import type { AnswerView, CardView, DeckView, IntroView, WordInfo } from '@/lib/dal/v12/deck'
 import { gradeCard, gradeQuestion, type Question } from '@/lib/v12/questions'
 import { convertAtCaret } from '@/lib/exercise/answer-normalize'
@@ -122,6 +122,15 @@ function WordLine({ word }: { word: WordInfo }) {
 
 function ListenPrompt({ kana }: { kana: string }) {
   useAutoSpeak(kana)
+  const status = useJapaneseVoice()
+  // Máy không có giọng Nhật: thay vì để câu nghe trống (nút loa bị ẩn), hiện chữ Kana + dòng nhắc để vẫn trả lời được.
+  if (status === 'unavailable')
+    return (
+      <div className="flex flex-col items-center gap-3 text-center">
+        <p lang="ja" className="font-jp text-5xl font-medium md:text-6xl">{kana}</p>
+        <NoVoiceNote />
+      </div>
+    )
   return (
     <div className="flex flex-col items-center gap-3">
       <SpeakerButton kana={kana} large />
