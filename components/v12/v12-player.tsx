@@ -83,12 +83,12 @@ function Prompt({ text, kind, speakText, hanViet, hint, reading, romaji, word }:
         </p>
       ) : kind === 'hanviet' ? (
         <>
-          <p className="text-4xl font-semibold tracking-wide text-yellow short:text-2xl md:text-5xl">{text}</p>
+          <p className="text-3xl font-semibold tracking-wide text-yellow short:text-2xl md:text-5xl">{text}</p>
           {hint && <p className="text-lg text-subtle">{hint}</p>}
         </>
       ) : (
         <>
-          <p className="text-balance text-3xl font-semibold short:text-2xl md:text-4xl">{text}</p>
+          <p className="text-balance text-2xl font-semibold short:text-2xl md:text-4xl">{text}</p>
           {hint && <p className="text-lg text-subtle">{hint}</p>}
         </>
       )}
@@ -110,7 +110,7 @@ function WordLine({ word }: { word: WordInfo }) {
   return (
     <div className="mt-2 flex animate-in flex-col items-center gap-1 rounded-2xl border border-border bg-card/60 px-5 py-3 fade-in short:mt-1 short:gap-0 short:py-2">
       <p className="flex items-baseline gap-3">
-        <span lang="ja" className="font-jp text-3xl font-medium short:text-2xl">{word.text}</span>
+        <span lang="ja" className="font-jp text-2xl font-medium short:text-2xl md:text-3xl">{word.text}</span>
         {word.reading && <span lang="ja" className="font-jp text-lg text-cyan">{word.reading}</span>}
       </p>
       {word.romaji && <p className="text-base tracking-wide text-subtle">{word.romaji}</p>}
@@ -190,7 +190,7 @@ function QuestionScreen({ label, q, hanViet, word, afterSpeak, onGrade, onContin
   let controls: React.ReactNode = null
   if (q.kind === 'choice')
     controls = (
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2" role="group" aria-label="Answer options">
+      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3" role="group" aria-label="Answer options">
         {q.options.map((o, i) => (
           <AnswerOption key={o} index={i} label={o} kind={optionKind(q.optionKind)} state={stateFor(o)} disabled={locked} onSelect={() => pick(o)} />
         ))}
@@ -222,7 +222,7 @@ function QuestionScreen({ label, q, hanViet, word, afterSpeak, onGrade, onContin
           autoCapitalize="off"
           spellCheck={false}
           className={cn(
-            'h-16 w-full rounded-2xl border-2 bg-card px-5 text-center text-3xl outline-none focus:border-primary short:h-12 short:text-2xl',
+            'h-14 w-full rounded-2xl border-2 bg-card px-5 text-center text-2xl outline-none focus:border-primary short:h-12 short:text-2xl md:h-16 md:text-3xl',
             q.input !== 'text' && 'font-jp',
             status === 'idle' && 'border-border',
             status === 'correct' && 'border-success bg-success/10',
@@ -362,7 +362,7 @@ function ReviewScreen({ label, card, onGrade, onContinue }: { label: string; car
               <div key={i} className="flex flex-col gap-2">
                 <p className="text-sm font-medium text-subtle">{PART_LABEL[p.part] ?? p.part}</p>
                 {q.kind === 'choice' ? (
-                  <div className="grid grid-cols-1 gap-3 sm:grid-cols-2" role="group" aria-label={PART_LABEL[p.part]}>
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3" role="group" aria-label={PART_LABEL[p.part]}>
                     {q.options.map((o, oi) => (
                       <AnswerOption
                         key={o}
@@ -445,7 +445,7 @@ function Intro({ intro }: { intro: IntroView }) {
     <div className="flex w-full max-w-md flex-col items-center gap-4 self-center rounded-3xl border border-primary/30 bg-card px-6 py-8 text-center">
       {intro.area === 'kana' && (
         <>
-          <p lang="ja" className="font-jp text-6xl font-medium">{intro.kana}</p>
+          <p lang="ja" className="font-jp text-5xl font-medium md:text-6xl">{intro.kana}</p>
           <p className="text-base tracking-wide text-subtle">{intro.romaji}</p>
           <p className="text-xl font-medium">{intro.meaning}</p>
           {intro.hanViet && <p className="text-xs tracking-wide text-muted-foreground">Hán Việt: {intro.hanViet}</p>}
@@ -453,7 +453,7 @@ function Intro({ intro }: { intro: IntroView }) {
       )}
       {intro.area === 'radical' && (
         <>
-          <p lang="ja" className="font-jp text-7xl font-medium">{intro.char}</p>
+          <p lang="ja" className="font-jp text-6xl font-medium md:text-7xl">{intro.char}</p>
           <span className="rounded-full bg-yellow/12 px-3 py-1 text-sm font-semibold tracking-wide text-yellow">Bộ {intro.name}</span>
           <p className="text-xl font-medium">{intro.meaning}</p>
           {intro.examples && <p lang="ja" className="font-jp text-2xl text-subtle">{intro.examples}</p>}
@@ -462,7 +462,7 @@ function Intro({ intro }: { intro: IntroView }) {
       {intro.area === 'word_kanji' && (
         <>
           <p lang="ja" className="font-jp text-sm text-muted-foreground">{intro.kana}</p>
-          <p lang="ja" className="font-jp text-6xl font-medium">{intro.expression}</p>
+          <p lang="ja" className="font-jp text-5xl font-medium md:text-6xl">{intro.expression}</p>
           <span className="rounded-full bg-yellow/12 px-3 py-1 text-sm font-semibold tracking-wide text-yellow">{intro.hanViet}</span>
           <p className="text-xl font-medium">{intro.meaning}</p>
           {intro.chars.length > 0 && (

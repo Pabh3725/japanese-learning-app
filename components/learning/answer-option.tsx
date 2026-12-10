@@ -25,7 +25,7 @@ export function AnswerOption({ label, kind, state, index, disabled, onSelect, ch
       disabled={disabled}
       aria-pressed={state === 'selected'}
       className={cn(
-        'group relative flex min-h-16 w-full items-center justify-center rounded-2xl border-2 px-4 py-3 text-center transition-all duration-150 outline-none focus-visible:ring-3 focus-visible:ring-ring/50',
+        'group relative flex min-h-12 w-full items-center justify-center rounded-xl border px-3 py-2 text-center transition-all duration-150 outline-none focus-visible:ring-3 focus-visible:ring-ring/50 md:min-h-16 md:rounded-2xl md:border-2 md:px-4 md:py-3',
         state === 'idle' && 'border-border bg-card hover:border-[#3b4250] hover:bg-secondary active:scale-[0.98]',
         state === 'selected' && 'border-primary bg-primary/10',
         state === 'correct' && 'animate-pop border-success bg-success/10',
@@ -49,10 +49,10 @@ export function AnswerOption({ label, kind, state, index, disabled, onSelect, ch
           lang={isJapanese ? 'ja' : undefined}
           className={cn(
             isJapanese ? 'font-jp' : 'font-medium',
-            kind === 'kana' && 'text-[26px] md:text-[28px]',
-            kind === 'vocab' && 'text-[28px]',
-            kind === 'kanji' && 'text-[32px]',
-            kind === 'meaning' && 'text-[20px] md:text-[22px]',
+            kind === 'kana' && 'text-[19px] md:text-[28px]',
+            kind === 'vocab' && 'text-[21px] md:text-[28px]',
+            kind === 'kanji' && 'text-[23px] md:text-[32px]',
+            kind === 'meaning' && 'text-[15px] md:text-[22px]',
           )}
         >
           {label}
