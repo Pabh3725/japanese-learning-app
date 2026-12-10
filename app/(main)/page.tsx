@@ -23,7 +23,7 @@ export default async function DashboardPage() {
   const allDone = hub.all !== null && hub.all.total > 0 && hub.all.position >= hub.all.total
 
   return (
-    <div className="flex flex-col gap-8">
+    <div className="flex flex-col gap-6 md:gap-8">
       <Greeting name={user.username ?? 'there'} />
 
       <div className="flex flex-col gap-4">

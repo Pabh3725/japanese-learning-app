@@ -13,9 +13,9 @@ export const actionButton = cva(
       },
       size: {
         sm: 'h-9 rounded-lg px-3 text-sm [&_svg]:size-4',
-        md: 'h-11 rounded-xl px-5 text-sm [&_svg]:size-4',
-        lg: 'h-14 rounded-2xl px-6 text-base [&_svg]:size-5',
-        icon: 'size-11 rounded-xl [&_svg]:size-5',
+        md: 'h-10 rounded-xl px-4 text-sm md:h-11 md:px-5 [&_svg]:size-4',
+        lg: 'h-12 rounded-2xl px-5 text-base md:h-14 md:px-6 [&_svg]:size-5',
+        icon: 'size-10 rounded-xl md:size-11 [&_svg]:size-5',
       },
     },
     defaultVariants: { variant: 'primary', size: 'md' },
