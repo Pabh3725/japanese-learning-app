@@ -3,12 +3,12 @@
 import type { Zone } from './card-types'
 import { RULES_V12 } from './rules'
 
-/** Số ngày để mục mới cuối cùng xong Intro: Intro 1 → 2 → 3 mỗi Intro một ngày (2026-11-26, lần 3). */
+/** Số ngày để mục mới cuối cùng xong Stage: Stage 1 → 2 → 3 mỗi Stage một ngày (2026-11-26, lần 3). */
 export const INTRO_DAYS = 3
 
 /**
  * Một từ Kanji chưa mở của cấp đang học, để ước tính ngày sớm nhất mở được (2026-11-26):
- * Kana của từ phải qua Intro 1, mọi chữ phải học xong.
+ * Kana của từ phải qua Stage 1, mọi chữ phải học xong.
  */
 export interface WordKanjiPace {
   /** Cấp của thẻ: cấp dễ hơn được ưu tiên (N5 = 5 trước N4 = 4, …). */
@@ -17,7 +17,7 @@ export interface WordKanjiPace {
   current: boolean
   /** Thứ tự (từ 0) của từ trong hàng chờ mở của khu Kana; null khi Kana của từ đã mở. */
   kanaRank: number | null
-  /** Kana đã mở nhưng chưa qua Intro 1: còn chừng này ngày. */
+  /** Kana đã mở nhưng chưa qua Stage 1: còn chừng này ngày. */
   kanaDays: number
   /** Thứ tự lớn nhất (từ 0) trong hàng chờ mở của khu Kanji của các chữ chưa mở; null khi mọi chữ đã mở. */
   kanjiRank: number | null
@@ -30,7 +30,7 @@ export interface PaceInput {
   remaining: Record<Zone, number>
   /** Số mục mới mỗi ngày người học đặt, theo khu. */
   perDay: Record<Zone, number>
-  /** Thời gian học ước tính của một mục, theo khu (giây, gồm Intro và các lần ôn đầu). */
+  /** Thời gian học ước tính của một mục, theo khu (giây, gồm Stage và các lần ôn đầu). */
   seconds: Record<Zone, number>
   /** Từ Kanji chưa mở: có thì số ngày của khu Từ Kanji tính theo ngày sớm nhất mở được của từng từ. */
   wordKanji?: readonly WordKanjiPace[]
@@ -41,7 +41,7 @@ export interface PaceEstimate {
   suggest: { kanji: number | null; word_kanji: number | null }
   /** Số ngày tới khi mở hết mục của từng khu; null khi khu còn mục nhưng đặt 0 mục mỗi ngày. */
   days: Record<Zone, number | null>
-  /** Số ngày tới khi xong hết từ vựng của cấp (mục cuối cùng xong Intro); null khi có khu dừng mà còn mục. */
+  /** Số ngày tới khi xong hết từ vựng của cấp (mục cuối cùng xong Stage); null khi có khu dừng mà còn mục. */
   total: number | null
   /** Phút học mỗi ngày khi đã đều đặn. */
   minutes: number
@@ -49,9 +49,9 @@ export interface PaceEstimate {
 
 const daysFor = (remaining: number, perDay: number): number | null => (remaining <= 0 ? 0 : perDay > 0 ? Math.ceil(remaining / perDay) : null)
 
-/** Chữ mở ngày d thì học xong (có Card) vào ngày d + 3: Intro 1, 2, 3 mỗi Intro một ngày. */
+/** Chữ mở ngày d thì học xong (có Card) vào ngày d + 3: Stage 1, 2, 3 mỗi Stage một ngày. */
 const KANJI_LEARNED_AFTER = 3
-/** Từ Kana mở ngày d thì qua Intro 1 (vào Intro 2) vào ngày d + 1. */
+/** Từ Kana mở ngày d thì qua Stage 1 (vào Stage 2) vào ngày d + 1. */
 const KANA_PAST_INTRO1_AFTER = 1
 
 /**

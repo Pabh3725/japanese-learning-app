@@ -18,7 +18,7 @@ const STATUS = {
 } as const
 
 // Bộ thủ học riêng ở phần More của Vocab (chủ dự án chốt 2026-11-24): tùy chọn, không tính vào cân bằng hay trần,
-// chữ Kanji không phải chờ bộ thủ. Học như một khu: thẻ giới thiệu → Intro 1 → Intro 2, không có Card ôn.
+// chữ Kanji không phải chờ bộ thủ. Học như một khu: thẻ giới thiệu → Stage 1 → Stage 2, không có Card ôn.
 export default async function RadicalsPage() {
   const r = await getRadicals()
   const todo = r.today.newItems + r.today.stageQuestions
@@ -39,7 +39,7 @@ export default async function RadicalsPage() {
                 {r.summary.learned} / {r.summary.total} learned{r.summary.learning > 0 ? ` · ${r.summary.learning} learning` : ''}
               </p>
               <p className="text-sm text-subtle tabular-nums">
-                {done ? 'Done for today.' : todo > 0 ? `Today: ${r.today.newItems} new · ${r.today.stageQuestions} intro questions` : 'Nothing to learn today.'}
+                {done ? 'Done for today.' : todo > 0 ? `Today: ${r.today.newItems} new · ${r.today.stageQuestions} stage questions` : 'Nothing to learn today.'}
                 {r.today.deck && !done ? ` · ${Math.min(r.today.deck.position, r.today.deck.total)} / ${r.today.deck.total} cards` : ''}
               </p>
             </div>
@@ -63,7 +63,7 @@ export default async function RadicalsPage() {
                 <span className="block truncate text-xs text-subtle">{x.meaning}</span>
                 <span className={cn('block text-xs', STATUS[x.status].tone)}>
                   {STATUS[x.status].label}
-                  {x.stage ? ` · Intro ${x.stage}` : ''}
+                  {x.stage ? ` · Stage ${x.stage}` : ''}
                 </span>
               </span>
             </li>

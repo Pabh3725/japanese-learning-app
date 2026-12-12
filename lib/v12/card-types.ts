@@ -39,7 +39,7 @@ export const CARD_TYPES = {
   // Chủ dự án chốt 2026-11-26: Từ vựng Kanji trọng tâm Hán Việt
   meaning_hanviet: { kind: 'choice', label: 'Meaning → Sino-Vietnamese' },
   meaning_type_hanviet: { kind: 'typing', label: 'Meaning → type Sino-Vietnamese' },
-  // Chủ dự án chốt 2026-11-19: ghép chữ chỉ còn ở Từ vựng Kanji (Intro 2), bỏ ghép Kana
+  // Chủ dự án chốt 2026-11-19: ghép chữ chỉ còn ở Từ vựng Kanji (Stage 2), bỏ ghép Kana
   word_assembly: { kind: 'assembly', label: 'Build the word in Kanji' },
 } as const satisfies Record<string, { kind: AnswerKind; label: string }>
 
@@ -53,7 +53,7 @@ export const kindOf = (type: CardType): AnswerKind => CARD_TYPES[type].kind
  */
 export const STAGE_TYPES: Record<Area, Record<Stage, readonly CardType[]>> = {
   kana: {
-    // Chủ dự án chốt 2026-11-26 (lần 3): Intro 1 Kana → nghĩa (2 điểm); Intro 2 nghĩa → Kana (2 điểm) · nghe → Kana (1 điểm)
+    // Chủ dự án chốt 2026-11-26 (lần 3): Stage 1 Kana → nghĩa (2 điểm); Stage 2 nghĩa → Kana (2 điểm) · nghe → Kana (1 điểm)
     1: ['kana_meaning'],
     2: ['meaning_kana', 'listen_kana'],
     // Chủ dự án chốt 2026-11-24: bớt câu nghe — bỏ "nghe → gõ Kana", câu nghe chỉ còn ở Stage 2
@@ -64,15 +64,15 @@ export const STAGE_TYPES: Record<Area, Record<Stage, readonly CardType[]>> = {
     2: ['hanviet_radical', 'meaning_radical'],
     3: [],
   },
-  // Chủ dự án chốt 2026-11-26 (lần 3): Intro 1 mỗi loại 2 điểm; Intro 2 bỏ "nghĩa → chọn chữ", phân biệt chữ giống chuyển
-  // từ Intro 3 lên Intro 2; Intro 3 chỉ còn gõ Hán Việt
+  // Chủ dự án chốt 2026-11-26 (lần 3): Stage 1 mỗi loại 2 điểm; Stage 2 bỏ "nghĩa → chọn chữ", phân biệt chữ giống chuyển
+  // từ Stage 3 lên Stage 2; Stage 3 chỉ còn gõ Hán Việt
   kanji: {
     1: ['kanji_hanviet', 'kanji_meaning'],
     2: ['hanviet_kanji', 'kanji_similar'],
     3: ['kanji_type_hanviet'],
   },
-  // Chủ dự án chốt 2026-11-26: trọng tâm Hán Việt, bỏ ghép chữ. Intro 1 từ → Hán Việt · từ → nghĩa; Intro 2 nghĩa → Hán Việt ·
-  // Hán Việt → từ; Intro 3 nghĩa (kèm cách đọc) → gõ Hán Việt. Không hỏi cách đọc (đã học ở khu Kana), chỉ hiện để nhắc lại
+  // Chủ dự án chốt 2026-11-26: trọng tâm Hán Việt, bỏ ghép chữ. Stage 1 từ → Hán Việt · từ → nghĩa; Stage 2 nghĩa → Hán Việt ·
+  // Hán Việt → từ; Stage 3 nghĩa (kèm cách đọc) → gõ Hán Việt. Không hỏi cách đọc (đã học ở khu Kana), chỉ hiện để nhắc lại
   word_kanji: {
     1: ['word_hanviet', 'word_meaning'],
     2: ['meaning_hanviet', 'hanviet_word'],
@@ -98,6 +98,14 @@ export const stage2SameDay = (area: Area) => area === 'radical'
 
 /** Stage cuối của loại mục: xong Stage này thì tạo Card. */
 export const lastStage = (area: Area): Stage => (area === 'radical' ? 2 : 3)
+
+/**
+ * Nhãn hiển thị vị trí trong ladder Stage 1–5 (STAGE-STD, docs/stage-standardization.md).
+ * Chỉ là cách gọi thống nhất: Stage 1–3 học, Stage 4 Review (Card FSRS), Stage 5 = đã thuộc (kho archive).
+ */
+export function stageLabel(stage: Stage | 'review'): string {
+  return stage === 'review' ? 'Stage 4 (Review)' : `Stage ${stage}`
+}
 
 /**
  * Loại thẻ của mục ở Stage này. `kanji_similar` chỉ có khi chữ có cặp gần giống đã duyệt (§5.2).
