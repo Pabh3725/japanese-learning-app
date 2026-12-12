@@ -1514,6 +1514,7 @@ Chi tiết: `docs/grammar-rules.md` (GRAMMAR_V1). Thay đoạn "bản xem trư�
 
 Luật đầy đủ: `docs/learning-rules-v12.md` (`RULES_V12`, lõi thuần `lib/v12/*`). Kế hoạch và các gói: `docs/v12-implementation-plan.md`. Khi mâu thuẫn, §21 được ưu tiên hơn §5–§7, §18, §19 với phần Từ vựng, Kanji và Review.
 
+- **Ladder Stage chuẩn 1–5** (STAGE-STD, chốt 2026-12-12; `docs/stage-standardization.md`): gọi thống nhất cả vòng đời một mục bằng một trục Stage — **1** Giới thiệu, **2** Nhớ lại, **3** Tự viết, **4** Review (Card FSRS, giữ nguyên), **5** Đã thuộc (`learned` = kho archive). Bộ thủ đi 1 → 2 → 5. **Chỉ chuẩn hóa cách gọi (gom "Intro"/"Review"/"Card" về "Stage + dạng bài"); bài tập, nội dung, điểm, FSRS y chang.**
 - **Ba khu:** Từ vựng Kana (mọi từ, 3 Stage), Kanji (bộ thủ trước — 2 Stage, rồi chữ — 3 Stage), Từ vựng Kanji (3 Stage, mở khi Kana của từ và mọi chữ của từ đã tới Stage 2). Trang `/learn` có ba ô và nút **Learn all**; mỗi khu học riêng ở `/learn/v12/[zone]`, trộn cả ba ở `/learn/v12/all`.
 - **Bộ thẻ trong ngày:** mục mới (thẻ giới thiệu + Stage 1), câu Stage đến lượt và Card đến hạn trộn ngẫu nhiên, chia set (kích thước chỉnh trong Settings); lưu ở `daily_decks` nên tải lại trang vẫn giữ thứ tự. Trần mỗi khu, phần vượt chuyển sang hôm sau, cảnh báo 7 ngày.
 - **Điểm theo loại thẻ:** đúng +1, sai −1, sàn 0; 3 điểm mỗi loại để qua Stage 2/3; Stage 1 mỗi loại đúng một lần; 2 lần/ngày nếu đúng, tối đa 3 nếu sai; sai thì hỏi lại sau 5 thẻ. Stage sau bắt đầu từ ngày học kế tiếp.

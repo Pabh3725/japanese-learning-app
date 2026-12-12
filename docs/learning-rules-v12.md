@@ -8,11 +8,25 @@
 
 | Khu | Gồm | Học xong khi |
 |---|---|---|
-| **Từ vựng Kana** | Mọi từ trong lộ trình, học dạng Kana | Xong Stage 3 → Card FSRS |
-| **Kanji** | **Chữ Kanji** (bộ thủ học riêng ở phần More, §5.1) | Xong Stage 3 → Card FSRS |
-| **Từ vựng Kanji** | Từ có Kanji theo chính sách Kanji của từ (§5) | Xong Stage 3 → Card FSRS |
+| **Từ vựng Kana** | Mọi từ trong lộ trình, học dạng Kana | Xong Stage 3 → Stage 4 (Card FSRS) |
+| **Kanji** | **Chữ Kanji** (bộ thủ học riêng ở phần More, §5.1) | Xong Stage 3 → Stage 4 (Card FSRS) |
+| **Từ vựng Kanji** | Từ có Kanji theo chính sách Kanji của từ (§5) | Xong Stage 3 → Stage 4 (Card FSRS) |
 
 Mỗi khu có trang học riêng. Phần học (Stage) và phần ôn (Review) của một khu **nằm chung** trong một bộ thẻ.
+
+### 1.1 Ladder Stage chuẩn 1–5 (STAGE-STD, 2026-12-12)
+
+Toàn bộ vòng đời một mục được gọi thống nhất bằng **một trục Stage 1–5** (chi tiết: `docs/stage-standardization.md`). Chỉ là cách gọi — **bài tập, nội dung, điểm, FSRS, Review card y chang**.
+
+| Stage | Tên | Là cái gì | Ghi chú |
+|---|---|---|---|
+| 1 | Giới thiệu / Nhận ra | như §3.2, §4–6 cột "Stage 1" | choice |
+| 2 | Nhớ lại | cột "Stage 2" | choice |
+| 3 | Tự viết | cột "Stage 3" | typing / assembly |
+| **4** | **Review** | Card FSRS (§3.3) — giữ nguyên | hàng "Stage 4 (Review)" trong §4–6 |
+| **5** | **Đã thuộc (`learned`)** | **= kho archive** (nút "I've learned this card") | không bài tập, không logic thêm; hoàn tác → về Stage 4 |
+
+Bộ thủ đi **1 → 2 → 5** (không có Stage 3, 4). "Dạng bài" = một loại thẻ (Stage 1–3) hoặc một phần của Card (Stage 4).
 
 ## 2. Bộ thẻ trong ngày
 
@@ -52,7 +66,7 @@ Mỗi khu có trang học riêng. Phần học (Stage) và phần ôn (Review) c
 - Đủ điểm mọi loại → Stage 2 bắt đầu từ **ngày học kế tiếp** (chủ dự án chốt 2026-11-26, lần 3; buổi trưa cùng ngày từng thử học Stage 2 ngay trong ngày cho mọi khu). **Riêng bộ thủ** học Stage 2 ngay trong ngày: các câu Stage 2 được chèn vào phần còn lại của bộ thẻ đang học, mỗi câu cách nhau 3 thẻ, để hai lần gặp cùng loại cách ít nhất 5 thẻ; trần và dự báo tính cả các câu này.
 - Nếu hết ngày mà chưa đủ điểm: ngày học sau tiếp tục Stage 1 với các loại còn thiếu, không hiện lại thẻ giới thiệu.
 
-### 3.3 Review (FSRS, giữ như hiện nay)
+### 3.3 Stage 4 — Review (FSRS, giữ như hiện nay)
 
 - Sai là **Again**, đúng là **Good**. **Tỷ lệ nhớ mục tiêu 85%** (chủ dự án chốt 2026-11-24, trước là 90% mặc định của FSRS): Card giãn thưa hơn, ít lần ôn hơn. Khoảng tối đa 90 ngày. Hạn ôn rơi vào 00:00 giờ Việt Nam. Thẻ sai được hỏi lại trong phiên sau 3–5 thẻ, tối đa 3 lần.
 - **Card gom chung:** mỗi Card có thể có nhiều phần trên cùng một thẻ. **Sai một phần là sai cả Card** (Again).
@@ -66,7 +80,8 @@ Mỗi khu có trang học riêng. Phần học (Stage) và phần ôn (Review) c
 | Stage 1 | Kana → chọn nghĩa, **2 điểm** (chủ dự án chốt 2026-11-26, lần 3); đề hiện romaji. ~~Chỉ thẻ giới thiệu~~ (sáng 2026-11-26), ~~Kana → nghĩa · nghĩa → Kana~~ (trưa 2026-11-26) |
 | Stage 2 | nghĩa → chọn Kana **2 điểm** (không có romaji, để không lộ đáp án) · nghe → chọn Kana **1 điểm** (chủ dự án chốt 2026-11-26, lần 3) |
 | Stage 3 | nghĩa → **gõ** Kana (bỏ "nghe → gõ Kana" để bớt câu nghe, chủ dự án chốt 2026-11-24) |
-| **Review: 1 Card** | nghĩa → **gõ** Kana; đúng hay sai đều phát âm thanh và hiện chữ, cách đọc, Hán Việt, nghĩa (bỏ Card "Kana → chọn nghĩa", chủ dự án chốt 2026-11-22) |
+| **Stage 4 (Review): 1 Card** | nghĩa → **gõ** Kana; đúng hay sai đều phát âm thanh và hiện chữ, cách đọc, Hán Việt, nghĩa (bỏ Card "Kana → chọn nghĩa", chủ dự án chốt 2026-11-22) |
+| **Stage 5 (`learned`)** | Card được đưa vào kho archive (§1.1) |
 
 ## 5. Khu Kanji
 
@@ -82,8 +97,9 @@ Mỗi khu có trang học riêng. Phần học (Stage) và phần ôn (Review) c
 |---|---|
 | Stage 1 | bộ → tên Hán Việt · bộ → nghĩa (trắc nghiệm) |
 | Stage 2 | tên Hán Việt → bộ · nghĩa → bộ (trắc nghiệm) (rút gọn, chủ dự án chốt 2026-11-22) |
-| Stage 3 | **Không có.** Xong Stage 2 thì chuyển sang Review |
-| **Review** | **Không có Card ôn** (chủ dự án chốt 2026-11-22): xong Stage 2 là học xong; bộ thủ được gặp lại trong thẻ giới thiệu và thẻ chữ Kanji |
+| Stage 3 | **Không có.** Xong Stage 2 thì sang Stage 5 (không qua Stage 4) |
+| **Stage 4 (Review)** | **Không có Card ôn** (chủ dự án chốt 2026-11-22): xong Stage 2 là học xong; bộ thủ được gặp lại trong thẻ giới thiệu và thẻ chữ Kanji |
+| **Stage 5 (`learned`)** | Bộ thủ đi thẳng 2 → 5. Kho archive dùng chung (§1.1) |
 
 - **Dữ liệu:** `data/n5/radical_meanings.csv` (sinh bằng `python3 scripts/kanji-data/v12_data.py`, 2026-11-18). Có đủ 214 bộ, gồm: dạng biến thể (亻, 氵, 扌…), **nghĩa tiếng Việt** (Claude soạn, chủ dự án duyệt 2026-11-18), số chữ N5–N4 có bộ đó và tối đa 3 chữ ví dụ.
   - 140 bộ có mặt trong chữ N5–N4; **100 bộ có trong từ 2 chữ trở lên**. Đề xuất phạm vi học là 100 bộ này.
@@ -104,7 +120,8 @@ Mỗi khu có trang học riêng. Phần học (Stage) và phần ôn (Review) c
 | Stage 1 | Kanji → Hán Việt · Kanji → nghĩa (trắc nghiệm), **mỗi loại 2 điểm** (chủ dự án chốt 2026-11-26, lần 3) |
 | Stage 2 | Hán Việt → Kanji (đề hiện thêm nghĩa dưới âm Hán Việt vì nhiều chữ cùng âm, 2026-11-24) · **phân biệt Kanji giống nhau** (chỉ có khi chữ có cặp chữ giống đã duyệt; chuyển từ Stage 3 lên, chủ dự án chốt 2026-11-26, lần 3). Bỏ "nghĩa → chọn chữ" (2026-11-26, lần 3) |
 | Stage 3 | Kanji → **gõ** Hán Việt |
-| **Review: 1 Card** | nhìn chữ → **gõ** Hán Việt + **chọn** nghĩa |
+| **Stage 4 (Review): 1 Card** | nhìn chữ → **gõ** Hán Việt + **chọn** nghĩa |
+| **Stage 5 (`learned`)** | Card được đưa vào kho archive (§1.1) |
 
 ## 6. Khu Từ vựng Kanji
 
@@ -121,7 +138,8 @@ Mỗi khu có trang học riêng. Phần học (Stage) và phần ôn (Review) c
 | Stage 1 | từ Kanji → Hán Việt · từ Kanji → nghĩa (trắc nghiệm), **mỗi loại 2 điểm** (chủ dự án chốt 2026-11-26, lần 3) |
 | Stage 2 | nghĩa → chọn Hán Việt (đáp án nhiễu không trùng nghĩa) · Hán Việt → chọn từ Kanji (đề hiện thêm nghĩa); mỗi dạng 2 điểm (chủ dự án chốt 2026-11-26; bỏ ghép chữ và "từ → nghĩa" vì đã có ở Stage 1) |
 | Stage 3 | nghĩa (kèm cách đọc Kana, để câu chỉ có một đáp án khi nhiều từ trùng nghĩa) → **gõ** Hán Việt (chủ dự án chốt 2026-11-26) |
-| **Review: 1 Card** | nhìn từ → **gõ** Hán Việt + **chọn** nghĩa (bỏ gõ Kana, chủ dự án chốt 2026-11-19; cách đọc hiện và đọc to sau khi chấm) |
+| **Stage 4 (Review): 1 Card** | nhìn từ → **gõ** Hán Việt + **chọn** nghĩa (bỏ gõ Kana, chủ dự án chốt 2026-11-19; cách đọc hiện và đọc to sau khi chấm) |
+| **Stage 5 (`learned`)** | Card được đưa vào kho archive (§1.1) |
 
 - **Cách đọc chỉ để nhắc lại, không hỏi** (chủ dự án chốt 2026-11-26): cách đọc đã học ở khu Kana, nên khu Từ vựng Kanji không có câu hỏi về cách đọc. Cách đọc Kana hiện nhỏ ngay dưới đề của mọi câu có từ Kanji ở đề (từ → Hán Việt, từ → nghĩa, Card) và dưới nghĩa ở câu nghĩa → Hán Việt / nghĩa → gõ Hán Việt; không hiện ở câu Hán Việt → chọn từ. — CONFIRMED
 
