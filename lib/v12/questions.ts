@@ -55,7 +55,7 @@ export type Question =
   /**
    * `hint`: dòng gợi ý nhỏ dưới đề (vd. nghĩa dưới âm Hán Việt, vì nhiều chữ cùng âm).
    * `reading`: cách đọc Kana hiện dưới đề của Từ vựng Kanji — chỉ để nhắc lại, không hỏi (chủ dự án chốt 2026-11-26).
-   * `romaji`: phiên âm romaji dưới đề Kana ở Intro 1 (chủ dự án yêu cầu 2026-11-26).
+   * `romaji`: phiên âm romaji dưới đề Kana ở Stage 1 (chủ dự án yêu cầu 2026-11-26).
    */
   | { kind: 'choice'; prompt: string; promptKind: PromptKind; hint?: string; reading?: string; romaji?: string; speak?: string; options: string[]; optionKind: PromptKind; answer: string }
   | { kind: 'typing'; prompt: string; promptKind: PromptKind; hint?: string; reading?: string; speak?: string; input: 'hiragana' | 'katakana' | 'text'; answer: string }
@@ -190,7 +190,7 @@ function similarRadicals(r: RadicalItem, pool: readonly RadicalItem[]): RadicalI
 const isKatakana = (s: string) => /^[ァ-ヺー]+$/.test(s)
 const choice = (prompt: string, promptKind: PromptKind, answer: string, options: string[], optionKind: PromptKind, speak?: string): Question => ({ kind: 'choice', prompt, promptKind, options, optionKind, answer, ...(speak ? { speak } : {}) })
 
-/** Phiên âm romaji của Kana (vd. コーヒー → koohii), hiện ở thẻ giới thiệu và câu Kana → nghĩa của Intro 1. */
+/** Phiên âm romaji của Kana (vd. コーヒー → koohii), hiện ở thẻ giới thiệu và câu Kana → nghĩa của Stage 1. */
 export const romajiOf = (kana: string) => toRomaji(kana)
 
 /** Câu của một loại thẻ Stage (§4–6). */

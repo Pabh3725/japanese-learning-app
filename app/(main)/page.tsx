@@ -47,7 +47,7 @@ export default async function DashboardPage() {
               </span>
               <span className="mt-2 block text-2xl font-semibold tabular-nums">{plural(z.newItems + z.stageQuestions + z.reviews, 'card', 'cards')}</span>
               <span className="mt-1 block text-sm text-muted-foreground">
-                {z.newItems} new · {z.stageQuestions} intro · {z.reviews} review
+                {z.newItems} new · {z.stageQuestions} stage · {z.reviews} review
               </span>
             </Link>
           ))}

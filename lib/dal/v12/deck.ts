@@ -141,7 +141,7 @@ function radicalsToOpen(l: Loaded, today: string): number[] {
 
 export interface RadicalSummary {
   total: number
-  /** Đã học xong (xong Intro 2) hoặc đã đánh dấu "đã biết". */
+  /** Đã học xong (xong Stage 2) hoặc đã đánh dấu "đã biết". */
   learned: number
   learning: number
   known: number
