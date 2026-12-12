@@ -9,7 +9,7 @@ import { RelearnButton } from '@/components/library/relearn-button'
 import { SpeakerButton } from '@/components/learning/speaker-button'
 import { getWordDetail } from '@/lib/dal/word-detail'
 import { formatVnDateTime } from '@/lib/learning/time'
-import { CARD_TYPES, REVIEW_CARDS, stageLabel } from '@/lib/v12/card-types'
+import { CARD_TYPES, passFor, REVIEW_CARDS, stageLabel } from '@/lib/v12/card-types'
 
 export const metadata: Metadata = { title: 'Word · Nihongo' }
 
@@ -76,7 +76,7 @@ export default async function WordDetailPage({ params }: { params: Promise<{ cod
                   {AREA_LABEL[it.area]} · {stageLabel(it.stage)}
                 </span>
                 {it.types.length > 0 && (
-                  <span className="text-muted-foreground tabular-nums">{it.types.map((t) => `${CARD_TYPES[t.type].label}: ${t.points}/3`).join(' · ')}</span>
+                  <span className="text-muted-foreground tabular-nums">{it.types.map((t) => `${CARD_TYPES[t.type].label}: ${t.points}/${it.stage === 'review' ? 2 : passFor(it.area, it.stage, t.type)}`).join(' · ')}</span>
                 )}
               </li>
             ))}
