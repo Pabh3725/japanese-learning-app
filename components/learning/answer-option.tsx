@@ -49,10 +49,10 @@ export function AnswerOption({ label, kind, state, index, disabled, onSelect, ch
           lang={isJapanese ? 'ja' : undefined}
           className={cn(
             isJapanese ? 'font-jp' : 'font-medium',
-            kind === 'kana' && 'text-[19px] md:text-[28px]',
-            kind === 'vocab' && 'text-[21px] md:text-[28px]',
-            kind === 'kanji' && 'text-[23px] md:text-[32px]',
-            kind === 'meaning' && 'text-[15px] md:text-[22px]',
+            kind === 'kana' && 'text-[17px] md:text-[28px]',
+            kind === 'vocab' && 'text-[18px] md:text-[28px]',
+            kind === 'kanji' && 'text-[20px] md:text-[32px]',
+            kind === 'meaning' && 'text-[14px] md:text-[22px]',
           )}
         >
           {label}
