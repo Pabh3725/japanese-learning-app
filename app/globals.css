@@ -87,6 +87,13 @@
   html {
     @apply bg-background;
   }
+  /* Điện thoại (<640px): thu nhỏ toàn bộ giao diện theo tỉ lệ — mọi cỡ dùng rem (chữ, khung,
+     khoảng cách, icon) co lại cùng lúc. Desktop giữ 16px như cũ. */
+  @media (max-width: 639px) {
+    html {
+      font-size: 14px;
+    }
+  }
   body {
     @apply bg-background text-foreground font-sans;
   }
